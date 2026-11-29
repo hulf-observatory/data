@@ -815,6 +815,12 @@
   },
   {
    "rel": "item",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1930_city_improvement.json",
+   "type": "application/geo+json",
+   "title": "1930 City Improvement Proposals, Hyderabad"
+  },
+  {
+   "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1942_hyderabad_city.json",
    "type": "application/geo+json",
    "title": "1942 Map of Hyderabad City"

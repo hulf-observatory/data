@@ -90,6 +90,7 @@
 | `map_1911_hyderabad` | 1911 Hyderabad | raster |  |  |
 | `map_1914_hyderabad` | 1914 Hyderabad | raster |  |  |
 | `map_1915_landuse` | 1915 Land Use, Hyderabad and Secunderabad | raster |  |  |
+| `map_1930_city_improvement` | 1930 City Improvement Proposals, Hyderabad | raster |  |  |
 | `map_1942_hyderabad_city` | 1942 Map of Hyderabad City | raster |  | Municipal Publicity Department, Hyderabad |
 | `map_1944_master_plan` | 1944 Master Plan for Greater Hyderabad | raster |  |  |
 | `map_1954_ne44_9` | 1954 NE44-9 | raster |  |  |

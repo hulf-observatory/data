@@ -1,0 +1,88 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "id": "map_1930_city_improvement",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     78.394965,
+     17.306059
+    ],
+    [
+     78.532286,
+     17.306059
+    ],
+    [
+     78.532286,
+     17.455695
+    ],
+    [
+     78.394965,
+     17.455695
+    ],
+    [
+     78.394965,
+     17.306059
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  78.394965,
+  17.306059,
+  78.532286,
+  17.455695
+ ],
+ "properties": {
+  "title": "1930 City Improvement Proposals, Hyderabad",
+  "description": "'City Improvement Proposals - Hyderabad 1930', scale 1:67,000 (approximate). Shows residential areas, suburbs to be developed as residential areas, public buildings and parks, business, palace, industrial and grave yard areas, proposed parks and gardens, the existing and proposed railway lines, the city wall, the municipal boundary and proposed circular roads. The drawing is not to scale, so it is fitted to 12 points that still exist (Hussain Sagar's Tank Bund, Naubat Pahad, four Musi bridges, Nampally station, the Hussain Sagar rail junction, Malakpet race course, Golconda Fort, Mir Alam tank) and bent between them; expect offsets of a few hundred metres away from those points, most in the far west.",
+  "datetime": null,
+  "start_datetime": "1930-01-01T00:00:00Z",
+  "end_datetime": "1930-12-31T23:59:59Z",
+  "huo:date_known": true,
+  "license": "other",
+  "huo:date": "1930",
+  "huo:group": "archive_maps",
+  "huo:kind": "raster",
+  "huo:source_name": "",
+  "huo:release": "2026-11-29"
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/catalog.json",
+   "type": "application/json"
+  },
+  {
+   "rel": "parent",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/catalog.json",
+   "type": "application/json"
+  },
+  {
+   "rel": "self",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1930_city_improvement.json",
+   "type": "application/geo+json"
+  }
+ ],
+ "assets": {
+  "pmtiles": {
+   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-11-29/map_1930_city_improvement.pmtiles",
+   "type": "application/vnd.pmtiles",
+   "roles": [
+    "data",
+    "visual"
+   ],
+   "title": "Raster tiles (PMTiles)"
+  },
+  "tilejson": {
+   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-11-29/map_1930_city_improvement.json",
+   "type": "application/json",
+   "roles": [
+    "metadata"
+   ],
+   "title": "TileJSON"
+  }
+ }
+}

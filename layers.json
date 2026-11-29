@@ -6875,6 +6875,44 @@
    }
   },
   {
+   "id": "map_1930_city_improvement",
+   "title": "1930 City Improvement Proposals, Hyderabad",
+   "group": "archive_maps",
+   "order": 853,
+   "kind": "raster",
+   "geom": null,
+   "source_layer": null,
+   "minzoom": 8,
+   "maxzoom": 15,
+   "bounds": [
+    78.394965,
+    17.306059,
+    78.532286,
+    17.455695
+   ],
+   "center": [
+    78.463626,
+    17.380877
+   ],
+   "feature_count": null,
+   "fields": [],
+   "description": "'City Improvement Proposals - Hyderabad 1930', scale 1:67,000 (approximate). Shows residential areas, suburbs to be developed as residential areas, public buildings and parks, business, palace, industrial and grave yard areas, proposed parks and gardens, the existing and proposed railway lines, the city wall, the municipal boundary and proposed circular roads. The drawing is not to scale, so it is fitted to 12 points that still exist (Hussain Sagar's Tank Bund, Naubat Pahad, four Musi bridges, Nampally station, the Hussain Sagar rail junction, Malakpet race course, Golconda Fort, Mir Alam tank) and bent between them; expect offsets of a few hundred metres away from those points, most in the far west.",
+   "source_name": "",
+   "source_url": "",
+   "attribution": "",
+   "date": "1930",
+   "licence": "",
+   "default_visible": false,
+   "style": null,
+   "encoding": null,
+   "tile_size": 512,
+   "display": true,
+   "tile_url": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-11-29/map_1930_city_improvement/{z}/{x}/{y}.webp",
+   "download": {
+    "pmtiles": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-11-29/map_1930_city_improvement.pmtiles"
+   }
+  },
+  {
    "id": "map_1942_hyderabad_city",
    "title": "1942 Map of Hyderabad City",
    "group": "archive_maps",
