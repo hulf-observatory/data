@@ -260,3 +260,6 @@ ae046a80284f4aaa,2026-12-14T11:00:00Z,17.42485,78.448514,,map,Irrum Manzil,Khair
 be7e6553623f4b1c,2026-12-14T11:00:00Z,17.423,78.449268,,map,Irrum Manzil,Khairatabad,memory,spot,spot,,,s17.42239_78.44953,l,,north,,,,map,parts,,,,places,places,parked;vendors;poles;works,,,,,,,,,,,,,,,,,,,,,0,0,unchoke-hyd,1
 cca02301540649e5,2026-12-14T11:00:00Z,17.421278,78.448933,,map,Venkateshwara Colony,Khairatabad,memory,spot,spot,,,s17.42239_78.44953,l,,east,,,,map,parts,,,,places,places,parked;vendors;works;poles,,,,,,,,,,,,,,,,,,,,,0,0,unchoke-hyd,1
 dfcb54a0c6284266,2026-12-14T11:00:00Z,17.420411,78.448198,,map,Venkateshwara Colony,Khairatabad,memory,spot,spot,,,s17.42029_78.44813,l,,north,,,,map,parts,,,,places,places,vendors;works;parked;poles,,,,,,,,,,,,,,,,,,,,,0,0,unchoke-hyd,1
+661ecee0944f41a3,2026-12-14T14:00:00Z,17.48389,78.391536,,map,Vasanth Nagar,Kukatpally,memory,spot,visit,,,s17.48362_78.39198,l,,north,mine,,,map,yes,,easy,easy,no,places,vendors;parked,no,,,,,,,,,,,,,,,,,,,KPHB5thPhase,0,0,form,0
+96235b56709a4a92,2026-12-14T14:00:00Z,17.481906,78.39268,,map,KPHB Colony,Kukatpally,memory,problem,visit,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,light,,,"Street lights opposite to DMart lane in KPHB colony 5th phase are not working since more than one year
+.",KPHB5thPhase,0,0,form,
