@@ -1,7 +1,7 @@
 # Licences
 
-**Data:** each layer keeps the licence of its source, recorded per layer in `layers.json`,
-the STAC items (`stac/`) and `LAYERS.md`. Where no licence is recorded yet, the source agency
+**Data:** each layer keeps the licence of its source, recorded per layer in `layers.json`
+and the STAC items (`stac/`). Where no licence is recorded yet, the source agency
 is named and the data is published for research and teaching while terms are confirmed.
 
 **The Observatory's own work** in this repository (processing, derived layers, metadata,
