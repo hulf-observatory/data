@@ -37,16 +37,26 @@
  ],
  "properties": {
   "title": "1911 Hyderabad",
-  "description": "",
+  "description": "Map of Hyderabad from page 574 of 'A handbook for travellers in India, Burma, and Ceylon', John Murray, London, 1911. Placed on the map by Hyderabad Urban Lab.",
   "datetime": null,
   "start_datetime": "1911-01-01T00:00:00Z",
   "end_datetime": "1911-12-31T23:59:59Z",
   "huo:date_known": true,
-  "license": "other",
+  "license": "No known copyright restrictions",
+  "huo:date": "1911",
   "huo:group": "archive_maps",
   "huo:kind": "raster",
-  "huo:source_name": "",
-  "huo:release": "2026-10-07"
+  "huo:source_name": "John Murray, A handbook for travellers in India, Burma, and Ceylon (1911); scan from Wikimedia Commons (Internet Archive Book Images)",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "A handbook for travellers in India, Burma, and Ceylon, John Murray, 1911, via Wikimedia Commons and Internet Archive Book Images. No known copyright restrictions.",
+    "roles": [
+     "producer"
+    ],
+    "url": "https://commons.wikimedia.org/wiki/File:Hyderabad_map_1911.jpg"
+   }
+  ]
  },
  "links": [
   {
@@ -63,20 +73,15 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1911_hyderabad.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://commons.wikimedia.org/wiki/File:Hyderabad_map_1911.jpg"
   }
  ],
  "assets": {
-  "pmtiles": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-10-07/map_1911_hyderabad.pmtiles",
-   "type": "application/vnd.pmtiles",
-   "roles": [
-    "data",
-    "visual"
-   ],
-   "title": "Raster tiles (PMTiles)"
-  },
   "tilejson": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-10-07/map_1911_hyderabad.json",
+   "href": "https://tiles.urbanobservatory.in/c/archive-maps/2026-12-31/map_1911_hyderabad.json",
    "type": "application/json",
    "roles": [
     "metadata"

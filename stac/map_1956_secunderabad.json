@@ -37,16 +37,26 @@
  ],
  "properties": {
   "title": "1956 Secunderabad",
-  "description": "",
+  "description": "'Secunderabad & Suburbs', Hyderabad Geography Association, 1956. Placed on the map by Hyderabad Urban Lab.",
   "datetime": null,
   "start_datetime": "1956-01-01T00:00:00Z",
   "end_datetime": "1956-12-31T23:59:59Z",
   "huo:date_known": true,
-  "license": "other",
+  "license": "© Hyderabad Geography Association, all rights reserved; available for research and educational use (MIT Libraries, Dome)",
+  "huo:date": "1956",
   "huo:group": "archive_maps",
   "huo:kind": "raster",
-  "huo:source_name": "",
-  "huo:release": "2026-10-07"
+  "huo:source_name": "Hyderabad Geography Association (1956); scan from MIT Libraries, Dome, 'Architecture in Hyderabad, India'",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "Secunderabad & Suburbs, © Hyderabad Geography Association, 1956. Scan: MIT Libraries (Dome), Architecture in Hyderabad, India.",
+    "roles": [
+     "producer"
+    ],
+    "url": "https://dome.mit.edu/handle/1721.3/27202"
+   }
+  ]
  },
  "links": [
   {
@@ -63,20 +73,15 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1956_secunderabad.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://dome.mit.edu/handle/1721.3/27202"
   }
  ],
  "assets": {
-  "pmtiles": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-10-07/map_1956_secunderabad.pmtiles",
-   "type": "application/vnd.pmtiles",
-   "roles": [
-    "data",
-    "visual"
-   ],
-   "title": "Raster tiles (PMTiles)"
-  },
   "tilejson": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-10-07/map_1956_secunderabad.json",
+   "href": "https://tiles.urbanobservatory.in/c/archive-maps/2026-12-31/map_1956_secunderabad.json",
    "type": "application/json",
    "roles": [
     "metadata"

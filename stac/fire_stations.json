@@ -38,16 +38,19 @@
  "properties": {
   "title": "Fire Stations",
   "description": "This dataset provides the geolocations of various civic amenities and infrastructure in Hyderabad city under the jurisdiction of the Greater Hyderabad Municipal Corporation (GHMC). Each feature is tagged with its respective ward and circle name where available. Some data points may lack full classification. The dataset reflects information as of September 2018.Dataset processed by Teja Malladi.",
-  "datetime": "2026-10-07T00:00:00Z",
-  "huo:date_known": false,
-  "license": "other",
+  "datetime": null,
+  "start_datetime": "2018-01-01T00:00:00Z",
+  "end_datetime": "2018-12-31T23:59:59Z",
+  "huo:date_known": true,
+  "license": "Government Open Data License – India",
+  "huo:date": "2018-09",
   "huo:group": "risk_resilience",
   "huo:kind": "vector",
-  "huo:source_name": "Open Data Telangana",
-  "huo:release": "2026-10-07",
+  "huo:source_name": "Greater Hyderabad Municipal Corporation, via Open Data Telangana",
+  "huo:release": "2026-12-31",
   "providers": [
    {
-    "name": "Open Data Telangana",
+    "name": "Greater Hyderabad Municipal Corporation, 2018, Geo Locations of Amenities present in GHMC, Hyderabad, Open Data Telangana, https://data.telangana.gov.in/dataset/geo-locations-amenities-present-ghmc-hyderabad. Published under Government Open Data License – India: https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
     "roles": [
      "producer"
     ],
@@ -78,7 +81,7 @@
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/fire_stations.57c4a3f8.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/risk/2026-12-31/vector/fire_stations.7ef496b8.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
@@ -86,7 +89,7 @@
    "title": "Vector tiles (PMTiles)"
   },
   "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/fire_stations.parquet",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/risk/2026-12-31/vector/fire_stations.parquet",
    "type": "application/vnd.apache.parquet",
    "roles": [
     "data"

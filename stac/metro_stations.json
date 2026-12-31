@@ -37,14 +37,23 @@
  ],
  "properties": {
   "title": "Metro Stations",
-  "description": "",
-  "datetime": "2026-10-07T00:00:00Z",
+  "description": "Hyderabad Metro stations, from the stops table of the Hyderabad Metro Rail GTFS feed (stations only, not platforms).",
+  "datetime": "2026-12-31T00:00:00Z",
   "huo:date_known": false,
-  "license": "other",
+  "license": "HMRL open data terms: commercial and non-commercial use, attribution required",
   "huo:group": "public_transport",
   "huo:kind": "vector",
-  "huo:source_name": "",
-  "huo:release": "2026-10-07"
+  "huo:source_name": "Hyderabad Metro Rail Ltd, GTFS feed",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "Contains data provided by Hyderabad Metro Rail Ltd.",
+    "roles": [
+     "producer"
+    ],
+    "url": "https://data.telangana.gov.in/dataset/gtfs-hmrl-hyderabad"
+   }
+  ]
  },
  "links": [
   {
@@ -61,11 +70,15 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/metro_stations.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://data.telangana.gov.in/dataset/gtfs-hmrl-hyderabad"
   }
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/metro_stations.7754b042.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/metro_stations.33aa6848.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
@@ -73,7 +86,7 @@
    "title": "Vector tiles (PMTiles)"
   },
   "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/metro_stations.parquet",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/metro_stations.parquet",
    "type": "application/vnd.apache.parquet",
    "roles": [
     "data"

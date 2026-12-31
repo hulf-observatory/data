@@ -42,15 +42,15 @@
   "start_datetime": "2025-01-01T00:00:00Z",
   "end_datetime": "2025-12-31T23:59:59Z",
   "huo:date_known": true,
-  "license": "other",
+  "license": "CC BY-NC-SA 4.0",
   "huo:date": "2025-07-27",
   "huo:group": "elevation",
   "huo:kind": "terrain",
-  "huo:source_name": "University of Bristol",
-  "huo:release": "2026-10-07",
+  "huo:source_name": "FABDEM (Forest And Buildings removed Copernicus DEM), University of Bristol",
+  "huo:release": "2026-12-31",
   "providers": [
    {
-    "name": "University of Bristol",
+    "name": "FABDEM V1-2: Jeffrey Neal, Laurence Hawker (2023), University of Bristol, https://doi.org/10.5523/bris.s5hqmjcdj8yo2ibzi9b4ew3sn. Licensed CC BY-NC-SA 4.0.",
     "roles": [
      "producer"
     ],
@@ -81,7 +81,7 @@
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-10-07/elevation_terrain.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/raster/elevation_terrain.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "data",
@@ -90,7 +90,7 @@
    "title": "Raster tiles (PMTiles)"
   },
   "tilejson": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-10-07/elevation_terrain.json",
+   "href": "https://tiles.urbanobservatory.in/c/water-terrain/2026-12-31/elevation_terrain.json",
    "type": "application/json",
    "roles": [
     "metadata"

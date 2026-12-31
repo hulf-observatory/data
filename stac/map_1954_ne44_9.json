@@ -36,18 +36,27 @@
   18.089375
  ],
  "properties": {
-  "title": "1954 NE44-9",
-  "description": "Sheet NE44-9 of the 1954 series. The companion layer '1954 NE44 Hyderabad City Detail' is a finer-resolution detail sheet of central Hyderabad from the same series, contained within this sheet's footprint.",
+  "title": "1955 NE44-9",
+  "description": "Sheet NE 44-9 Hyderabad of the map 'India and Pakistan 1:250,000', Series U502, U.S. Army Map Service, 1955. The companion layer '1955 NE44 Hyderabad City Detail' is the reverse side of the same sheet, a finer-resolution detail of central Hyderabad contained within this sheet's footprint.",
   "datetime": null,
-  "start_datetime": "1954-01-01T00:00:00Z",
-  "end_datetime": "1954-12-31T23:59:59Z",
+  "start_datetime": "1955-01-01T00:00:00Z",
+  "end_datetime": "1955-12-31T23:59:59Z",
   "huo:date_known": true,
-  "license": "other",
-  "huo:date": "1954",
+  "license": "Public domain",
+  "huo:date": "1955",
   "huo:group": "archive_maps",
   "huo:kind": "raster",
-  "huo:source_name": "",
-  "huo:release": "2026-10-07"
+  "huo:source_name": "U.S. Army Map Service, Series U502 (1955); scan from Wikimedia Commons (University of Texas Libraries)",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "India and Pakistan 1:250,000, Series U502, U.S. Army Map Service, 1955, via Wikimedia Commons and University of Texas Libraries. Public domain (work of the United States Government).",
+    "roles": [
+     "producer"
+    ],
+    "url": "https://commons.wikimedia.org/wiki/File:Map_India_and_Pakistan_1-250,000_Tile_NE_44-9_Hyderabad.jpg"
+   }
+  ]
  },
  "links": [
   {
@@ -64,20 +73,15 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1954_ne44_9.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://commons.wikimedia.org/wiki/File:Map_India_and_Pakistan_1-250,000_Tile_NE_44-9_Hyderabad.jpg"
   }
  ],
  "assets": {
-  "pmtiles": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-10-07/map_1954_ne44_9.pmtiles",
-   "type": "application/vnd.pmtiles",
-   "roles": [
-    "data",
-    "visual"
-   ],
-   "title": "Raster tiles (PMTiles)"
-  },
   "tilejson": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-10-07/map_1954_ne44_9.json",
+   "href": "https://tiles.urbanobservatory.in/c/archive-maps/2026-12-31/map_1954_ne44_9.json",
    "type": "application/json",
    "roles": [
     "metadata"

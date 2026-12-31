@@ -37,16 +37,26 @@
  ],
  "properties": {
   "title": "1914 Hyderabad",
-  "description": "",
+  "description": "Map of Hyderabad published by Verlag von Karl Baedeker, Leipzig, 1914. Placed on the map by Hyderabad Urban Lab.",
   "datetime": null,
   "start_datetime": "1914-01-01T00:00:00Z",
   "end_datetime": "1914-12-31T23:59:59Z",
   "huo:date_known": true,
-  "license": "other",
+  "license": "Public domain in the United States",
+  "huo:date": "1914",
   "huo:group": "archive_maps",
   "huo:kind": "raster",
-  "huo:source_name": "",
-  "huo:release": "2026-10-07"
+  "huo:source_name": "Verlag von Karl Baedeker, Leipzig (1914); scan from Wikimedia Commons (University of Texas Libraries)",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "Verlag von Karl Baedeker, Leipzig, 1914, via Wikimedia Commons and University of Texas Libraries. Public domain in the United States.",
+    "roles": [
+     "producer"
+    ],
+    "url": "https://commons.wikimedia.org/wiki/File:Hyderabad_map_1914.jpg"
+   }
+  ]
  },
  "links": [
   {
@@ -63,20 +73,15 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1914_hyderabad.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://commons.wikimedia.org/wiki/File:Hyderabad_map_1914.jpg"
   }
  ],
  "assets": {
-  "pmtiles": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-10-07/map_1914_hyderabad.pmtiles",
-   "type": "application/vnd.pmtiles",
-   "roles": [
-    "data",
-    "visual"
-   ],
-   "title": "Raster tiles (PMTiles)"
-  },
   "tilejson": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-10-07/map_1914_hyderabad.json",
+   "href": "https://tiles.urbanobservatory.in/c/archive-maps/2026-12-31/map_1914_hyderabad.json",
    "type": "application/json",
    "roles": [
     "metadata"

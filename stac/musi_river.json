@@ -7,44 +7,53 @@
   "coordinates": [
    [
     [
-     78.316247,
-     17.324596
+     77.996814,
+     16.692932
     ],
     [
-     78.930733,
-     17.324596
+     79.676186,
+     16.692932
     ],
     [
-     78.930733,
-     17.423883
+     79.676186,
+     17.416663
     ],
     [
-     78.316247,
-     17.423883
+     77.996814,
+     17.416663
     ],
     [
-     78.316247,
-     17.324596
+     77.996814,
+     16.692932
     ]
    ]
   ]
  },
  "bbox": [
-  78.316247,
-  17.324596,
-  78.930733,
-  17.423883
+  77.996814,
+  16.692932,
+  79.676186,
+  17.416663
  ],
  "properties": {
   "title": "Musi River",
-  "description": "",
-  "datetime": "2026-10-07T00:00:00Z",
+  "description": "The Musi river, shown as its water area.",
+  "datetime": "2026-12-31T00:00:00Z",
   "huo:date_known": false,
   "license": "other",
   "huo:group": "water",
   "huo:kind": "vector",
-  "huo:source_name": "",
-  "huo:release": "2026-10-07"
+  "huo:source_name": "Telangana Remote Sensing Applications Centre (TGRAC)",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "Telangana Remote Sensing Applications Centre (TGRAC).",
+    "roles": [
+     "producer"
+    ],
+    "url": "https://tgrac.telangana.gov.in/"
+   }
+  ]
  },
  "links": [
   {
@@ -61,11 +70,15 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/musi_river.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://tgrac.telangana.gov.in/"
   }
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/musi_river.2814cc68.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/musi_river.3a033dc9.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
@@ -73,7 +86,7 @@
    "title": "Vector tiles (PMTiles)"
   },
   "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/musi_river.parquet",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/musi_river.parquet",
    "type": "application/vnd.apache.parquet",
    "roles": [
     "data"

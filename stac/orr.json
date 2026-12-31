@@ -47,7 +47,7 @@
   "huo:group": "road_rail",
   "huo:kind": "vector",
   "huo:source_name": "Telangana Remote Sensing Applications Centre",
-  "huo:release": "2026-10-07",
+  "huo:release": "2026-12-31",
   "providers": [
    {
     "name": "Telangana Remote Sensing Applications Centre",
@@ -81,7 +81,7 @@
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/orr.0d23dc6c.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/orr.0d23dc6c.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
@@ -89,7 +89,7 @@
    "title": "Vector tiles (PMTiles)"
   },
   "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/orr.parquet",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/orr.parquet",
    "type": "application/vnd.apache.parquet",
    "roles": [
     "data"

@@ -37,14 +37,23 @@
  ],
  "properties": {
   "title": "TGSRTC Bus Stops",
-  "description": "",
-  "datetime": "2026-10-07T00:00:00Z",
+  "description": "TGSRTC bus stops within the Outer Ring Road, from the stops table of the TGSRTC GTFS feed.",
+  "datetime": "2026-12-31T00:00:00Z",
   "huo:date_known": false,
-  "license": "other",
+  "license": "TGSRTC open data terms: non-commercial use only, attribution required",
   "huo:group": "public_transport",
   "huo:kind": "vector",
-  "huo:source_name": "",
-  "huo:release": "2026-10-07"
+  "huo:source_name": "Telangana State Road Transport Corporation (TGSRTC), GTFS feed",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "Contains data provided by Telangana State Road Transport Corporation (TGSRTC).",
+    "roles": [
+     "producer"
+    ],
+    "url": "https://data.telangana.gov.in/dataset/bfd0ade2-3879-48da-89b3-1f546a86198c"
+   }
+  ]
  },
  "links": [
   {
@@ -61,11 +70,15 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/tgsrtc_bus_stops.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://data.telangana.gov.in/dataset/bfd0ade2-3879-48da-89b3-1f546a86198c"
   }
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/tgsrtc_bus_stops.890ba349.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/tgsrtc_bus_stops.c84e560b.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
@@ -73,7 +86,7 @@
    "title": "Vector tiles (PMTiles)"
   },
   "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/tgsrtc_bus_stops.parquet",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/tgsrtc_bus_stops.parquet",
    "type": "application/vnd.apache.parquet",
    "roles": [
     "data"

@@ -37,14 +37,23 @@
  ],
  "properties": {
   "title": "Metro 1 Km Walkshed",
-  "description": "",
-  "datetime": "2026-10-07T00:00:00Z",
+  "description": "The area within a 1 km walk of each Hyderabad Metro station, worked out along the OpenStreetMap road network by Hyderabad Urban Lab.",
+  "datetime": "2026-12-31T00:00:00Z",
   "huo:date_known": false,
-  "license": "other",
+  "license": "ODbL 1.0 (OpenStreetMap road network); stations under HMRL open data terms",
   "huo:group": "public_transport",
   "huo:kind": "vector",
-  "huo:source_name": "",
-  "huo:release": "2026-10-07"
+  "huo:source_name": "Made by Hyderabad Urban Lab from Hyderabad Metro Rail GTFS stations and the OpenStreetMap road network",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "Made by Hyderabad Urban Lab. Road network © OpenStreetMap contributors. Contains data provided by Hyderabad Metro Rail Ltd.",
+    "roles": [
+     "producer"
+    ],
+    "url": "https://www.openstreetmap.org/copyright"
+   }
+  ]
  },
  "links": [
   {
@@ -61,24 +70,20 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/metro_walkshed_1km.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://www.openstreetmap.org/copyright"
   }
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/metro_walkshed_1km.8f19202a.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/metro_walkshed_1km.4b67e0c1.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
    ],
    "title": "Vector tiles (PMTiles)"
-  },
-  "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/metro_walkshed_1km.parquet",
-   "type": "application/vnd.apache.parquet",
-   "roles": [
-    "data"
-   ],
-   "title": "GeoParquet"
   }
  }
 }

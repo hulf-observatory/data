@@ -45,8 +45,17 @@
   "license": "other",
   "huo:group": "toposheets",
   "huo:kind": "raster",
-  "huo:source_name": "",
-  "huo:release": "2026-10-07"
+  "huo:source_name": "Survey of India",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "Survey of India.",
+    "roles": [
+     "producer"
+    ],
+    "url": "https://www.surveyofindia.gov.in/"
+   }
+  ]
  },
  "links": [
   {
@@ -63,20 +72,15 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/topo_2011_56k4.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://www.surveyofindia.gov.in/"
   }
  ],
  "assets": {
-  "pmtiles": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-10-07/topo_2011_56k4.pmtiles",
-   "type": "application/vnd.pmtiles",
-   "roles": [
-    "data",
-    "visual"
-   ],
-   "title": "Raster tiles (PMTiles)"
-  },
   "tilejson": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-10-07/topo_2011_56k4.json",
+   "href": "https://tiles.urbanobservatory.in/c/archive-maps/2026-12-31/topo_2011_56k4.json",
    "type": "application/json",
    "roles": [
     "metadata"

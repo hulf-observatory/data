@@ -37,7 +37,7 @@
  ],
  "properties": {
   "title": "AWS Locations",
-  "description": "",
+  "description": "Locations of the automatic weather stations run by the Telangana Development Planning Society, with each station's number, place and mandal.",
   "datetime": null,
   "start_datetime": "2025-01-01T00:00:00Z",
   "end_datetime": "2025-12-31T23:59:59Z",
@@ -46,15 +46,15 @@
   "huo:date": "2025-08-05",
   "huo:group": "amenities",
   "huo:kind": "vector",
-  "huo:source_name": "TGDPS",
-  "huo:release": "2026-10-07",
+  "huo:source_name": "Telangana Development Planning Society (TGDPS), Government of Telangana",
+  "huo:release": "2026-12-31",
   "providers": [
    {
-    "name": "TGDPS",
+    "name": "Telangana Development Planning Society (TGDPS), Planning Department, Government of Telangana.",
     "roles": [
      "producer"
     ],
-    "url": ""
+    "url": "https://tgdps.telangana.gov.in/"
    }
   ]
  },
@@ -73,24 +73,20 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/aws_locations.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://tgdps.telangana.gov.in/"
   }
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/aws_locations.f4f8e829.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/aws_locations.f4f8e829.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
    ],
    "title": "Vector tiles (PMTiles)"
-  },
-  "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/aws_locations.parquet",
-   "type": "application/vnd.apache.parquet",
-   "roles": [
-    "data"
-   ],
-   "title": "GeoParquet"
   }
  }
 }

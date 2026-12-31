@@ -37,17 +37,17 @@
  ],
  "properties": {
   "title": "GHMC Old Circle No VII",
-  "description": "Each zone and circle available in PDF format. Images georeferenced and digitised by Sabarinath D, supervised by Teja Malladi",
-  "datetime": "2026-10-07T00:00:00Z",
+  "description": "Proposed land use sheet published by the Hyderabad Metropolitan Development Authority, placed on the map by Hyderabad Urban Lab.",
+  "datetime": "2026-12-31T00:00:00Z",
   "huo:date_known": false,
   "license": "other",
   "huo:group": "landuse",
   "huo:kind": "raster",
-  "huo:source_name": "Hyderabad Metropolitan Development Authority",
-  "huo:release": "2026-10-07",
+  "huo:source_name": "Hyderabad Metropolitan Development Authority (HMDA)",
+  "huo:release": "2026-12-31",
   "providers": [
    {
-    "name": "Hyderabad Metropolitan Development Authority",
+    "name": "Plan sheets © Hyderabad Metropolitan Development Authority. Placed on the map by Hyderabad Urban Lab.",
     "roles": [
      "producer"
     ],
@@ -77,17 +77,8 @@
   }
  ],
  "assets": {
-  "pmtiles": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-10-07/plu_ghmc_circle_7.pmtiles",
-   "type": "application/vnd.pmtiles",
-   "roles": [
-    "data",
-    "visual"
-   ],
-   "title": "Raster tiles (PMTiles)"
-  },
   "tilejson": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-10-07/plu_ghmc_circle_7.json",
+   "href": "https://tiles.urbanobservatory.in/c/land-use/2026-12-31/plu_ghmc_circle_7.json",
    "type": "application/json",
    "roles": [
     "metadata"

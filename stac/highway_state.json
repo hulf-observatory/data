@@ -7,44 +7,56 @@
   "coordinates": [
    [
     [
-     77.356646,
-     16.086726
+     77.426993,
+     15.879927
     ],
     [
-     81.579491,
-     16.086726
+     80.920507,
+     15.879927
     ],
     [
-     81.579491,
-     19.576241
+     80.920507,
+     19.543255
     ],
     [
-     77.356646,
-     19.576241
+     77.426993,
+     19.543255
     ],
     [
-     77.356646,
-     16.086726
+     77.426993,
+     15.879927
     ]
    ]
   ]
  },
  "bbox": [
-  77.356646,
-  16.086726,
-  81.579491,
-  19.576241
+  77.426993,
+  15.879927,
+  80.920507,
+  19.543255
  ],
  "properties": {
   "title": "State Highway",
-  "description": "",
-  "datetime": "2026-10-07T00:00:00Z",
-  "huo:date_known": false,
+  "description": "State highways in Telangana, as shown on the Roads and Buildings Department map service of the Telangana Remote Sensing Applications Centre on 25 December 2026.",
+  "datetime": null,
+  "start_datetime": "2026-01-01T00:00:00Z",
+  "end_datetime": "2026-12-31T23:59:59Z",
+  "huo:date_known": true,
   "license": "other",
+  "huo:date": "2026-12-25",
   "huo:group": "road_rail",
   "huo:kind": "vector",
-  "huo:source_name": "",
-  "huo:release": "2026-10-07"
+  "huo:source_name": "Telangana Remote Sensing Applications Centre (Roads and Buildings Department road network)",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "Telangana Remote Sensing Applications Centre (Roads and Buildings Department road network)",
+    "roles": [
+     "producer"
+    ],
+    "url": "https://tgrac.telangana.gov.in/arcgis/rest/services/RnB_Folder/RnB_Roads/MapServer/3"
+   }
+  ]
  },
  "links": [
   {
@@ -61,11 +73,15 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/highway_state.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://tgrac.telangana.gov.in/arcgis/rest/services/RnB_Folder/RnB_Roads/MapServer/3"
   }
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/highway_state.90df8b2c.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/highway_state.ec403521.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
@@ -73,7 +89,7 @@
    "title": "Vector tiles (PMTiles)"
   },
   "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/highway_state.parquet",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/highway_state.parquet",
    "type": "application/vnd.apache.parquet",
    "roles": [
     "data"

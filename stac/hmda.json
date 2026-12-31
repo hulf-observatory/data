@@ -37,14 +37,23 @@
  ],
  "properties": {
   "title": "HMDA",
-  "description": "",
-  "datetime": "2026-10-07T00:00:00Z",
+  "description": "Hyderabad Metropolitan Development Authority (HMDA) area boundary.",
+  "datetime": "2026-12-31T00:00:00Z",
   "huo:date_known": false,
   "license": "other",
   "huo:group": "boundaries",
   "huo:kind": "vector",
-  "huo:source_name": "",
-  "huo:release": "2026-10-07"
+  "huo:source_name": "Telangana Remote Sensing Applications Centre (TGRAC)",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "Telangana Remote Sensing Applications Centre (TGRAC).",
+    "roles": [
+     "producer"
+    ],
+    "url": "https://tgrac.telangana.gov.in/"
+   }
+  ]
  },
  "links": [
   {
@@ -61,11 +70,15 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/hmda.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://tgrac.telangana.gov.in/"
   }
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/hmda.0cdc552b.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/hmda.edcda126.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
@@ -73,7 +86,7 @@
    "title": "Vector tiles (PMTiles)"
   },
   "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/hmda.parquet",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/hmda.parquet",
    "type": "application/vnd.apache.parquet",
    "roles": [
     "data"

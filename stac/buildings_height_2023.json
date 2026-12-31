@@ -47,7 +47,7 @@
   "huo:group": "builtup",
   "huo:kind": "raster",
   "huo:source_name": "Google Open Buildings 2.5D Temporal",
-  "huo:release": "2026-10-07",
+  "huo:release": "2026-12-31",
   "providers": [
    {
     "name": "WSF Evolution (DLR, CC-BY 4.0); Open Buildings 2.5D Temporal (Google, CC-BY 4.0)",
@@ -77,7 +77,7 @@
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-10-07/buildings_height_2023.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/built-up/2026-12-31/raster/buildings_height_2023.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "data",
@@ -86,7 +86,7 @@
    "title": "Raster tiles (PMTiles)"
   },
   "tilejson": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-10-07/buildings_height_2023.json",
+   "href": "https://tiles.urbanobservatory.in/c/built-up/2026-12-31/buildings_height_2023.json",
    "type": "application/json",
    "roles": [
     "metadata"

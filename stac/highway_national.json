@@ -7,44 +7,56 @@
   "coordinates": [
    [
     [
-     77.452717,
+     77.321773,
      15.88111
     ],
     [
-     80.55501,
+     81.130215,
      15.88111
     ],
     [
-     80.55501,
+     81.130215,
      19.817081
     ],
     [
-     77.452717,
+     77.321773,
      19.817081
     ],
     [
-     77.452717,
+     77.321773,
      15.88111
     ]
    ]
   ]
  },
  "bbox": [
-  77.452717,
+  77.321773,
   15.88111,
-  80.55501,
+  81.130215,
   19.817081
  ],
  "properties": {
   "title": "National Highway",
-  "description": "",
-  "datetime": "2026-10-07T00:00:00Z",
-  "huo:date_known": false,
+  "description": "National highways in Telangana, as shown on the Roads and Buildings Department map service of the Telangana Remote Sensing Applications Centre on 25 December 2026.",
+  "datetime": null,
+  "start_datetime": "2026-01-01T00:00:00Z",
+  "end_datetime": "2026-12-31T23:59:59Z",
+  "huo:date_known": true,
   "license": "other",
+  "huo:date": "2026-12-25",
   "huo:group": "road_rail",
   "huo:kind": "vector",
-  "huo:source_name": "",
-  "huo:release": "2026-10-07"
+  "huo:source_name": "Telangana Remote Sensing Applications Centre (Roads and Buildings Department road network)",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "Telangana Remote Sensing Applications Centre (Roads and Buildings Department road network)",
+    "roles": [
+     "producer"
+    ],
+    "url": "https://tgrac.telangana.gov.in/arcgis/rest/services/RnB_Folder/RnB_Roads/MapServer/1"
+   }
+  ]
  },
  "links": [
   {
@@ -61,11 +73,15 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/highway_national.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://tgrac.telangana.gov.in/arcgis/rest/services/RnB_Folder/RnB_Roads/MapServer/1"
   }
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/highway_national.e1bdbbc3.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/highway_national.4fb47d64.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
@@ -73,7 +89,7 @@
    "title": "Vector tiles (PMTiles)"
   },
   "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/highway_national.parquet",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/highway_national.parquet",
    "type": "application/vnd.apache.parquet",
    "roles": [
     "data"

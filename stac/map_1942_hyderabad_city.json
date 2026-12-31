@@ -47,10 +47,10 @@
   "huo:group": "archive_maps",
   "huo:kind": "raster",
   "huo:source_name": "Municipal Publicity Department, Hyderabad",
-  "huo:release": "2026-11-03",
+  "huo:release": "2026-12-31",
   "providers": [
    {
-    "name": "Municipal Publicity Department, Hyderabad",
+    "name": "Map of Hyderabad City, Municipal Publicity Department, Hyderabad, 1942.",
     "roles": [
      "producer"
     ],
@@ -76,17 +76,8 @@
   }
  ],
  "assets": {
-  "pmtiles": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-11-03/map_1942_hyderabad_city.pmtiles",
-   "type": "application/vnd.pmtiles",
-   "roles": [
-    "data",
-    "visual"
-   ],
-   "title": "Raster tiles (PMTiles)"
-  },
   "tilejson": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-11-03/map_1942_hyderabad_city.json",
+   "href": "https://tiles.urbanobservatory.in/c/archive-maps/2026-12-31/map_1942_hyderabad_city.json",
    "type": "application/json",
    "roles": [
     "metadata"

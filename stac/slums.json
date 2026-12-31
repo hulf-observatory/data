@@ -7,47 +7,47 @@
   "coordinates": [
    [
     [
-     78.260185,
-     17.295544
+     78.261657,
+     17.296376
     ],
     [
-     78.616038,
-     17.295544
+     78.614837,
+     17.296376
     ],
     [
-     78.616038,
-     17.549364
+     78.614837,
+     17.548243
     ],
     [
-     78.260185,
-     17.549364
+     78.261657,
+     17.548243
     ],
     [
-     78.260185,
-     17.295544
+     78.261657,
+     17.296376
     ]
    ]
   ]
  },
  "bbox": [
-  78.260185,
-  17.295544,
-  78.616038,
-  17.549364
+  78.261657,
+  17.296376,
+  78.614837,
+  17.548243
  ],
  "properties": {
   "title": "Slums",
-  "description": "Surveyed and digitised by Hyderbad Urban Lab",
-  "datetime": "2026-10-07T00:00:00Z",
+  "description": "Slums within the Greater Hyderabad Municipal Corporation area, surveyed and mapped by Hyderabad Urban Lab. Each slum is shown as one point, with its name and whether it is notified.",
+  "datetime": "2026-12-31T00:00:00Z",
   "huo:date_known": false,
-  "license": "other",
+  "license": "CC BY 4.0",
   "huo:group": "housing",
   "huo:kind": "vector",
   "huo:source_name": "Hyderabad Urban Lab",
-  "huo:release": "2026-10-07",
+  "huo:release": "2026-12-31",
   "providers": [
    {
-    "name": "Hyderabad Urban Lab",
+    "name": "Hyderabad Urban Lab.",
     "roles": [
      "producer"
     ],
@@ -78,7 +78,7 @@
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/slums.04209d8e.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/built-up/2026-12-31/vector/slums.04b4b3ad.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
@@ -86,7 +86,7 @@
    "title": "Vector tiles (PMTiles)"
   },
   "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/slums.parquet",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/built-up/2026-12-31/vector/slums.parquet",
    "type": "application/vnd.apache.parquet",
    "roles": [
     "data"

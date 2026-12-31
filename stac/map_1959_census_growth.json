@@ -1,0 +1,88 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "id": "map_1959_census_growth",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     78.271347,
+     17.247934
+    ],
+    [
+     78.604281,
+     17.247934
+    ],
+    [
+     78.604281,
+     17.486499
+    ],
+    [
+     78.271347,
+     17.486499
+    ],
+    [
+     78.271347,
+     17.247934
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  78.271347,
+  17.247934,
+  78.604281,
+  17.486499
+ ],
+ "properties": {
+  "title": "1959 Hyderabad (growth sketch, Census 1981 report)",
+  "description": "'Hyderabad in 1959 (Not to scale)', drawn by G. Hasan Mohiuddin, draughtsman: one of four sketches of the populated area in 1687, 1787, 1887 and 1959 from the Census of India 1981 special report on Hyderabad city. Shows the populated area, roads, railways, the Musi and Esi rivers, Hussain Sagar and Mir Alam tank. The sketch is not to scale; it is fitted to eleven points (Tank Bund, Golconda, Puranapul, Charminar and railway stations), about 200 m RMS, worst 360 m.",
+  "datetime": null,
+  "start_datetime": "1959-01-01T00:00:00Z",
+  "end_datetime": "1981-12-31T23:59:59Z",
+  "huo:date_known": true,
+  "license": "other",
+  "huo:date": "1959",
+  "huo:group": "archive_maps",
+  "huo:kind": "raster",
+  "huo:source_name": "Census of India 1981, special report on Hyderabad city, Director of Census Operations, Andhra Pradesh; scan from the Hyderabad Urban Lab map archive",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "Census of India 1981, special report on Hyderabad city, Director of Census Operations, Andhra Pradesh. Scan: Hyderabad Urban Lab map archive.",
+    "roles": [
+     "producer"
+    ],
+    "url": ""
+   }
+  ]
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/catalog.json",
+   "type": "application/json"
+  },
+  {
+   "rel": "parent",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/catalog.json",
+   "type": "application/json"
+  },
+  {
+   "rel": "self",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1959_census_growth.json",
+   "type": "application/geo+json"
+  }
+ ],
+ "assets": {
+  "tilejson": {
+   "href": "https://tiles.urbanobservatory.in/c/archive-maps/2026-12-31/map_1959_census_growth.json",
+   "type": "application/json",
+   "roles": [
+    "metadata"
+   ],
+   "title": "TileJSON"
+  }
+ }
+}

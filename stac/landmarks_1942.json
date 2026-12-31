@@ -42,19 +42,19 @@
   "start_datetime": "1942-01-01T00:00:00Z",
   "end_datetime": "1942-12-31T23:59:59Z",
   "huo:date_known": true,
-  "license": "other",
+  "license": "ODbL 1.0",
   "huo:date": "1942",
   "huo:group": "heritage",
   "huo:kind": "vector",
   "huo:source_name": "Map of Hyderabad City (Municipal Publicity Department, 5-3-1942); positions from the GHMC heritage list and OpenStreetMap",
-  "huo:release": "2026-11-03",
+  "huo:release": "2026-12-31",
   "providers": [
    {
-    "name": "Map of Hyderabad City (Municipal Publicity Department, 5-3-1942); positions from the GHMC heritage list and OpenStreetMap",
+    "name": "Compiled by Hyderabad Urban Lab from the 1942 Map of Hyderabad City. Positions © OpenStreetMap contributors (ODbL) and the Greater Hyderabad Municipal Corporation heritage list.",
     "roles": [
      "producer"
     ],
-    "url": ""
+    "url": "https://www.openstreetmap.org/copyright"
    }
   ]
  },
@@ -73,11 +73,15 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/landmarks_1942.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://www.openstreetmap.org/copyright"
   }
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/landmarks_1942.5722a4b6.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/landmarks_1942.973d0e9f.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
@@ -85,7 +89,7 @@
    "title": "Vector tiles (PMTiles)"
   },
   "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/landmarks_1942.parquet",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/landmarks_1942.parquet",
    "type": "application/vnd.apache.parquet",
    "roles": [
     "data"

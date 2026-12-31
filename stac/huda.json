@@ -37,21 +37,21 @@
  ],
  "properties": {
   "title": "HUDA",
-  "description": "Vector file of HUDA (Hyderabad Urban Development Authority) boundary downloaded and processed by Teja Malladi from Telangana Remote Sensing Application Centre (TGRAC)(https://www.tgrac.telangana.gov.in/trac/webgis.php)",
-  "datetime": "2026-10-07T00:00:00Z",
+  "description": "Hyderabad Urban Development Authority (HUDA) boundary. Traced by Hyderabad Urban Lab from the Hyderabad Urban Development Authority area master plan published by the Hyderabad Metropolitan Development Authority.",
+  "datetime": "2026-12-31T00:00:00Z",
   "huo:date_known": false,
-  "license": "other",
+  "license": "CC BY 4.0",
   "huo:group": "old_boundaries",
   "huo:kind": "vector",
-  "huo:source_name": "Hyderabad Metropolitan Development Authority",
-  "huo:release": "2026-10-07",
+  "huo:source_name": "Hyderabad Metropolitan Development Authority; boundary traced by Hyderabad Urban Lab",
+  "huo:release": "2026-12-31",
   "providers": [
    {
-    "name": "Hyderabad Metropolitan Development Authority",
+    "name": "Boundary traced by Hyderabad Urban Lab from the Hyderabad Urban Development Authority area master plan published by the Hyderabad Metropolitan Development Authority (https://www.hmda.gov.in/masterplan-huda/). Tracing released under CC BY 4.0.",
     "roles": [
      "producer"
     ],
-    "url": "https://www.hmda.gov.in/planning-2/"
+    "url": "https://www.hmda.gov.in/masterplan-huda/"
    }
   ]
  },
@@ -73,12 +73,12 @@
   },
   {
    "rel": "via",
-   "href": "https://www.hmda.gov.in/planning-2/"
+   "href": "https://www.hmda.gov.in/masterplan-huda/"
   }
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/huda.92ac8e4f.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/huda.af384518.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
@@ -86,7 +86,7 @@
    "title": "Vector tiles (PMTiles)"
   },
   "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/huda.parquet",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/huda.parquet",
    "type": "application/vnd.apache.parquet",
    "roles": [
     "data"

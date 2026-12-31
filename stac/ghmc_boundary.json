@@ -37,17 +37,17 @@
  ],
  "properties": {
   "title": "GHMC",
-  "description": "GHMC (Greater Hyderabad Municipal Corporation). Digitised at Hyderabad Urban Lab",
-  "datetime": "2026-10-07T00:00:00Z",
+  "description": "Greater Hyderabad Municipal Corporation (GHMC) boundary. Traced by Hyderabad Urban Lab from Census of India, 2011.",
+  "datetime": "2026-12-31T00:00:00Z",
   "huo:date_known": false,
-  "license": "other",
+  "license": "CC BY 4.0",
   "huo:group": "old_boundaries",
   "huo:kind": "vector",
-  "huo:source_name": "Census of India, 2011",
-  "huo:release": "2026-10-07",
+  "huo:source_name": "Census of India, 2011; boundary traced by Hyderabad Urban Lab",
+  "huo:release": "2026-12-31",
   "providers": [
    {
-    "name": "Census of India, 2011",
+    "name": "Boundary traced by Hyderabad Urban Lab from Census of India, 2011 (https://censusindia.gov.in/census.website/). Tracing released under CC BY 4.0.",
     "roles": [
      "producer"
     ],
@@ -78,7 +78,7 @@
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/ghmc_boundary.d3174bdb.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ghmc_boundary.15f3d6aa.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
@@ -86,7 +86,7 @@
    "title": "Vector tiles (PMTiles)"
   },
   "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/ghmc_boundary.parquet",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ghmc_boundary.parquet",
    "type": "application/vnd.apache.parquet",
    "roles": [
     "data"

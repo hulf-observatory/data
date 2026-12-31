@@ -7,44 +7,56 @@
   "coordinates": [
    [
     [
-     78.055208,
-     16.98977
+     78.043866,
+     16.984973
     ],
     [
-     79.031795,
-     16.98977
+     79.041882,
+     16.984973
     ],
     [
-     79.031795,
-     17.894015
+     79.041882,
+     17.89346
     ],
     [
-     78.055208,
-     17.894015
+     78.043866,
+     17.89346
     ],
     [
-     78.055208,
-     16.98977
+     78.043866,
+     16.984973
     ]
    ]
   ]
  },
  "bbox": [
-  78.055208,
-  16.98977,
-  79.031795,
-  17.894015
+  78.043866,
+  16.984973,
+  79.041882,
+  17.89346
  ],
  "properties": {
   "title": "Lakes and Tanks",
-  "description": "",
-  "datetime": "2026-10-07T00:00:00Z",
-  "huo:date_known": false,
-  "license": "other",
+  "description": "Lakes and tanks inside the Hyderabad Metropolitan Development Authority area, from the Government of Telangana's list of water bodies. Names are given where the list has them. Area is measured from the shape.",
+  "datetime": null,
+  "start_datetime": "2026-01-01T00:00:00Z",
+  "end_datetime": "2026-12-31T23:59:59Z",
+  "huo:date_known": true,
+  "license": "Public domain, as stated on OpenCity",
+  "huo:date": "2026-06-10",
   "huo:group": "water",
   "huo:kind": "vector",
-  "huo:source_name": "",
-  "huo:release": "2026-10-07"
+  "huo:source_name": "Government of Telangana, via OpenCity",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "Government of Telangana, via OpenCity (data.opencity.in).",
+    "roles": [
+     "producer"
+    ],
+    "url": "https://data.opencity.in/dataset/hyderabad-and-telangana-water-bodies"
+   }
+  ]
  },
  "links": [
   {
@@ -61,11 +73,15 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/lakes_tanks.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://data.opencity.in/dataset/hyderabad-and-telangana-water-bodies"
   }
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/lakes_tanks.00e1b251.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/lakes_tanks.66941f55.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
@@ -73,7 +89,7 @@
    "title": "Vector tiles (PMTiles)"
   },
   "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/lakes_tanks.parquet",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/lakes_tanks.parquet",
    "type": "application/vnd.apache.parquet",
    "roles": [
     "data"

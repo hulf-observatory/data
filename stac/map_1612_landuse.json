@@ -1,0 +1,86 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "id": "map_1612_landuse",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     78.385451,
+     17.317024
+    ],
+    [
+     78.615984,
+     17.317024
+    ],
+    [
+     78.615984,
+     17.45605
+    ],
+    [
+     78.385451,
+     17.45605
+    ],
+    [
+     78.385451,
+     17.317024
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  78.385451,
+  17.317024,
+  78.615984,
+  17.45605
+ ],
+ "properties": {
+  "title": "1612 Land Use, Hyderabad",
+  "description": "'Land Use Map of Hyderabad', with the same six classes as the 1915 land use map: residential, commercial, public and semi-public, parks and play ground, burials and cremation grounds, agriculture. The rest of the title is cut off on the scan; the year 1612 comes from Hyderabad Urban Lab's list of the archive and is not legible on the sheet. The land use is drawn over a later base map that shows railways and named highways. Not to scale: fitted to ten points that still exist, about 155 m RMS, worst 205 m.",
+  "datetime": "2026-12-31T00:00:00Z",
+  "huo:date_known": false,
+  "license": "other",
+  "huo:date": "1612",
+  "huo:group": "archive_maps",
+  "huo:kind": "raster",
+  "huo:source_name": "Maker not printed on the visible part of the sheet; listed by Hyderabad Urban Lab under 'City Improvement Board'. Scan from the Hyderabad Urban Lab map archive",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "Land Use Map of Hyderabad. Scan: Hyderabad Urban Lab map archive.",
+    "roles": [
+     "producer"
+    ],
+    "url": ""
+   }
+  ]
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/catalog.json",
+   "type": "application/json"
+  },
+  {
+   "rel": "parent",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/catalog.json",
+   "type": "application/json"
+  },
+  {
+   "rel": "self",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1612_landuse.json",
+   "type": "application/geo+json"
+  }
+ ],
+ "assets": {
+  "tilejson": {
+   "href": "https://tiles.urbanobservatory.in/c/archive-maps/2026-12-31/map_1612_landuse.json",
+   "type": "application/json",
+   "roles": [
+    "metadata"
+   ],
+   "title": "TileJSON"
+  }
+ }
+}

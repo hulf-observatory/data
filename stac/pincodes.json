@@ -38,13 +38,22 @@
  "properties": {
   "title": "Pincode Boundary",
   "description": "",
-  "datetime": "2026-10-07T00:00:00Z",
+  "datetime": "2026-12-31T00:00:00Z",
   "huo:date_known": false,
-  "license": "other",
+  "license": "Government Open Data License – India",
   "huo:group": "boundaries",
   "huo:kind": "vector",
-  "huo:source_name": "",
-  "huo:release": "2026-10-07"
+  "huo:source_name": "Department of Posts, Ministry of Communications, via AIKosh",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "Department of Posts, Ministry of Communications, All India Pincode Boundary Geo JSON, AIKosh, https://aikosh.indiaai.gov.in/home/datasets/details/all_india_pincode_boundary_geo_json.html. Published under Government Open Data License – India: https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "roles": [
+     "producer"
+    ],
+    "url": "https://aikosh.indiaai.gov.in/home/datasets/details/all_india_pincode_boundary_geo_json.html"
+   }
+  ]
  },
  "links": [
   {
@@ -61,11 +70,15 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/pincodes.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://aikosh.indiaai.gov.in/home/datasets/details/all_india_pincode_boundary_geo_json.html"
   }
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/pincodes.04239d3e.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/pincodes.5ed71da1.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
@@ -73,7 +86,7 @@
    "title": "Vector tiles (PMTiles)"
   },
   "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/pincodes.parquet",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/pincodes.parquet",
    "type": "application/vnd.apache.parquet",
    "roles": [
     "data"

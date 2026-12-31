@@ -7,54 +7,54 @@
   "coordinates": [
    [
     [
-     77.985077,
-     16.945813
+     77.995119,
+     16.957718
     ],
     [
-     79.069118,
-     16.945813
+     79.055986,
+     16.957718
     ],
     [
-     79.069118,
-     17.916023
+     79.055986,
+     17.902873
     ],
     [
-     77.985077,
-     17.916023
+     77.995119,
+     17.902873
     ],
     [
-     77.985077,
-     16.945813
+     77.995119,
+     16.957718
     ]
    ]
   ]
  },
  "bbox": [
-  77.985077,
-  16.945813,
-  79.069118,
-  17.916023
+  77.995119,
+  16.957718,
+  79.055986,
+  17.902873
  ],
  "properties": {
-  "title": "Built-up 1985-2023",
-  "description": "The first year each 30 m cell became built-up, from 1985 to 2023. Colour runs dark purple (built in or before 1985) through green to yellow (built in 2023); anywhere still not built by 2023 is transparent. Two sources are stitched together: 1985-2015 comes from WSF Evolution, which reads Landsat satellite images and measures settled area, and 2017-2023 comes from Google Open Buildings, which measures buildings themselves, counting a cell as built once buildings cover at least 15% of it in two years running. Because the two halves measure slightly different things, compare years within one era rather than across the 2015/16 join. Once a cell is marked built it stays built, so demolition and clearance do not show. There is no 2016 class: built-up that Google sees in 2016 but WSF missed (53.1 sq km, mostly dense low-rise) is dated 2015, which makes the 2015 increment (64.3 sq km) larger than that year's real growth (11.2 sq km).",
+  "title": "Built-up 1985-2026",
+  "description": "The first year each 10 m square became built-up, from 1985 to July 2026. Colour runs dark purple (built in or before 1985) through green to yellow (built in 2026); anywhere not built by July 2026 is transparent. The built-up shape is WSF Tracker's, read from Sentinel satellite images: it shows what was built by July 2016 and then each half-year after that. Years up to 2015 come from WSF Evolution, an older 30 m series read from Landsat images, so those years are blocky at 30 m. About 102 sq km that Tracker shows as built by July 2016 has no year in Evolution. Of that, 31 sq km lies within 30 m of a dated square and takes its year. The other 71 sq km (a tenth of the layer) takes the year of the nearest dated square, however far, so that year is an assumption and not a measurement. A few stand-alone patches therefore show an old year beside newer growth. Built-up that Evolution marked but Tracker does not (about 384 sq km of 30 m squares) is left out. 2016 means the second half of 2016, and 2026 the first half of 2026. Once a square is marked built it stays built, so demolition and clearance do not show.",
   "datetime": null,
   "start_datetime": "1985-01-01T00:00:00Z",
-  "end_datetime": "2023-12-31T23:59:59Z",
+  "end_datetime": "2026-12-31T23:59:59Z",
   "huo:date_known": true,
-  "license": "CC-BY 4.0",
-  "huo:date": "2023",
+  "license": "CC BY 4.0",
+  "huo:date": "2026",
   "huo:group": "builtup",
   "huo:kind": "raster",
-  "huo:source_name": "DLR WSF Evolution + Google Open Buildings 2.5D Temporal",
-  "huo:release": "2026-10-07",
+  "huo:source_name": "DLR / MindEarth WSF Tracker + DLR WSF Evolution",
+  "huo:release": "2026-12-31",
   "providers": [
    {
-    "name": "WSF Evolution (DLR, CC-BY 4.0); Open Buildings 2.5D Temporal (Google, CC-BY 4.0)",
+    "name": "WSF Tracker (DLR and MindEarth, CC BY 4.0); WSF Evolution (DLR, CC-BY 4.0)",
     "roles": [
      "producer"
     ],
-    "url": ""
+    "url": "https://source.coop/mindearth/wsf"
    }
   ]
  },
@@ -73,11 +73,15 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/builtup_first_year.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://source.coop/mindearth/wsf"
   }
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-10-07/builtup_first_year.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/built-up/2026-12-31/raster/builtup_first_year.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "data",
@@ -86,7 +90,7 @@
    "title": "Raster tiles (PMTiles)"
   },
   "tilejson": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-10-07/builtup_first_year.json",
+   "href": "https://tiles.urbanobservatory.in/c/built-up/2026-12-31/builtup_first_year.json",
    "type": "application/json",
    "roles": [
     "metadata"

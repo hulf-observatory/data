@@ -37,7 +37,7 @@
  ],
  "properties": {
   "title": "Proposed Regional Ring Road (RRR) | Central Line",
-  "description": "",
+  "description": "Proposed alignment of the 100 m wide Regional Ring Road, drawn from the list of coordinates at 100 m intervals (Annexure A) published by the Hyderabad Metropolitan Development Authority.",
   "datetime": null,
   "start_datetime": "2025-01-01T00:00:00Z",
   "end_datetime": "2025-12-31T23:59:59Z",
@@ -46,8 +46,17 @@
   "huo:date": "2025-10-14",
   "huo:group": "road_rail",
   "huo:kind": "vector",
-  "huo:source_name": "",
-  "huo:release": "2026-10-07"
+  "huo:source_name": "Hyderabad Metropolitan Development Authority (HMDA); line drawn by Hyderabad Urban Lab from the published coordinates",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "Proposed alignment: Hyderabad Metropolitan Development Authority, Annexure A. Drawn by Hyderabad Urban Lab.",
+    "roles": [
+     "producer"
+    ],
+    "url": "https://www.hmda.gov.in/proposed-alignment-of-100m-wide-regional-ring-road/"
+   }
+  ]
  },
  "links": [
   {
@@ -64,11 +73,15 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/rrr_central_line.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://www.hmda.gov.in/proposed-alignment-of-100m-wide-regional-ring-road/"
   }
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/rrr_central_line.2e933c36.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/rrr_central_line.2e933c36.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
@@ -76,7 +89,7 @@
    "title": "Vector tiles (PMTiles)"
   },
   "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/rrr_central_line.parquet",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/rrr_central_line.parquet",
    "type": "application/vnd.apache.parquet",
    "roles": [
     "data"

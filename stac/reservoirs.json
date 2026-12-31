@@ -7,44 +7,56 @@
   "coordinates": [
    [
     [
-     78.229531,
-     17.269528
+     78.228793,
+     17.26943
     ],
     [
-     78.376202,
-     17.269528
+     78.376312,
+     17.26943
     ],
     [
-     78.376202,
-     17.400783
+     78.376312,
+     17.404516
     ],
     [
-     78.229531,
-     17.400783
+     78.228793,
+     17.404516
     ],
     [
-     78.229531,
-     17.269528
+     78.228793,
+     17.26943
     ]
    ]
   ]
  },
  "bbox": [
-  78.229531,
-  17.269528,
-  78.376202,
-  17.400783
+  78.228793,
+  17.26943,
+  78.376312,
+  17.404516
  ],
  "properties": {
   "title": "Reservoirs",
-  "description": "",
-  "datetime": "2026-10-07T00:00:00Z",
-  "huo:date_known": false,
-  "license": "other",
+  "description": "Osman Sagar and Himayat Sagar, from the Government of Telangana's list of water bodies. Area is measured from the shape.",
+  "datetime": null,
+  "start_datetime": "2026-01-01T00:00:00Z",
+  "end_datetime": "2026-12-31T23:59:59Z",
+  "huo:date_known": true,
+  "license": "Public domain, as stated on OpenCity",
+  "huo:date": "2026-06-10",
   "huo:group": "water",
   "huo:kind": "vector",
-  "huo:source_name": "",
-  "huo:release": "2026-10-07"
+  "huo:source_name": "Government of Telangana, via OpenCity",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "Government of Telangana, via OpenCity (data.opencity.in).",
+    "roles": [
+     "producer"
+    ],
+    "url": "https://data.opencity.in/dataset/hyderabad-and-telangana-water-bodies"
+   }
+  ]
  },
  "links": [
   {
@@ -61,11 +73,15 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/reservoirs.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://data.opencity.in/dataset/hyderabad-and-telangana-water-bodies"
   }
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/reservoirs.ec72a442.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/reservoirs.f90109d9.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
@@ -73,7 +89,7 @@
    "title": "Vector tiles (PMTiles)"
   },
   "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/reservoirs.parquet",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/reservoirs.parquet",
    "type": "application/vnd.apache.parquet",
    "roles": [
     "data"

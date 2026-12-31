@@ -3,7 +3,7 @@
  "stac_version": "1.1.0",
  "id": "hyderabad-urban-observatory",
  "title": "Hyderabad Urban Observatory: Spatial Data Repository",
- "description": "Open spatial layers for the HMDA region. Release 2026-10-07. Each item carries its source's licence; see the README in the repository.",
+ "description": "Open spatial layers for the HMDA region. Release 2026-12-31. Each item carries its source's licence; see the README in the repository.",
  "links": [
   {
    "rel": "root",
@@ -25,7 +25,7 @@
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/ts_mandals.json",
    "type": "application/geo+json",
-   "title": "Mandal Boundary (TS Mandals)"
+   "title": "Mandal Boundary (621 Mandals)"
   },
   {
    "rel": "item",
@@ -103,7 +103,13 @@
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/ghmc_wards_150.json",
    "type": "application/geo+json",
-   "title": "GHMC Wards Boundary | 150 Wards"
+   "title": "GHMC Election Wards | 150 Wards | 2015"
+  },
+  {
+   "rel": "item",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/ghmc_census_wards_2011.json",
+   "type": "application/geo+json",
+   "title": "GHMC Census Wards | 2011"
   },
   {
    "rel": "item",
@@ -215,15 +221,9 @@
   },
   {
    "rel": "item",
-   "href": "https://hyderabad.urbanobservatory.in/data/stac/two_bhk_plots.json",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/two_bhk.json",
    "type": "application/geo+json",
-   "title": "2BHK Government Housing | Plot Locations"
-  },
-  {
-   "rel": "item",
-   "href": "https://hyderabad.urbanobservatory.in/data/stac/two_bhk_plot_centroids.json",
-   "type": "application/geo+json",
-   "title": "2BHK Government Housing | Plot Centroids"
+   "title": "2BHK Government Housing"
   },
   {
    "rel": "item",
@@ -305,27 +305,21 @@
   },
   {
    "rel": "item",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/landmarks_1942.json",
+   "type": "application/geo+json",
+   "title": "1942 City Map Landmarks"
+  },
+  {
+   "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/musi_river.json",
    "type": "application/geo+json",
    "title": "Musi River"
   },
   {
    "rel": "item",
-   "href": "https://hyderabad.urbanobservatory.in/data/stac/musi_alignment.json",
-   "type": "application/geo+json",
-   "title": "Musi Alignment"
-  },
-  {
-   "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/lakes_tanks.json",
    "type": "application/geo+json",
    "title": "Lakes and Tanks"
-  },
-  {
-   "rel": "item",
-   "href": "https://hyderabad.urbanobservatory.in/data/stac/lake_status_water_temporal.json",
-   "type": "application/geo+json",
-   "title": "Lake Status Water Temporal"
   },
   {
    "rel": "item",
@@ -337,7 +331,7 @@
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/builtup_first_year.json",
    "type": "application/geo+json",
-   "title": "Built-up 1985-2023"
+   "title": "Built-up 1985-2026"
   },
   {
    "rel": "item",
@@ -349,7 +343,7 @@
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/builtup_first_year_encoded.json",
    "type": "application/geo+json",
-   "title": "Built-up 1985-2023 (year-encoded)"
+   "title": "Built-up 1985-2026 (year-encoded)"
   },
   {
    "rel": "item",
@@ -425,6 +419,12 @@
   },
   {
    "rel": "item",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/topo_1975_56k7_se.json",
+   "type": "application/geo+json",
+   "title": "1975 56K7 SE"
+  },
+  {
+   "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/topo_2011_56k2.json",
    "type": "application/geo+json",
    "title": "2011 E44M2 56K2"
@@ -497,6 +497,24 @@
   },
   {
    "rel": "item",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1612_landuse.json",
+   "type": "application/geo+json",
+   "title": "1612 Land Use, Hyderabad"
+  },
+  {
+   "rel": "item",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1687_census_growth.json",
+   "type": "application/geo+json",
+   "title": "1687 Hyderabad (growth sketch, Census 1981 report)"
+  },
+  {
+   "rel": "item",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1787_census_growth.json",
+   "type": "application/geo+json",
+   "title": "1787 Hyderabad (growth sketch, Census 1981 report)"
+  },
+  {
+   "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1854_secunderabad.json",
    "type": "application/geo+json",
    "title": "1854 Plan of Secunderabad"
@@ -509,9 +527,9 @@
   },
   {
    "rel": "item",
-   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1908_municipal_survey.json",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1887_census_growth.json",
    "type": "application/geo+json",
-   "title": "1908 Hyderabad Municipal Survey"
+   "title": "1887 Hyderabad (growth sketch, Census 1981 report)"
   },
   {
    "rel": "item",
@@ -521,27 +539,99 @@
   },
   {
    "rel": "item",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1908_municipal_survey.json",
+   "type": "application/geo+json",
+   "title": "1912 Hyderabad Municipal Survey"
+  },
+  {
+   "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1914_hyderabad.json",
    "type": "application/geo+json",
    "title": "1914 Hyderabad"
   },
   {
    "rel": "item",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1914_baedeker_city.json",
+   "type": "application/geo+json",
+   "title": "1914 Hyderabad City (Baedeker)"
+  },
+  {
+   "rel": "item",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1915_landuse.json",
+   "type": "application/geo+json",
+   "title": "1915 Land Use, Hyderabad and Secunderabad"
+  },
+  {
+   "rel": "item",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1930_city_improvement.json",
+   "type": "application/geo+json",
+   "title": "1930 City Improvement Proposals, Hyderabad"
+  },
+  {
+   "rel": "item",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1941_city_suburbs.json",
+   "type": "application/geo+json",
+   "title": "1941 Hyderabad City & Suburbs"
+  },
+  {
+   "rel": "item",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1942_hyderabad_city.json",
+   "type": "application/geo+json",
+   "title": "1942 Map of Hyderabad City"
+  },
+  {
+   "rel": "item",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1944_master_plan.json",
+   "type": "application/geo+json",
+   "title": "1944 Master Plan for Greater Hyderabad"
+  },
+  {
+   "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1954_ne44_9.json",
    "type": "application/geo+json",
-   "title": "1954 NE44-9"
+   "title": "1955 NE44-9"
   },
   {
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1954_ne44_city_detail.json",
    "type": "application/geo+json",
-   "title": "1954 NE44 Hyderabad City Detail"
+   "title": "1955 NE44 Hyderabad City Detail"
   },
   {
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1956_secunderabad.json",
    "type": "application/geo+json",
    "title": "1956 Secunderabad"
+  },
+  {
+   "rel": "item",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1956_plan_hyderabad_city.json",
+   "type": "application/geo+json",
+   "title": "1956 Plan of Hyderabad City"
+  },
+  {
+   "rel": "item",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1959_census_growth.json",
+   "type": "application/geo+json",
+   "title": "1959 Hyderabad (growth sketch, Census 1981 report)"
+  },
+  {
+   "rel": "item",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1967_hyderabad_secunderabad.json",
+   "type": "application/geo+json",
+   "title": "1967 Hyderabad & Secunderabad"
+  },
+  {
+   "rel": "item",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1981_census_monuments.json",
+   "type": "application/geo+json",
+   "title": "1981 Historical Monuments (Census 1981 report)"
+  },
+  {
+   "rel": "item",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1981_census_ethnic_zones.json",
+   "type": "application/geo+json",
+   "title": "1981 Ethnic Zones (Census 1981 report)"
   },
   {
    "rel": "item",
@@ -794,42 +884,6 @@
    "href": "https://hyderabad.urbanobservatory.in/data/stac/anganwadi_telangana.json",
    "type": "application/geo+json",
    "title": "Anganwadi Centres"
-  },
-  {
-   "rel": "item",
-   "href": "https://hyderabad.urbanobservatory.in/data/stac/landmarks_1942.json",
-   "type": "application/geo+json",
-   "title": "1942 City Map Landmarks"
-  },
-  {
-   "rel": "item",
-   "href": "https://hyderabad.urbanobservatory.in/data/stac/topo_1975_56k7_se.json",
-   "type": "application/geo+json",
-   "title": "1975 56K7 SE"
-  },
-  {
-   "rel": "item",
-   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1915_landuse.json",
-   "type": "application/geo+json",
-   "title": "1915 Land Use, Hyderabad and Secunderabad"
-  },
-  {
-   "rel": "item",
-   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1930_city_improvement.json",
-   "type": "application/geo+json",
-   "title": "1930 City Improvement Proposals, Hyderabad"
-  },
-  {
-   "rel": "item",
-   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1942_hyderabad_city.json",
-   "type": "application/geo+json",
-   "title": "1942 Map of Hyderabad City"
-  },
-  {
-   "rel": "item",
-   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1944_master_plan.json",
-   "type": "application/geo+json",
-   "title": "1944 Master Plan for Greater Hyderabad"
   }
  ]
 }

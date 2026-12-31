@@ -1,0 +1,92 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "id": "map_1967_hyderabad_secunderabad",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     78.382505,
+     17.287014
+    ],
+    [
+     78.565982,
+     17.287014
+    ],
+    [
+     78.565982,
+     17.523101
+    ],
+    [
+     78.382505,
+     17.523101
+    ],
+    [
+     78.382505,
+     17.287014
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  78.382505,
+  17.287014,
+  78.565982,
+  17.523101
+ ],
+ "properties": {
+  "title": "1967 Hyderabad & Secunderabad",
+  "description": "'Hyderabad & Secunderabad', prepared in the Department of Geography by Mohammed Ahmed (source: Map Library, Centre for Urban Research, Osmania University) and printed at the Pilot Map Production Plant of Survey of India; based upon a Survey of India map, copyright Government of India 1967. A street map of the twin cities with an index grid (A-I, 1-11). Fitted to twenty points (bridges, stations, lakes and monuments), about 75 m RMS, worst 160 m.",
+  "datetime": null,
+  "start_datetime": "1967-01-01T00:00:00Z",
+  "end_datetime": "1967-12-31T23:59:59Z",
+  "huo:date_known": true,
+  "license": "© Government of India 1967, as printed on the sheet",
+  "huo:date": "1967",
+  "huo:group": "archive_maps",
+  "huo:kind": "raster",
+  "huo:source_name": "Department of Geography, Osmania University (Mohammed Ahmed); printed by Survey of India, 1967. Scan from the American Geographical Society Library, University of Wisconsin-Milwaukee Libraries",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "Hyderabad & Secunderabad, Department of Geography, Osmania University; © Government of India 1967. Scan: American Geographical Society Library, University of Wisconsin-Milwaukee Libraries.",
+    "roles": [
+     "producer"
+    ],
+    "url": "https://collections.lib.uwm.edu/digital/collection/agdm/id/10454/"
+   }
+  ]
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/catalog.json",
+   "type": "application/json"
+  },
+  {
+   "rel": "parent",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/catalog.json",
+   "type": "application/json"
+  },
+  {
+   "rel": "self",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1967_hyderabad_secunderabad.json",
+   "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://collections.lib.uwm.edu/digital/collection/agdm/id/10454/"
+  }
+ ],
+ "assets": {
+  "tilejson": {
+   "href": "https://tiles.urbanobservatory.in/c/archive-maps/2026-12-31/map_1967_hyderabad_secunderabad.json",
+   "type": "application/json",
+   "roles": [
+    "metadata"
+   ],
+   "title": "TileJSON"
+  }
+ }
+}

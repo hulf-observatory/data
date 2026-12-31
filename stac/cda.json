@@ -37,17 +37,17 @@
  ],
  "properties": {
   "title": "CDA",
-  "description": "CDA (Cyberabad Development Authority)Masterplan available in PDF format. Digitised by Teja Malladi",
-  "datetime": "2026-10-07T00:00:00Z",
+  "description": "Cyberabad Development Authority (CDA) boundary. Traced by Hyderabad Urban Lab from the Cyberabad Development Authority master plan sheets published by the Hyderabad Metropolitan Development Authority.",
+  "datetime": "2026-12-31T00:00:00Z",
   "huo:date_known": false,
-  "license": "other",
+  "license": "CC BY 4.0",
   "huo:group": "old_boundaries",
   "huo:kind": "vector",
-  "huo:source_name": "Hyderabad Metropolitan Development Authority",
-  "huo:release": "2026-10-07",
+  "huo:source_name": "Hyderabad Metropolitan Development Authority; boundary traced by Hyderabad Urban Lab",
+  "huo:release": "2026-12-31",
   "providers": [
    {
-    "name": "Hyderabad Metropolitan Development Authority",
+    "name": "Boundary traced by Hyderabad Urban Lab from the Cyberabad Development Authority master plan sheets published by the Hyderabad Metropolitan Development Authority (https://masterplan.hmda.gov.in/masterplancda). Tracing released under CC BY 4.0.",
     "roles": [
      "producer"
     ],
@@ -78,7 +78,7 @@
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/cda.97b0af8d.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/cda.39a2d60e.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
@@ -86,7 +86,7 @@
    "title": "Vector tiles (PMTiles)"
   },
   "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/cda.parquet",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/cda.parquet",
    "type": "application/vnd.apache.parquet",
    "roles": [
     "data"

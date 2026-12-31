@@ -37,21 +37,21 @@
  ],
  "properties": {
   "title": "District Boundary (10 Districts)",
-  "description": "Vector file of the boundary downloaded and processed by Teja Malladi from Telangana Remote Sensing Application Centre (TGRAC)(https://www.tgrac.telangana.gov.in/trac/webgis.php)",
-  "datetime": "2026-10-07T00:00:00Z",
+  "description": "The 10 districts of Telangana before the districts were reorganised.",
+  "datetime": "2026-12-31T00:00:00Z",
   "huo:date_known": false,
   "license": "other",
   "huo:group": "old_boundaries",
   "huo:kind": "vector",
-  "huo:source_name": "Telangana Remote Sensing Applications Centre",
-  "huo:release": "2026-10-07",
+  "huo:source_name": "Survey of India",
+  "huo:release": "2026-12-31",
   "providers": [
    {
-    "name": "Telangana Remote Sensing Applications Centre",
+    "name": "Survey of India.",
     "roles": [
      "producer"
     ],
-    "url": "https://tgrac.telangana.gov.in/trac/"
+    "url": "https://www.surveyofindia.gov.in/"
    }
   ]
  },
@@ -73,12 +73,12 @@
   },
   {
    "rel": "via",
-   "href": "https://tgrac.telangana.gov.in/trac/"
+   "href": "https://www.surveyofindia.gov.in/"
   }
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/districts_10.add878c2.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/districts_10.add878c2.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
@@ -86,7 +86,7 @@
    "title": "Vector tiles (PMTiles)"
   },
   "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/districts_10.parquet",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/districts_10.parquet",
    "type": "application/vnd.apache.parquet",
    "roles": [
     "data"

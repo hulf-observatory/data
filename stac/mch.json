@@ -37,17 +37,17 @@
  ],
  "properties": {
   "title": "MCH",
-  "description": "MCH (Municipal Corporation of Hyderabad) boundary available as PDF format. Digitised by Teja Malladi",
-  "datetime": "2026-10-07T00:00:00Z",
+  "description": "Municipal Corporation of Hyderabad (MCH) boundary. Traced by Hyderabad Urban Lab from the Hyderabad Metropolitan Development Authority's commercial roads map (PDF).",
+  "datetime": "2026-12-31T00:00:00Z",
   "huo:date_known": false,
-  "license": "other",
+  "license": "CC BY 4.0",
   "huo:group": "old_boundaries",
   "huo:kind": "vector",
-  "huo:source_name": "Hyderabad Metropolitan Development Authority",
-  "huo:release": "2026-10-07",
+  "huo:source_name": "Hyderabad Metropolitan Development Authority; boundary traced by Hyderabad Urban Lab",
+  "huo:release": "2026-12-31",
   "providers": [
    {
-    "name": "Hyderabad Metropolitan Development Authority",
+    "name": "Boundary traced by Hyderabad Urban Lab from the Hyderabad Metropolitan Development Authority's commercial roads map (PDF) (https://www.hmda.gov.in/wp-content/uploads/2020/07/Commercial-roads.pdf). Tracing released under CC BY 4.0.",
     "roles": [
      "producer"
     ],
@@ -78,7 +78,7 @@
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/mch.c5802662.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/mch.c6a05093.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
@@ -86,7 +86,7 @@
    "title": "Vector tiles (PMTiles)"
   },
   "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/mch.parquet",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/mch.parquet",
    "type": "application/vnd.apache.parquet",
    "roles": [
     "data"

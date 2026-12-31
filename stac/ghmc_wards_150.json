@@ -36,18 +36,21 @@
   17.561001
  ],
  "properties": {
-  "title": "GHMC Wards Boundary | 150 Wards",
-  "description": "Digitised at Hyderabad Urban Lab",
-  "datetime": "2026-10-07T00:00:00Z",
-  "huo:date_known": false,
-  "license": "other",
+  "title": "GHMC Election Wards | 150 Wards | 2015",
+  "description": "The 150 election wards of the Greater Hyderabad Municipal Corporation, with circle and zone. Boundaries drawn by Hyderabad Urban Lab. For Census 2011 figures use the GHMC Census Wards layer.",
+  "datetime": null,
+  "start_datetime": "2015-01-01T00:00:00Z",
+  "end_datetime": "2015-12-31T23:59:59Z",
+  "huo:date_known": true,
+  "license": "CC BY 4.0",
+  "huo:date": "2015",
   "huo:group": "old_boundaries",
   "huo:kind": "vector",
-  "huo:source_name": "Census of India, 2011",
-  "huo:release": "2026-10-07",
+  "huo:source_name": "Boundaries drawn by Hyderabad Urban Lab",
+  "huo:release": "2026-12-31",
   "providers": [
    {
-    "name": "Census of India, 2011",
+    "name": "Boundaries drawn by Hyderabad Urban Lab. Released under CC BY 4.0.",
     "roles": [
      "producer"
     ],
@@ -78,7 +81,7 @@
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/ghmc_wards_150.2870afa1.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ghmc_wards_150.bf5859ea.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
@@ -86,7 +89,7 @@
    "title": "Vector tiles (PMTiles)"
   },
   "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/ghmc_wards_150.parquet",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ghmc_wards_150.parquet",
    "type": "application/vnd.apache.parquet",
    "roles": [
     "data"

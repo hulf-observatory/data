@@ -7,54 +7,54 @@
   "coordinates": [
    [
     [
-     77.985077,
-     16.945813
+     77.995119,
+     16.957718
     ],
     [
-     79.069118,
-     16.945813
+     79.055986,
+     16.957718
     ],
     [
-     79.069118,
-     17.916023
+     79.055986,
+     17.902873
     ],
     [
-     77.985077,
-     17.916023
+     77.995119,
+     17.902873
     ],
     [
-     77.985077,
-     16.945813
+     77.995119,
+     16.957718
     ]
    ]
   ]
  },
  "bbox": [
-  77.985077,
-  16.945813,
-  79.069118,
-  17.916023
+  77.995119,
+  16.957718,
+  79.055986,
+  17.902873
  ],
  "properties": {
-  "title": "Built-up 1985-2023 (year-encoded)",
-  "description": "Data companion to Built-up 1985-2023: lossless PNG tiles whose red channel encodes the first built-up year per cell. Not for direct display.",
+  "title": "Built-up 1985-2026 (year-encoded)",
+  "description": "Data companion to Built-up 1985-2026: lossless PNG tiles whose red channel encodes the first built-up year per square. Not for direct display.",
   "datetime": null,
   "start_datetime": "1985-01-01T00:00:00Z",
-  "end_datetime": "2023-12-31T23:59:59Z",
+  "end_datetime": "2026-12-31T23:59:59Z",
   "huo:date_known": true,
-  "license": "CC-BY 4.0",
-  "huo:date": "2023",
+  "license": "CC BY 4.0",
+  "huo:date": "2026",
   "huo:group": "builtup",
   "huo:kind": "raster",
-  "huo:source_name": "DLR WSF Evolution + Google Open Buildings 2.5D Temporal",
-  "huo:release": "2026-10-07",
+  "huo:source_name": "DLR / MindEarth WSF Tracker + DLR WSF Evolution",
+  "huo:release": "2026-12-31",
   "providers": [
    {
-    "name": "WSF Evolution (DLR, CC-BY 4.0); Open Buildings 2.5D Temporal (Google, CC-BY 4.0)",
+    "name": "WSF Tracker (DLR and MindEarth, CC BY 4.0); WSF Evolution (DLR, CC-BY 4.0)",
     "roles": [
      "producer"
     ],
-    "url": ""
+    "url": "https://source.coop/mindearth/wsf"
    }
   ]
  },
@@ -73,11 +73,15 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/builtup_first_year_encoded.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://source.coop/mindearth/wsf"
   }
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-10-07/builtup_first_year_encoded.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/built-up/2026-12-31/raster/builtup_first_year_encoded.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "data",
@@ -86,7 +90,7 @@
    "title": "Raster tiles (PMTiles)"
   },
   "tilejson": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-10-07/builtup_first_year_encoded.json",
+   "href": "https://tiles.urbanobservatory.in/c/built-up/2026-12-31/builtup_first_year_encoded.json",
    "type": "application/json",
    "roles": [
     "metadata"

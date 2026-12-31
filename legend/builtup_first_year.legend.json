@@ -1,14 +1,20 @@
 {
  "layer": "builtup_first_year",
- "variant": "cleaned (stability pair + despeckle) - primary",
  "type": "categorical-sequential",
- "title": "First year built-up (1985-2023)",
- "nodata": "transparent = not built by 2023",
- "note": "1985 = built in or before 1985. 1985-2015 WSF Evolution (30 m Landsat); 2017-2023 Open Buildings Temporal (Sentinel-2) - method changes across the 2015/2017 seam. There is no 2016 class: built-up that Open Buildings sees in 2016 but WSF missed is dated 2015.",
+ "title": "First year built-up (1985-2026)",
+ "nodata": "transparent = not built by July 2026",
+ "note": "1985 = built in or before 1985. Shape: WSF Tracker (10 m, Sentinel-1/2), built-up by July 2026. Years to 2015 are WSF Evolution's (30 m Landsat) where it has one; squares Tracker shows built by July 2016 that Evolution lacks take the year of the nearest dated square (assumed, not measured). 2016 = second half of 2016; 2026 = first half of 2026.",
  "classes": [],
+ "source_of_year_sq_km": {
+  "wsf_evolution": 410.9,
+  "evolution_square_within_30m": 30.8,
+  "nearest_connected_assumed": 17.2,
+  "nearest_across_gap_assumed": 54.2,
+  "wsf_tracker_2016h2_to_2026h1": 197.5
+ },
  "encoded_companion": {
-  "file": "builtup_first_year_encoded.pmtiles",
-  "decode": "alpha 0 = never built; R >= 5 -> year = R + 1980 (5 = 1985 or earlier ... 43 = 2023); G and B unused"
+  "file": "builtup_first_year_1985_2026_encoded.pmtiles",
+  "decode": "alpha 0 = never built; R >= 5 -> year = R + 1980 (5 = 1985 or earlier ... 46 = 2026); G and B unused"
  },
  "stops": [
   {
@@ -21,150 +27,162 @@
   },
   {
    "year": 1987,
-   "color": "#481467"
+   "color": "#471365"
   },
   {
    "year": 1988,
-   "color": "#481d6f"
+   "color": "#481b6d"
   },
   {
    "year": 1989,
-   "color": "#482576"
+   "color": "#482374"
   },
   {
    "year": 1990,
-   "color": "#472e7c"
+   "color": "#472c7a"
   },
   {
    "year": 1991,
-   "color": "#453781"
+   "color": "#46337f"
   },
   {
    "year": 1992,
-   "color": "#423f85"
+   "color": "#443a83"
   },
   {
    "year": 1993,
-   "color": "#404688"
+   "color": "#424186"
   },
   {
    "year": 1994,
-   "color": "#3d4e8a"
+   "color": "#3e4989"
   },
   {
    "year": 1995,
-   "color": "#39558c"
+   "color": "#3c508b"
   },
   {
    "year": 1996,
-   "color": "#365d8d"
+   "color": "#39568c"
   },
   {
    "year": 1997,
-   "color": "#33638d"
+   "color": "#365d8d"
   },
   {
    "year": 1998,
-   "color": "#306a8e"
+   "color": "#32648e"
   },
   {
    "year": 1999,
-   "color": "#2d718e"
+   "color": "#306a8e"
   },
   {
    "year": 2000,
-   "color": "#2a778e"
+   "color": "#2d708e"
   },
   {
    "year": 2001,
-   "color": "#287d8e"
+   "color": "#2b758e"
   },
   {
    "year": 2002,
-   "color": "#25838e"
+   "color": "#287c8e"
   },
   {
    "year": 2003,
-   "color": "#238a8d"
+   "color": "#26828e"
   },
   {
    "year": 2004,
-   "color": "#21918c"
+   "color": "#24878e"
   },
   {
    "year": 2005,
-   "color": "#1f968b"
+   "color": "#228d8d"
   },
   {
    "year": 2006,
-   "color": "#1e9d89"
+   "color": "#20938c"
   },
   {
    "year": 2007,
-   "color": "#20a386"
+   "color": "#1f998a"
   },
   {
    "year": 2008,
-   "color": "#23a983"
+   "color": "#1f9f88"
   },
   {
    "year": 2009,
-   "color": "#29af7f"
+   "color": "#20a486"
   },
   {
    "year": 2010,
-   "color": "#32b67a"
+   "color": "#25ab82"
   },
   {
    "year": 2011,
-   "color": "#3dbc74"
+   "color": "#2ab07f"
   },
   {
    "year": 2012,
-   "color": "#48c16e"
+   "color": "#32b67a"
   },
   {
    "year": 2013,
-   "color": "#56c667"
+   "color": "#3bbb75"
   },
   {
    "year": 2014,
-   "color": "#65cb5e"
+   "color": "#48c16e"
   },
   {
    "year": 2015,
-   "color": "#75d054"
+   "color": "#54c568"
   },
   {
    "year": 2016,
-   "color": "#84d44b"
+   "color": "#60ca60"
   },
   {
    "year": 2017,
-   "color": "#95d840"
+   "color": "#6ece58"
   },
   {
    "year": 2018,
-   "color": "#a8db34"
+   "color": "#7fd34e"
   },
   {
    "year": 2019,
-   "color": "#bade28"
+   "color": "#8ed645"
   },
   {
    "year": 2020,
-   "color": "#cae11f"
+   "color": "#9dd93b"
   },
   {
    "year": 2021,
-   "color": "#dde318"
+   "color": "#addc30"
   },
   {
    "year": 2022,
-   "color": "#efe51c"
+   "color": "#c0df25"
   },
   {
    "year": 2023,
+   "color": "#d0e11c"
+  },
+  {
+   "year": 2024,
+   "color": "#dfe318"
+  },
+  {
+   "year": 2025,
+   "color": "#efe51c"
+  },
+  {
+   "year": 2026,
    "color": "#fde725"
   }
  ]

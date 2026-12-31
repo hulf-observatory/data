@@ -42,12 +42,21 @@
   "start_datetime": "1944-01-01T00:00:00Z",
   "end_datetime": "1944-12-31T23:59:59Z",
   "huo:date_known": true,
-  "license": "other",
+  "license": "All rights reserved; available for research and educational use (MIT Libraries, Dome)",
   "huo:date": "1944",
   "huo:group": "archive_maps",
   "huo:kind": "raster",
-  "huo:source_name": "",
-  "huo:release": "2026-11-03"
+  "huo:source_name": "Muhammad Fayyazuddin; Hyderabad Urban Development Authority. Scan from MIT Libraries, Dome, 'Architecture in Hyderabad, India'",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "Master Plan for Greater Hyderabad 1944, Muhammad Fayyazuddin; Hyderabad Urban Development Authority. Scan: MIT Libraries (Dome), Architecture in Hyderabad, India.",
+    "roles": [
+     "producer"
+    ],
+    "url": "https://dome.mit.edu/handle/1721.3/20306"
+   }
+  ]
  },
  "links": [
   {
@@ -64,20 +73,15 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1944_master_plan.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://dome.mit.edu/handle/1721.3/20306"
   }
  ],
  "assets": {
-  "pmtiles": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-11-03/map_1944_master_plan.pmtiles",
-   "type": "application/vnd.pmtiles",
-   "roles": [
-    "data",
-    "visual"
-   ],
-   "title": "Raster tiles (PMTiles)"
-  },
   "tilejson": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-11-03/map_1944_master_plan.json",
+   "href": "https://tiles.urbanobservatory.in/c/archive-maps/2026-12-31/map_1944_master_plan.json",
    "type": "application/json",
    "roles": [
     "metadata"

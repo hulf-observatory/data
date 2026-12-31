@@ -1,0 +1,100 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "id": "ghmc_census_wards_2011",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     78.238985,
+     17.285636
+    ],
+    [
+     78.621715,
+     17.285636
+    ],
+    [
+     78.621715,
+     17.56169
+    ],
+    [
+     78.238985,
+     17.56169
+    ],
+    [
+     78.238985,
+     17.285636
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  78.238985,
+  17.285636,
+  78.621715,
+  17.56169
+ ],
+ "properties": {
+  "title": "GHMC Census Wards | 2011",
+  "description": "The 150 wards of the Greater Hyderabad Municipal Corporation used in the Census of India, 2011, with the Census figures for each ward: the Primary Census Abstract (households, population, Scheduled Castes and Tribes, literacy, workers) and the Houselisting and Housing tables (condition and materials of the house, rooms, ownership, drinking water, latrine, bathing and kitchen facilities), as numbers of households. These are not the same as GHMC's later election wards. Two areas the Census counts as separate towns are included as one shape each, with their own Primary Census Abstract figures but no housing tables: Osmania University and Secunderabad Cantonment (its outline fitted to the ward edges). Ward boundaries drawn by Hyderabad Urban Lab from Census of India, 2011.",
+  "datetime": null,
+  "start_datetime": "2011-01-01T00:00:00Z",
+  "end_datetime": "2011-12-31T23:59:59Z",
+  "huo:date_known": true,
+  "license": "Boundaries: CC BY 4.0 (Hyderabad Urban Lab). Figures: Census of India, 2011",
+  "huo:date": "2011",
+  "huo:group": "old_boundaries",
+  "huo:kind": "vector",
+  "huo:source_name": "Census of India, 2011 (Primary Census Abstract; Houselisting and Housing tables); ward boundaries drawn by Hyderabad Urban Lab",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "Census of India, 2011 (Primary Census Abstract; Houselisting and Housing tables). Ward boundaries drawn by Hyderabad Urban Lab.",
+    "roles": [
+     "producer"
+    ],
+    "url": "https://censusindia.gov.in/census.website/"
+   }
+  ]
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/catalog.json",
+   "type": "application/json"
+  },
+  {
+   "rel": "parent",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/catalog.json",
+   "type": "application/json"
+  },
+  {
+   "rel": "self",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/ghmc_census_wards_2011.json",
+   "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://censusindia.gov.in/census.website/"
+  }
+ ],
+ "assets": {
+  "pmtiles": {
+   "href": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ghmc_census_wards_2011.908e7b7d.pmtiles",
+   "type": "application/vnd.pmtiles",
+   "roles": [
+    "visual"
+   ],
+   "title": "Vector tiles (PMTiles)"
+  },
+  "data": {
+   "href": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ghmc_census_wards_2011.parquet",
+   "type": "application/vnd.apache.parquet",
+   "roles": [
+    "data"
+   ],
+   "title": "GeoParquet"
+  }
+ }
+}

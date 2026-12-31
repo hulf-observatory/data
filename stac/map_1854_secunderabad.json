@@ -37,16 +37,26 @@
  ],
  "properties": {
   "title": "1854 Plan of Secunderabad",
-  "description": "",
+  "description": "'No. 52 Plan of Secunderabad', from 'An atlas of the southern part of India', Pharaoh & Co., Madras, 1854. Placed on the map by Hyderabad Urban Lab.",
   "datetime": null,
   "start_datetime": "1854-01-01T00:00:00Z",
   "end_datetime": "1854-12-31T23:59:59Z",
   "huo:date_known": true,
-  "license": "other",
+  "license": "Public domain",
+  "huo:date": "1854",
   "huo:group": "archive_maps",
   "huo:kind": "raster",
-  "huo:source_name": "",
-  "huo:release": "2026-10-07"
+  "huo:source_name": "Pharaoh & Co., Madras (1854); scan from Stanford University Libraries",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "An atlas of the southern part of India, Pharaoh & Co., Madras, 1854. Image from the Map Collections courtesy Stanford University Libraries. Public domain.",
+    "roles": [
+     "producer"
+    ],
+    "url": "https://purl.stanford.edu/xp133yg8608"
+   }
+  ]
  },
  "links": [
   {
@@ -63,20 +73,15 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1854_secunderabad.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://purl.stanford.edu/xp133yg8608"
   }
  ],
  "assets": {
-  "pmtiles": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-10-07/map_1854_secunderabad.pmtiles",
-   "type": "application/vnd.pmtiles",
-   "roles": [
-    "data",
-    "visual"
-   ],
-   "title": "Raster tiles (PMTiles)"
-  },
   "tilejson": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-10-07/map_1854_secunderabad.json",
+   "href": "https://tiles.urbanobservatory.in/c/archive-maps/2026-12-31/map_1854_secunderabad.json",
    "type": "application/json",
    "roles": [
     "metadata"

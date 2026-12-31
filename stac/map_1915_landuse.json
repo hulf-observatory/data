@@ -42,12 +42,21 @@
   "start_datetime": "1915-01-01T00:00:00Z",
   "end_datetime": "1915-12-31T23:59:59Z",
   "huo:date_known": true,
-  "license": "other",
+  "license": "All rights reserved; available for research and educational use (MIT Libraries, Dome)",
   "huo:date": "1915",
   "huo:group": "archive_maps",
   "huo:kind": "raster",
-  "huo:source_name": "",
-  "huo:release": "2026-11-03"
+  "huo:source_name": "City Improvement Board; scan from MIT Libraries, Dome, 'Architecture in Hyderabad, India'",
+  "huo:release": "2026-12-31",
+  "providers": [
+   {
+    "name": "Land Use Map of Hyderabad and Secunderabad in 1915, City Improvement Board. Scan: MIT Libraries (Dome), Architecture in Hyderabad, India.",
+    "roles": [
+     "producer"
+    ],
+    "url": "https://dome.mit.edu/handle/1721.3/20140"
+   }
+  ]
  },
  "links": [
   {
@@ -64,20 +73,15 @@
    "rel": "self",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/map_1915_landuse.json",
    "type": "application/geo+json"
+  },
+  {
+   "rel": "via",
+   "href": "https://dome.mit.edu/handle/1721.3/20140"
   }
  ],
  "assets": {
-  "pmtiles": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-11-03/map_1915_landuse.pmtiles",
-   "type": "application/vnd.pmtiles",
-   "roles": [
-    "data",
-    "visual"
-   ],
-   "title": "Raster tiles (PMTiles)"
-  },
   "tilejson": {
-   "href": "https://hyd-tiles.hulf-observatory.workers.dev/r/2026-11-03/map_1915_landuse.json",
+   "href": "https://tiles.urbanobservatory.in/c/archive-maps/2026-12-31/map_1915_landuse.json",
    "type": "application/json",
    "roles": [
     "metadata"

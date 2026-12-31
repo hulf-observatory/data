@@ -38,16 +38,16 @@
  "properties": {
   "title": "Basins Level 10",
   "description": "Processed and uploaded by Teja Malladi",
-  "datetime": "2026-10-07T00:00:00Z",
+  "datetime": "2026-12-31T00:00:00Z",
   "huo:date_known": false,
-  "license": "other",
+  "license": "HydroSHEDS v1 licence: free to use with attribution; not for redistribution as stand-alone data",
   "huo:group": "basins",
   "huo:kind": "vector",
-  "huo:source_name": "HydroSHEDS",
-  "huo:release": "2026-10-07",
+  "huo:source_name": "HydroBASINS v1.c (HydroSHEDS), World Wildlife Fund",
+  "huo:release": "2026-12-31",
   "providers": [
    {
-    "name": "HydroSHEDS",
+    "name": "Lehner, B., Grill G. (2013): Global river hydrography and network routing: baseline data and new approaches to study the world's large river systems. Hydrological Processes, 27(15): 2171-2186. Data is available at www.hydrosheds.org. Incorporates data from the HydroSHEDS version 1 database, © World Wildlife Fund, Inc. (2006-2022), used under license.",
     "roles": [
      "producer"
     ],
@@ -78,7 +78,7 @@
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/hydrobasins_l10.b1e2e3eb.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/hydrobasins_l10.8c465fde.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
@@ -86,7 +86,7 @@
    "title": "Vector tiles (PMTiles)"
   },
   "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/hydrobasins_l10.parquet",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/hydrobasins_l10.parquet",
    "type": "application/vnd.apache.parquet",
    "roles": [
     "data"

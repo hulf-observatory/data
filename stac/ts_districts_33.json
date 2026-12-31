@@ -37,17 +37,20 @@
  ],
  "properties": {
   "title": "District Boundary (TS 33 Districts)",
-  "description": "New District and Mandal shapefiles available on Open Telangana Data Portal on Open Government Data Licence. Dataset processed by Teja Malladi.",
-  "datetime": "2026-10-07T00:00:00Z",
-  "huo:date_known": false,
-  "license": "other",
+  "description": "Boundaries of the 33 districts of Telangana, from the Open Data Telangana portal as last updated there on 18 August 2025. Downloaded on 25 December 2026 and published without edits.",
+  "datetime": null,
+  "start_datetime": "2025-01-01T00:00:00Z",
+  "end_datetime": "2025-12-31T23:59:59Z",
+  "huo:date_known": true,
+  "license": "Government Open Data License – India",
+  "huo:date": "2025-08-18",
   "huo:group": "boundaries",
   "huo:kind": "vector",
-  "huo:source_name": "Open Data Telangana",
-  "huo:release": "2026-10-07",
+  "huo:source_name": "Government of Telangana, via Open Data Telangana",
+  "huo:release": "2026-12-31",
   "providers": [
    {
-    "name": "Open Data Telangana",
+    "name": "Government of Telangana, 2025, Telangana District and Mandal Shape Files, Open Data Telangana, 18/08, https://data.telangana.gov.in/telangana-district-and-mandal-shape-files. Published under Government Open Data License – India: https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
     "roles": [
      "producer"
     ],
@@ -78,7 +81,7 @@
  ],
  "assets": {
   "pmtiles": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/ts_districts_33.415d97cc.pmtiles",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ts_districts_33.7a8413f8.pmtiles",
    "type": "application/vnd.pmtiles",
    "roles": [
     "visual"
@@ -86,7 +89,7 @@
    "title": "Vector tiles (PMTiles)"
   },
   "data": {
-   "href": "https://hyderabad.urbanobservatory.in/data/vector/ts_districts_33.parquet",
+   "href": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ts_districts_33.parquet",
    "type": "application/vnd.apache.parquet",
    "roles": [
     "data"
