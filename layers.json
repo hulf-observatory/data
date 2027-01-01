@@ -74,7 +74,7 @@
   },
   {
    "id": "basins",
-   "title": "Basins Level 4 - 12",
+   "title": "Catchments",
    "order": 14
   },
   {
@@ -109,7 +109,7 @@
   }
  ],
  "release": "2026-12-31",
- "generated": "2026-12-31T18:45:15+05:30",
+ "generated": "2027-01-01T14:25:39+05:30",
  "data_base": "https://hyderabad.urbanobservatory.in/data/",
  "tiles_worker": "https://tiles.urbanobservatory.in",
  "coop_base": "https://data.source.coop/hyderabad-urban-observatory",
@@ -4764,383 +4764,123 @@
    "coop_product": "built-up"
   },
   {
-   "id": "hydrobasins_l04",
-   "title": "Basins Level 4",
+   "id": "catchments_large",
+   "title": "Catchments: Large",
    "group": "basins",
    "order": 580,
    "kind": "vector",
    "geom": "polygon",
-   "source_layer": "hydrobasins_l04",
+   "source_layer": "catchments_large",
    "minzoom": 0,
    "maxzoom": 16,
    "bounds": [
-    78.004466,
-    16.965172,
-    79.050168,
-    17.896693
+    77.78159,
+    16.769354,
+    79.170054,
+    18.003154
    ],
    "center": [
-    78.544006,
-    17.882045
+    77.934265,
+    17.437131
    ],
-   "feature_count": 2,
+   "feature_count": 17,
    "fields": [
     {
-     "name": "HYBAS_ID",
+     "name": "id",
      "type": "number"
     },
     {
-     "name": "NEXT_DOWN",
+     "name": "parent",
      "type": "number"
     },
     {
-     "name": "NEXT_SINK",
+     "name": "area_sqkm",
      "type": "number"
     },
     {
-     "name": "MAIN_BAS",
+     "name": "drains_sqkm",
      "type": "number"
     },
     {
-     "name": "DIST_SINK",
-     "type": "number"
-    },
-    {
-     "name": "DIST_MAIN",
-     "type": "number"
-    },
-    {
-     "name": "SUB_AREA",
-     "type": "number"
-    },
-    {
-     "name": "UP_AREA",
-     "type": "number"
-    },
-    {
-     "name": "PFAF_ID",
-     "type": "number"
-    },
-    {
-     "name": "ENDO",
-     "type": "number"
-    },
-    {
-     "name": "COAST",
-     "type": "number"
-    },
-    {
-     "name": "ORDER",
-     "type": "number"
-    },
-    {
-     "name": "SORT",
+     "name": "at_edge",
      "type": "number"
     }
    ],
-   "description": "Processed and uploaded by Teja Malladi",
-   "source_name": "HydroBASINS v1.c (HydroSHEDS), World Wildlife Fund",
-   "source_url": "https://www.hydrosheds.org/products/hydrobasins",
-   "attribution": "Lehner, B., Grill G. (2013): Global river hydrography and network routing: baseline data and new approaches to study the world's large river systems. Hydrological Processes, 27(15): 2171-2186. Data is available at www.hydrosheds.org. Incorporates data from the HydroSHEDS version 1 database, © World Wildlife Fund, Inc. (2006-2022), used under license.",
-   "date": "",
-   "licence": "HydroSHEDS v1 licence: free to use with attribution; not for redistribution as stand-alone data",
+   "description": "Catchments worked out by Hyderabad Urban Lab from a 15 m ground elevation model (GEM-15): the land that drains to one stretch of stream, between one meeting of streams and the next. This size is cut where streams drain at least 500 sq km. The four sizes fit inside each other. Streams stop at the 590 lakes of 0.25 sq km or more, and a lake's water area belongs to the catchment of the biggest stream flowing into it. They show where water would run by the shape of the ground alone; drains, culverts and walls are not in the model. Edges follow the 15 m squares of the elevation model.",
+   "source_name": "Made by Hyderabad Urban Lab from Google GEM-15 elevation (15 m)",
+   "source_url": "",
+   "attribution": "Made by Hyderabad Urban Lab. Elevation: Google GEM-15, 15 m, CC BY 4.0.",
+   "date": "2027",
+   "licence": "CC BY 4.0",
    "default_visible": false,
    "style": {
     "color": "#1b9e77",
     "fill": false,
     "fill_opacity": 0.15,
-    "line_width": 2.4,
+    "line_width": 2.6,
     "icon": null,
     "palette": null
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/hydrobasins_l04.d637e33c.pmtiles",
+   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/catchments_large.fa64d209.pmtiles",
    "download": {
-    "parquet": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/hydrobasins_l04.parquet"
+    "parquet": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/catchments_large.parquet"
    },
    "coop_product": "water-terrain"
   },
   {
-   "id": "hydrobasins_l05",
-   "title": "Basins Level 5",
+   "id": "catchments_medium",
+   "title": "Catchments: Medium",
    "group": "basins",
    "order": 590,
    "kind": "vector",
    "geom": "polygon",
-   "source_layer": "hydrobasins_l05",
+   "source_layer": "catchments_medium",
    "minzoom": 0,
    "maxzoom": 16,
    "bounds": [
-    78.004466,
-    16.965172,
-    79.050168,
-    17.896693
+    77.846456,
+    16.775783,
+    79.166205,
+    18.000239
    ],
    "center": [
-    78.544006,
-    17.882045
+    79.032898,
+    17.683278
    ],
-   "feature_count": 4,
+   "feature_count": 168,
    "fields": [
     {
-     "name": "HYBAS_ID",
+     "name": "id",
      "type": "number"
     },
     {
-     "name": "NEXT_DOWN",
+     "name": "parent",
      "type": "number"
     },
     {
-     "name": "NEXT_SINK",
+     "name": "area_sqkm",
      "type": "number"
     },
     {
-     "name": "MAIN_BAS",
+     "name": "drains_sqkm",
      "type": "number"
     },
     {
-     "name": "DIST_SINK",
-     "type": "number"
-    },
-    {
-     "name": "DIST_MAIN",
-     "type": "number"
-    },
-    {
-     "name": "SUB_AREA",
-     "type": "number"
-    },
-    {
-     "name": "UP_AREA",
-     "type": "number"
-    },
-    {
-     "name": "PFAF_ID",
-     "type": "number"
-    },
-    {
-     "name": "ENDO",
-     "type": "number"
-    },
-    {
-     "name": "COAST",
-     "type": "number"
-    },
-    {
-     "name": "ORDER",
-     "type": "number"
-    },
-    {
-     "name": "SORT",
+     "name": "at_edge",
      "type": "number"
     }
    ],
-   "description": "Processed and uploaded by Teja Malladi",
-   "source_name": "HydroBASINS v1.c (HydroSHEDS), World Wildlife Fund",
-   "source_url": "https://www.hydrosheds.org/products/hydrobasins",
-   "attribution": "Lehner, B., Grill G. (2013): Global river hydrography and network routing: baseline data and new approaches to study the world's large river systems. Hydrological Processes, 27(15): 2171-2186. Data is available at www.hydrosheds.org. Incorporates data from the HydroSHEDS version 1 database, © World Wildlife Fund, Inc. (2006-2022), used under license.",
-   "date": "",
-   "licence": "HydroSHEDS v1 licence: free to use with attribution; not for redistribution as stand-alone data",
+   "description": "Catchments worked out by Hyderabad Urban Lab from a 15 m ground elevation model (GEM-15): the land that drains to one stretch of stream, between one meeting of streams and the next. This size is cut where streams drain at least 50 sq km. The four sizes fit inside each other. Streams stop at the 590 lakes of 0.25 sq km or more, and a lake's water area belongs to the catchment of the biggest stream flowing into it. They show where water would run by the shape of the ground alone; drains, culverts and walls are not in the model. Edges follow the 15 m squares of the elevation model.",
+   "source_name": "Made by Hyderabad Urban Lab from Google GEM-15 elevation (15 m)",
+   "source_url": "",
+   "attribution": "Made by Hyderabad Urban Lab. Elevation: Google GEM-15, 15 m, CC BY 4.0.",
+   "date": "2027",
+   "licence": "CC BY 4.0",
    "default_visible": false,
    "style": {
     "color": "#d95f02",
-    "fill": false,
-    "fill_opacity": 0.15,
-    "line_width": 2.2,
-    "icon": null,
-    "palette": null
-   },
-   "encoding": null,
-   "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/hydrobasins_l05.b2f36bce.pmtiles",
-   "download": {
-    "parquet": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/hydrobasins_l05.parquet"
-   },
-   "coop_product": "water-terrain"
-  },
-  {
-   "id": "hydrobasins_l06",
-   "title": "Basins Level 6",
-   "group": "basins",
-   "order": 600,
-   "kind": "vector",
-   "geom": "polygon",
-   "source_layer": "hydrobasins_l06",
-   "minzoom": 0,
-   "maxzoom": 16,
-   "bounds": [
-    78.004466,
-    16.965172,
-    79.050168,
-    17.896693
-   ],
-   "center": [
-    78.544006,
-    17.882045
-   ],
-   "feature_count": 4,
-   "fields": [
-    {
-     "name": "HYBAS_ID",
-     "type": "number"
-    },
-    {
-     "name": "NEXT_DOWN",
-     "type": "number"
-    },
-    {
-     "name": "NEXT_SINK",
-     "type": "number"
-    },
-    {
-     "name": "MAIN_BAS",
-     "type": "number"
-    },
-    {
-     "name": "DIST_SINK",
-     "type": "number"
-    },
-    {
-     "name": "DIST_MAIN",
-     "type": "number"
-    },
-    {
-     "name": "SUB_AREA",
-     "type": "number"
-    },
-    {
-     "name": "UP_AREA",
-     "type": "number"
-    },
-    {
-     "name": "PFAF_ID",
-     "type": "number"
-    },
-    {
-     "name": "ENDO",
-     "type": "number"
-    },
-    {
-     "name": "COAST",
-     "type": "number"
-    },
-    {
-     "name": "ORDER",
-     "type": "number"
-    },
-    {
-     "name": "SORT",
-     "type": "number"
-    }
-   ],
-   "description": "Processed and uploaded by Teja Malladi",
-   "source_name": "HydroBASINS v1.c (HydroSHEDS), World Wildlife Fund",
-   "source_url": "https://www.hydrosheds.org/products/hydrobasins",
-   "attribution": "Lehner, B., Grill G. (2013): Global river hydrography and network routing: baseline data and new approaches to study the world's large river systems. Hydrological Processes, 27(15): 2171-2186. Data is available at www.hydrosheds.org. Incorporates data from the HydroSHEDS version 1 database, © World Wildlife Fund, Inc. (2006-2022), used under license.",
-   "date": "",
-   "licence": "HydroSHEDS v1 licence: free to use with attribution; not for redistribution as stand-alone data",
-   "default_visible": false,
-   "style": {
-    "color": "#7570b3",
-    "fill": false,
-    "fill_opacity": 0.15,
-    "line_width": 2.0,
-    "icon": null,
-    "palette": null
-   },
-   "encoding": null,
-   "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/hydrobasins_l06.21e7a4ca.pmtiles",
-   "download": {
-    "parquet": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/hydrobasins_l06.parquet"
-   },
-   "coop_product": "water-terrain"
-  },
-  {
-   "id": "hydrobasins_l07",
-   "title": "Basins Level 7",
-   "group": "basins",
-   "order": 610,
-   "kind": "vector",
-   "geom": "polygon",
-   "source_layer": "hydrobasins_l07",
-   "minzoom": 0,
-   "maxzoom": 16,
-   "bounds": [
-    78.004466,
-    16.965172,
-    79.050168,
-    17.896693
-   ],
-   "center": [
-    78.544006,
-    17.882045
-   ],
-   "feature_count": 16,
-   "fields": [
-    {
-     "name": "HYBAS_ID",
-     "type": "number"
-    },
-    {
-     "name": "NEXT_DOWN",
-     "type": "number"
-    },
-    {
-     "name": "NEXT_SINK",
-     "type": "number"
-    },
-    {
-     "name": "MAIN_BAS",
-     "type": "number"
-    },
-    {
-     "name": "DIST_SINK",
-     "type": "number"
-    },
-    {
-     "name": "DIST_MAIN",
-     "type": "number"
-    },
-    {
-     "name": "SUB_AREA",
-     "type": "number"
-    },
-    {
-     "name": "UP_AREA",
-     "type": "number"
-    },
-    {
-     "name": "PFAF_ID",
-     "type": "number"
-    },
-    {
-     "name": "ENDO",
-     "type": "number"
-    },
-    {
-     "name": "COAST",
-     "type": "number"
-    },
-    {
-     "name": "ORDER",
-     "type": "number"
-    },
-    {
-     "name": "SORT",
-     "type": "number"
-    }
-   ],
-   "description": "Processed and uploaded by Teja Malladi",
-   "source_name": "HydroBASINS v1.c (HydroSHEDS), World Wildlife Fund",
-   "source_url": "https://www.hydrosheds.org/products/hydrobasins",
-   "attribution": "Lehner, B., Grill G. (2013): Global river hydrography and network routing: baseline data and new approaches to study the world's large river systems. Hydrological Processes, 27(15): 2171-2186. Data is available at www.hydrosheds.org. Incorporates data from the HydroSHEDS version 1 database, © World Wildlife Fund, Inc. (2006-2022), used under license.",
-   "date": "",
-   "licence": "HydroSHEDS v1 licence: free to use with attribution; not for redistribution as stand-alone data",
-   "default_visible": false,
-   "style": {
-    "color": "#e7298a",
     "fill": false,
     "fill_opacity": 0.15,
     "line_width": 1.8,
@@ -5149,499 +4889,141 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/hydrobasins_l07.5cbbae1f.pmtiles",
+   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/catchments_medium.23fd5568.pmtiles",
    "download": {
-    "parquet": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/hydrobasins_l07.parquet"
+    "parquet": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/catchments_medium.parquet"
    },
    "coop_product": "water-terrain"
   },
   {
-   "id": "hydrobasins_l08",
-   "title": "Basins Level 8",
+   "id": "catchments_small",
+   "title": "Catchments: Small",
    "group": "basins",
-   "order": 620,
+   "order": 600,
    "kind": "vector",
    "geom": "polygon",
-   "source_layer": "hydrobasins_l08",
+   "source_layer": "catchments_small",
    "minzoom": 0,
    "maxzoom": 16,
    "bounds": [
-    78.004466,
-    16.965172,
-    79.050168,
-    17.896693
+    77.972919,
+    16.905668,
+    79.11738,
+    17.945273
    ],
    "center": [
-    78.544006,
-    17.882045
+    79.032898,
+    17.683278
    ],
-   "feature_count": 19,
+   "feature_count": 1367,
    "fields": [
     {
-     "name": "HYBAS_ID",
+     "name": "id",
      "type": "number"
     },
     {
-     "name": "NEXT_DOWN",
+     "name": "parent",
      "type": "number"
     },
     {
-     "name": "NEXT_SINK",
+     "name": "area_sqkm",
      "type": "number"
     },
     {
-     "name": "MAIN_BAS",
+     "name": "drains_sqkm",
      "type": "number"
     },
     {
-     "name": "DIST_SINK",
-     "type": "number"
-    },
-    {
-     "name": "DIST_MAIN",
-     "type": "number"
-    },
-    {
-     "name": "SUB_AREA",
-     "type": "number"
-    },
-    {
-     "name": "UP_AREA",
-     "type": "number"
-    },
-    {
-     "name": "PFAF_ID",
-     "type": "number"
-    },
-    {
-     "name": "ENDO",
-     "type": "number"
-    },
-    {
-     "name": "COAST",
-     "type": "number"
-    },
-    {
-     "name": "ORDER",
-     "type": "number"
-    },
-    {
-     "name": "SORT",
+     "name": "at_edge",
      "type": "number"
     }
    ],
-   "description": "Processed and uploaded by Teja Malladi",
-   "source_name": "HydroBASINS v1.c (HydroSHEDS), World Wildlife Fund",
-   "source_url": "https://www.hydrosheds.org/products/hydrobasins",
-   "attribution": "Lehner, B., Grill G. (2013): Global river hydrography and network routing: baseline data and new approaches to study the world's large river systems. Hydrological Processes, 27(15): 2171-2186. Data is available at www.hydrosheds.org. Incorporates data from the HydroSHEDS version 1 database, © World Wildlife Fund, Inc. (2006-2022), used under license.",
-   "date": "",
-   "licence": "HydroSHEDS v1 licence: free to use with attribution; not for redistribution as stand-alone data",
+   "description": "Catchments worked out by Hyderabad Urban Lab from a 15 m ground elevation model (GEM-15): the land that drains to one stretch of stream, between one meeting of streams and the next. This size is cut where streams drain at least 5 sq km. The four sizes fit inside each other. Streams stop at the 590 lakes of 0.25 sq km or more, and a lake's water area belongs to the catchment of the biggest stream flowing into it. They show where water would run by the shape of the ground alone; drains, culverts and walls are not in the model. Edges follow the 15 m squares of the elevation model.",
+   "source_name": "Made by Hyderabad Urban Lab from Google GEM-15 elevation (15 m)",
+   "source_url": "",
+   "attribution": "Made by Hyderabad Urban Lab. Elevation: Google GEM-15, 15 m, CC BY 4.0.",
+   "date": "2027",
+   "licence": "CC BY 4.0",
    "default_visible": false,
    "style": {
-    "color": "#66a61e",
+    "color": "#7570b3",
     "fill": false,
     "fill_opacity": 0.15,
-    "line_width": 1.6,
+    "line_width": 1.1,
     "icon": null,
     "palette": null
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/hydrobasins_l08.f122e063.pmtiles",
+   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/catchments_small.ef105cfb.pmtiles",
    "download": {
-    "parquet": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/hydrobasins_l08.parquet"
+    "parquet": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/catchments_small.parquet"
    },
    "coop_product": "water-terrain"
   },
   {
-   "id": "hydrobasins_l09",
-   "title": "Basins Level 9",
+   "id": "catchments_fine",
+   "title": "Catchments: Fine",
    "group": "basins",
-   "order": 630,
+   "order": 610,
    "kind": "vector",
    "geom": "polygon",
-   "source_layer": "hydrobasins_l09",
+   "source_layer": "catchments_fine",
    "minzoom": 0,
    "maxzoom": 16,
    "bounds": [
-    78.004466,
-    16.965172,
-    79.050168,
-    17.896693
+    77.977596,
+    16.939275,
+    79.085928,
+    17.925886
    ],
    "center": [
-    78.544006,
-    17.882045
+    78.197937,
+    17.740839
    ],
-   "feature_count": 53,
+   "feature_count": 5340,
    "fields": [
     {
-     "name": "HYBAS_ID",
+     "name": "id",
      "type": "number"
     },
     {
-     "name": "NEXT_DOWN",
+     "name": "parent",
      "type": "number"
     },
     {
-     "name": "NEXT_SINK",
+     "name": "area_sqkm",
      "type": "number"
     },
     {
-     "name": "MAIN_BAS",
+     "name": "drains_sqkm",
      "type": "number"
     },
     {
-     "name": "DIST_SINK",
-     "type": "number"
-    },
-    {
-     "name": "DIST_MAIN",
-     "type": "number"
-    },
-    {
-     "name": "SUB_AREA",
-     "type": "number"
-    },
-    {
-     "name": "UP_AREA",
-     "type": "number"
-    },
-    {
-     "name": "PFAF_ID",
-     "type": "number"
-    },
-    {
-     "name": "ENDO",
-     "type": "number"
-    },
-    {
-     "name": "COAST",
-     "type": "number"
-    },
-    {
-     "name": "ORDER",
-     "type": "number"
-    },
-    {
-     "name": "SORT",
+     "name": "at_edge",
      "type": "number"
     }
    ],
-   "description": "Processed and uploaded by Teja Malladi",
-   "source_name": "HydroBASINS v1.c (HydroSHEDS), World Wildlife Fund",
-   "source_url": "https://www.hydrosheds.org/products/hydrobasins",
-   "attribution": "Lehner, B., Grill G. (2013): Global river hydrography and network routing: baseline data and new approaches to study the world's large river systems. Hydrological Processes, 27(15): 2171-2186. Data is available at www.hydrosheds.org. Incorporates data from the HydroSHEDS version 1 database, © World Wildlife Fund, Inc. (2006-2022), used under license.",
-   "date": "",
-   "licence": "HydroSHEDS v1 licence: free to use with attribution; not for redistribution as stand-alone data",
-   "default_visible": false,
-   "style": {
-    "color": "#e6ab02",
-    "fill": false,
-    "fill_opacity": 0.15,
-    "line_width": 1.4,
-    "icon": null,
-    "palette": null
-   },
-   "encoding": null,
-   "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/hydrobasins_l09.15630a12.pmtiles",
-   "download": {
-    "parquet": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/hydrobasins_l09.parquet"
-   },
-   "coop_product": "water-terrain"
-  },
-  {
-   "id": "hydrobasins_l10",
-   "title": "Basins Level 10",
-   "group": "basins",
-   "order": 640,
-   "kind": "vector",
-   "geom": "polygon",
-   "source_layer": "hydrobasins_l10",
-   "minzoom": 0,
-   "maxzoom": 16,
-   "bounds": [
-    78.004466,
-    16.965172,
-    79.050168,
-    17.896693
-   ],
-   "center": [
-    78.544006,
-    17.882045
-   ],
-   "feature_count": 77,
-   "fields": [
-    {
-     "name": "HYBAS_ID",
-     "type": "number"
-    },
-    {
-     "name": "NEXT_DOWN",
-     "type": "number"
-    },
-    {
-     "name": "NEXT_SINK",
-     "type": "number"
-    },
-    {
-     "name": "MAIN_BAS",
-     "type": "number"
-    },
-    {
-     "name": "DIST_SINK",
-     "type": "number"
-    },
-    {
-     "name": "DIST_MAIN",
-     "type": "number"
-    },
-    {
-     "name": "SUB_AREA",
-     "type": "number"
-    },
-    {
-     "name": "UP_AREA",
-     "type": "number"
-    },
-    {
-     "name": "PFAF_ID",
-     "type": "number"
-    },
-    {
-     "name": "ENDO",
-     "type": "number"
-    },
-    {
-     "name": "COAST",
-     "type": "number"
-    },
-    {
-     "name": "ORDER",
-     "type": "number"
-    },
-    {
-     "name": "SORT",
-     "type": "number"
-    }
-   ],
-   "description": "Processed and uploaded by Teja Malladi",
-   "source_name": "HydroBASINS v1.c (HydroSHEDS), World Wildlife Fund",
-   "source_url": "https://www.hydrosheds.org/products/hydrobasins",
-   "attribution": "Lehner, B., Grill G. (2013): Global river hydrography and network routing: baseline data and new approaches to study the world's large river systems. Hydrological Processes, 27(15): 2171-2186. Data is available at www.hydrosheds.org. Incorporates data from the HydroSHEDS version 1 database, © World Wildlife Fund, Inc. (2006-2022), used under license.",
-   "date": "",
-   "licence": "HydroSHEDS v1 licence: free to use with attribution; not for redistribution as stand-alone data",
-   "default_visible": false,
-   "style": {
-    "color": "#a6761d",
-    "fill": false,
-    "fill_opacity": 0.15,
-    "line_width": 1.2,
-    "icon": null,
-    "palette": null
-   },
-   "encoding": null,
-   "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/hydrobasins_l10.8c465fde.pmtiles",
-   "download": {
-    "parquet": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/hydrobasins_l10.parquet"
-   },
-   "coop_product": "water-terrain"
-  },
-  {
-   "id": "hydrobasins_l11",
-   "title": "Basins Level 11",
-   "group": "basins",
-   "order": 650,
-   "kind": "vector",
-   "geom": "polygon",
-   "source_layer": "hydrobasins_l11",
-   "minzoom": 0,
-   "maxzoom": 16,
-   "bounds": [
-    78.004466,
-    16.965172,
-    79.050168,
-    17.896693
-   ],
-   "center": [
-    78.544006,
-    17.882045
-   ],
-   "feature_count": 81,
-   "fields": [
-    {
-     "name": "HYBAS_ID",
-     "type": "number"
-    },
-    {
-     "name": "NEXT_DOWN",
-     "type": "number"
-    },
-    {
-     "name": "NEXT_SINK",
-     "type": "number"
-    },
-    {
-     "name": "MAIN_BAS",
-     "type": "number"
-    },
-    {
-     "name": "DIST_SINK",
-     "type": "number"
-    },
-    {
-     "name": "DIST_MAIN",
-     "type": "number"
-    },
-    {
-     "name": "SUB_AREA",
-     "type": "number"
-    },
-    {
-     "name": "UP_AREA",
-     "type": "number"
-    },
-    {
-     "name": "PFAF_ID",
-     "type": "number"
-    },
-    {
-     "name": "ENDO",
-     "type": "number"
-    },
-    {
-     "name": "COAST",
-     "type": "number"
-    },
-    {
-     "name": "ORDER",
-     "type": "number"
-    },
-    {
-     "name": "SORT",
-     "type": "number"
-    }
-   ],
-   "description": "Processed and uploaded by Teja Malladi",
-   "source_name": "HydroBASINS v1.c (HydroSHEDS), World Wildlife Fund",
-   "source_url": "https://www.hydrosheds.org/products/hydrobasins",
-   "attribution": "Lehner, B., Grill G. (2013): Global river hydrography and network routing: baseline data and new approaches to study the world's large river systems. Hydrological Processes, 27(15): 2171-2186. Data is available at www.hydrosheds.org. Incorporates data from the HydroSHEDS version 1 database, © World Wildlife Fund, Inc. (2006-2022), used under license.",
-   "date": "",
-   "licence": "HydroSHEDS v1 licence: free to use with attribution; not for redistribution as stand-alone data",
+   "description": "Catchments worked out by Hyderabad Urban Lab from a 15 m ground elevation model (GEM-15): the land that drains to one stretch of stream, between one meeting of streams and the next. This size is cut where streams drain at least 1 sq km. The four sizes fit inside each other. Streams stop at the 590 lakes of 0.25 sq km or more, and a lake's water area belongs to the catchment of the biggest stream flowing into it. They show where water would run by the shape of the ground alone; drains, culverts and walls are not in the model. Edges follow the 15 m squares of the elevation model.",
+   "source_name": "Made by Hyderabad Urban Lab from Google GEM-15 elevation (15 m)",
+   "source_url": "",
+   "attribution": "Made by Hyderabad Urban Lab. Elevation: Google GEM-15, 15 m, CC BY 4.0.",
+   "date": "2027",
+   "licence": "CC BY 4.0",
    "default_visible": false,
    "style": {
     "color": "#666666",
     "fill": false,
     "fill_opacity": 0.15,
-    "line_width": 1.0,
+    "line_width": 0.6,
     "icon": null,
     "palette": null
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/hydrobasins_l11.ef75eae6.pmtiles",
+   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/catchments_fine.b1096c39.pmtiles",
    "download": {
-    "parquet": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/hydrobasins_l11.parquet"
-   },
-   "coop_product": "water-terrain"
-  },
-  {
-   "id": "hydrobasins_l12",
-   "title": "Basins Level 12",
-   "group": "basins",
-   "order": 660,
-   "kind": "vector",
-   "geom": "polygon",
-   "source_layer": "hydrobasins_l12",
-   "minzoom": 0,
-   "maxzoom": 16,
-   "bounds": [
-    78.004466,
-    16.965172,
-    79.050168,
-    17.896693
-   ],
-   "center": [
-    78.544006,
-    17.882045
-   ],
-   "feature_count": 81,
-   "fields": [
-    {
-     "name": "HYBAS_ID",
-     "type": "number"
-    },
-    {
-     "name": "NEXT_DOWN",
-     "type": "number"
-    },
-    {
-     "name": "NEXT_SINK",
-     "type": "number"
-    },
-    {
-     "name": "MAIN_BAS",
-     "type": "number"
-    },
-    {
-     "name": "DIST_SINK",
-     "type": "number"
-    },
-    {
-     "name": "DIST_MAIN",
-     "type": "number"
-    },
-    {
-     "name": "SUB_AREA",
-     "type": "number"
-    },
-    {
-     "name": "UP_AREA",
-     "type": "number"
-    },
-    {
-     "name": "PFAF_ID",
-     "type": "number"
-    },
-    {
-     "name": "ENDO",
-     "type": "number"
-    },
-    {
-     "name": "COAST",
-     "type": "number"
-    },
-    {
-     "name": "ORDER",
-     "type": "number"
-    },
-    {
-     "name": "SORT",
-     "type": "number"
-    }
-   ],
-   "description": "Processed and uploaded by Teja Malladi",
-   "source_name": "HydroBASINS v1.c (HydroSHEDS), World Wildlife Fund",
-   "source_url": "https://www.hydrosheds.org/products/hydrobasins",
-   "attribution": "Lehner, B., Grill G. (2013): Global river hydrography and network routing: baseline data and new approaches to study the world's large river systems. Hydrological Processes, 27(15): 2171-2186. Data is available at www.hydrosheds.org. Incorporates data from the HydroSHEDS version 1 database, © World Wildlife Fund, Inc. (2006-2022), used under license.",
-   "date": "",
-   "licence": "HydroSHEDS v1 licence: free to use with attribution; not for redistribution as stand-alone data",
-   "default_visible": false,
-   "style": {
-    "color": "#1f78b4",
-    "fill": false,
-    "fill_opacity": 0.15,
-    "line_width": 0.8,
-    "icon": null,
-    "palette": null
-   },
-   "encoding": null,
-   "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/hydrobasins_l12.d2e81737.pmtiles",
-   "download": {
-    "parquet": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/hydrobasins_l12.parquet"
+    "parquet": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/catchments_fine.parquet"
    },
    "coop_product": "water-terrain"
   },
@@ -5649,7 +5031,7 @@
    "id": "natural_drainage",
    "title": "Natural Drainage Network",
    "group": "drainage",
-   "order": 670,
+   "order": 710,
    "kind": "vector",
    "geom": "line",
    "source_layer": "natural_drainage",
@@ -5744,7 +5126,7 @@
    "id": "topo_1975_56k7",
    "title": "1975 56K7 NE",
    "group": "toposheets",
-   "order": 680,
+   "order": 720,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -5781,7 +5163,7 @@
    "id": "topo_1975_56k7_se",
    "title": "1975 56K7 SE",
    "group": "toposheets",
-   "order": 690,
+   "order": 730,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -5818,7 +5200,7 @@
    "id": "topo_2011_56k2",
    "title": "2011 E44M2 56K2",
    "group": "toposheets",
-   "order": 700,
+   "order": 740,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -5855,7 +5237,7 @@
    "id": "topo_2011_56k3",
    "title": "2011 E44M3 56K3",
    "group": "toposheets",
-   "order": 710,
+   "order": 750,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -5892,7 +5274,7 @@
    "id": "topo_2011_56k4",
    "title": "2011 E44M4 56K4",
    "group": "toposheets",
-   "order": 720,
+   "order": 760,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -5929,7 +5311,7 @@
    "id": "topo_2011_56k6",
    "title": "2011 E44M6 56K6",
    "group": "toposheets",
-   "order": 730,
+   "order": 770,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -5966,7 +5348,7 @@
    "id": "topo_2011_56k7",
    "title": "2011 E44M7 56K7",
    "group": "toposheets",
-   "order": 740,
+   "order": 780,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6003,7 +5385,7 @@
    "id": "topo_2011_56k8",
    "title": "2011 E44M8 56K8",
    "group": "toposheets",
-   "order": 750,
+   "order": 790,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6040,7 +5422,7 @@
    "id": "topo_2011_56k10",
    "title": "2011 E44M10 56K10",
    "group": "toposheets",
-   "order": 760,
+   "order": 800,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6077,7 +5459,7 @@
    "id": "topo_2011_56k11",
    "title": "2011 E44M11 56K11",
    "group": "toposheets",
-   "order": 770,
+   "order": 810,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6114,7 +5496,7 @@
    "id": "topo_2011_56k12",
    "title": "2011 E44M12 56K12",
    "group": "toposheets",
-   "order": 780,
+   "order": 820,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6151,7 +5533,7 @@
    "id": "imagery_1967",
    "title": "1967 Satellite Imagery",
    "group": "archive_imagery",
-   "order": 790,
+   "order": 830,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6188,7 +5570,7 @@
    "id": "imagery_1974",
    "title": "1974 Satellite Imagery",
    "group": "archive_imagery",
-   "order": 800,
+   "order": 840,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6225,7 +5607,7 @@
    "id": "imagery_1979",
    "title": "1979 Satellite Imagery",
    "group": "archive_imagery",
-   "order": 810,
+   "order": 850,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6262,7 +5644,7 @@
    "id": "map_1612_landuse",
    "title": "1612 Land Use, Hyderabad",
    "group": "archive_maps",
-   "order": 820,
+   "order": 860,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6299,7 +5681,7 @@
    "id": "map_1687_census_growth",
    "title": "1687 Hyderabad (growth sketch, Census 1981 report)",
    "group": "archive_maps",
-   "order": 830,
+   "order": 870,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6336,7 +5718,7 @@
    "id": "map_1787_census_growth",
    "title": "1787 Hyderabad (growth sketch, Census 1981 report)",
    "group": "archive_maps",
-   "order": 840,
+   "order": 880,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6373,7 +5755,7 @@
    "id": "map_1854_secunderabad",
    "title": "1854 Plan of Secunderabad",
    "group": "archive_maps",
-   "order": 850,
+   "order": 890,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6410,7 +5792,7 @@
    "id": "map_1854_hyderabad",
    "title": "1854 Plan of Hyderabad",
    "group": "archive_maps",
-   "order": 860,
+   "order": 900,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6447,7 +5829,7 @@
    "id": "map_1887_census_growth",
    "title": "1887 Hyderabad (growth sketch, Census 1981 report)",
    "group": "archive_maps",
-   "order": 870,
+   "order": 910,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6484,7 +5866,7 @@
    "id": "map_1911_hyderabad",
    "title": "1911 Hyderabad",
    "group": "archive_maps",
-   "order": 880,
+   "order": 920,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6521,7 +5903,7 @@
    "id": "map_1908_municipal_survey",
    "title": "1912 Hyderabad Municipal Survey",
    "group": "archive_maps",
-   "order": 890,
+   "order": 930,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6558,7 +5940,7 @@
    "id": "map_1914_hyderabad",
    "title": "1914 Hyderabad",
    "group": "archive_maps",
-   "order": 900,
+   "order": 940,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6595,7 +5977,7 @@
    "id": "map_1914_baedeker_city",
    "title": "1914 Hyderabad City (Baedeker)",
    "group": "archive_maps",
-   "order": 910,
+   "order": 950,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6632,7 +6014,7 @@
    "id": "map_1915_landuse",
    "title": "1915 Land Use, Hyderabad and Secunderabad",
    "group": "archive_maps",
-   "order": 920,
+   "order": 960,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6669,7 +6051,7 @@
    "id": "map_1930_city_improvement",
    "title": "1930 City Improvement Proposals, Hyderabad",
    "group": "archive_maps",
-   "order": 930,
+   "order": 970,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6706,7 +6088,7 @@
    "id": "map_1941_city_suburbs",
    "title": "1941 Hyderabad City & Suburbs",
    "group": "archive_maps",
-   "order": 940,
+   "order": 980,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6743,7 +6125,7 @@
    "id": "map_1942_hyderabad_city",
    "title": "1942 Map of Hyderabad City",
    "group": "archive_maps",
-   "order": 950,
+   "order": 990,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6780,7 +6162,7 @@
    "id": "map_1944_master_plan",
    "title": "1944 Master Plan for Greater Hyderabad",
    "group": "archive_maps",
-   "order": 960,
+   "order": 1000,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6817,7 +6199,7 @@
    "id": "map_1954_ne44_9",
    "title": "1955 NE44-9",
    "group": "archive_maps",
-   "order": 970,
+   "order": 1010,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6854,7 +6236,7 @@
    "id": "map_1954_ne44_city_detail",
    "title": "1955 NE44 Hyderabad City Detail",
    "group": "archive_maps",
-   "order": 980,
+   "order": 1020,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6891,7 +6273,7 @@
    "id": "map_1956_secunderabad",
    "title": "1956 Secunderabad",
    "group": "archive_maps",
-   "order": 990,
+   "order": 1030,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6928,7 +6310,7 @@
    "id": "map_1956_plan_hyderabad_city",
    "title": "1956 Plan of Hyderabad City",
    "group": "archive_maps",
-   "order": 1000,
+   "order": 1040,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -6965,7 +6347,7 @@
    "id": "map_1959_census_growth",
    "title": "1959 Hyderabad (growth sketch, Census 1981 report)",
    "group": "archive_maps",
-   "order": 1010,
+   "order": 1050,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7002,7 +6384,7 @@
    "id": "map_1967_hyderabad_secunderabad",
    "title": "1967 Hyderabad & Secunderabad",
    "group": "archive_maps",
-   "order": 1020,
+   "order": 1060,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7039,7 +6421,7 @@
    "id": "map_1981_census_monuments",
    "title": "1981 Historical Monuments (Census 1981 report)",
    "group": "archive_maps",
-   "order": 1030,
+   "order": 1070,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7076,7 +6458,7 @@
    "id": "map_1981_census_ethnic_zones",
    "title": "1981 Ethnic Zones (Census 1981 report)",
    "group": "archive_maps",
-   "order": 1040,
+   "order": 1080,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7114,7 +6496,7 @@
    "title": "Bibinagar",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1050,
+   "order": 1090,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7153,7 +6535,7 @@
    "title": "Bommalaramaram",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1060,
+   "order": 1100,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7192,7 +6574,7 @@
    "title": "Buvanagiri",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1070,
+   "order": 1110,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7231,7 +6613,7 @@
    "title": "Chevella",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1080,
+   "order": 1120,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7270,7 +6652,7 @@
    "title": "Choutuppal",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1090,
+   "order": 1130,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7309,7 +6691,7 @@
    "title": "Faruqnagar",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1100,
+   "order": 1140,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7348,7 +6730,7 @@
    "title": "Ghatkesar",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1110,
+   "order": 1150,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7387,7 +6769,7 @@
    "title": "Hatnura",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1120,
+   "order": 1160,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7426,7 +6808,7 @@
    "title": "Hayathnagar",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1130,
+   "order": 1170,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7465,7 +6847,7 @@
    "title": "Ibrahimpatnam and Manchal",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1140,
+   "order": 1180,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7504,7 +6886,7 @@
    "title": "Jinnawaram",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1150,
+   "order": 1190,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7543,7 +6925,7 @@
    "title": "Kandukur",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1160,
+   "order": 1200,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7582,7 +6964,7 @@
    "title": "Kisara",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1170,
+   "order": 1210,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7621,7 +7003,7 @@
    "title": "Kothuru",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1180,
+   "order": 1220,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7660,7 +7042,7 @@
    "title": "Maheshwaram",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1190,
+   "order": 1230,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7699,7 +7081,7 @@
    "title": "Medchal Qutubullapur",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1200,
+   "order": 1240,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7738,7 +7120,7 @@
    "title": "Moinabad Rajendranagar",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1210,
+   "order": 1250,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7777,7 +7159,7 @@
    "title": "Mulug",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1220,
+   "order": 1260,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7816,7 +7198,7 @@
    "title": "Narsapur",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1230,
+   "order": 1270,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7855,7 +7237,7 @@
    "title": "Patancheruvu",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1240,
+   "order": 1280,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7894,7 +7276,7 @@
    "title": "Pochampalli",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1250,
+   "order": 1290,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7933,7 +7315,7 @@
    "title": "Sangareddy",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1260,
+   "order": 1300,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -7972,7 +7354,7 @@
    "title": "Shahbad",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1270,
+   "order": 1310,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -8011,7 +7393,7 @@
    "title": "Shahmirpet",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1280,
+   "order": 1320,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -8050,7 +7432,7 @@
    "title": "Shamshabad",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1290,
+   "order": 1330,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -8089,7 +7471,7 @@
    "title": "Shankarpalli Ramchandrapuram",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1300,
+   "order": 1340,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -8128,7 +7510,7 @@
    "title": "Shivampet",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1310,
+   "order": 1350,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -8167,7 +7549,7 @@
    "title": "Tupran",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1320,
+   "order": 1360,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -8206,7 +7588,7 @@
    "title": "Wargal",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1330,
+   "order": 1370,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -8245,7 +7627,7 @@
    "title": "Yacharam",
    "group": "landuse",
    "subgroup": "Mandals",
-   "order": 1340,
+   "order": 1380,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -8284,7 +7666,7 @@
    "title": "GHMC Old Circle No I",
    "group": "landuse",
    "subgroup": "GHMC Circles",
-   "order": 1350,
+   "order": 1390,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -8323,7 +7705,7 @@
    "title": "GHMC Old Circle No II",
    "group": "landuse",
    "subgroup": "GHMC Circles",
-   "order": 1360,
+   "order": 1400,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -8362,7 +7744,7 @@
    "title": "GHMC Old Circle No III",
    "group": "landuse",
    "subgroup": "GHMC Circles",
-   "order": 1370,
+   "order": 1410,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -8401,7 +7783,7 @@
    "title": "GHMC Old Circle No IV",
    "group": "landuse",
    "subgroup": "GHMC Circles",
-   "order": 1380,
+   "order": 1420,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -8440,7 +7822,7 @@
    "title": "GHMC Old Circle No V",
    "group": "landuse",
    "subgroup": "GHMC Circles",
-   "order": 1390,
+   "order": 1430,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -8479,7 +7861,7 @@
    "title": "GHMC Old Circle No VI",
    "group": "landuse",
    "subgroup": "GHMC Circles",
-   "order": 1400,
+   "order": 1440,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -8518,7 +7900,7 @@
    "title": "GHMC Old Circle No VII",
    "group": "landuse",
    "subgroup": "GHMC Circles",
-   "order": 1410,
+   "order": 1450,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -8556,7 +7938,7 @@
    "id": "plu_hmda",
    "title": "HMDA",
    "group": "landuse",
-   "order": 1420,
+   "order": 1460,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -8594,7 +7976,7 @@
    "id": "elevation_terrain",
    "title": "Elevation (terrain)",
    "group": "elevation",
-   "order": 1430,
+   "order": 1470,
    "kind": "terrain",
    "geom": null,
    "source_layer": null,
@@ -8633,7 +8015,7 @@
    "id": "elevation_relief",
    "title": "Elevation (colour relief + hillshade)",
    "group": "elevation",
-   "order": 1440,
+   "order": 1480,
    "kind": "raster",
    "geom": null,
    "source_layer": null,
@@ -8672,7 +8054,7 @@
    "id": "aws_locations",
    "title": "AWS Locations",
    "group": "amenities",
-   "order": 1450,
+   "order": 1490,
    "kind": "vector",
    "geom": "point",
    "source_layer": "aws_locations",
@@ -8728,7 +8110,7 @@
    "id": "anganwadi_telangana",
    "title": "Anganwadi Centres",
    "group": "amenities",
-   "order": 1460,
+   "order": 1500,
    "kind": "vector",
    "geom": "point",
    "source_layer": "anganwadi_telangana",

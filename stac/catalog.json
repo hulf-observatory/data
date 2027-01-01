@@ -353,57 +353,27 @@
   },
   {
    "rel": "item",
-   "href": "https://hyderabad.urbanobservatory.in/data/stac/hydrobasins_l04.json",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/catchments_large.json",
    "type": "application/geo+json",
-   "title": "Basins Level 4"
+   "title": "Catchments: Large"
   },
   {
    "rel": "item",
-   "href": "https://hyderabad.urbanobservatory.in/data/stac/hydrobasins_l05.json",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/catchments_medium.json",
    "type": "application/geo+json",
-   "title": "Basins Level 5"
+   "title": "Catchments: Medium"
   },
   {
    "rel": "item",
-   "href": "https://hyderabad.urbanobservatory.in/data/stac/hydrobasins_l06.json",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/catchments_small.json",
    "type": "application/geo+json",
-   "title": "Basins Level 6"
+   "title": "Catchments: Small"
   },
   {
    "rel": "item",
-   "href": "https://hyderabad.urbanobservatory.in/data/stac/hydrobasins_l07.json",
+   "href": "https://hyderabad.urbanobservatory.in/data/stac/catchments_fine.json",
    "type": "application/geo+json",
-   "title": "Basins Level 7"
-  },
-  {
-   "rel": "item",
-   "href": "https://hyderabad.urbanobservatory.in/data/stac/hydrobasins_l08.json",
-   "type": "application/geo+json",
-   "title": "Basins Level 8"
-  },
-  {
-   "rel": "item",
-   "href": "https://hyderabad.urbanobservatory.in/data/stac/hydrobasins_l09.json",
-   "type": "application/geo+json",
-   "title": "Basins Level 9"
-  },
-  {
-   "rel": "item",
-   "href": "https://hyderabad.urbanobservatory.in/data/stac/hydrobasins_l10.json",
-   "type": "application/geo+json",
-   "title": "Basins Level 10"
-  },
-  {
-   "rel": "item",
-   "href": "https://hyderabad.urbanobservatory.in/data/stac/hydrobasins_l11.json",
-   "type": "application/geo+json",
-   "title": "Basins Level 11"
-  },
-  {
-   "rel": "item",
-   "href": "https://hyderabad.urbanobservatory.in/data/stac/hydrobasins_l12.json",
-   "type": "application/geo+json",
-   "title": "Basins Level 12"
+   "title": "Catchments: Fine"
   },
   {
    "rel": "item",
