@@ -188,10 +188,12 @@ const SHOW_REQUESTS = true;
   };
   const button = (d) => (d.page ? `<span class="srct">${esc(d.source_name)}</span>` : '')
     + (d.source_url ? `<a class="btn ghost srcl" href="${esc(d.source_url)}" target="_blank" rel="noopener noreferrer">Source<svg class="arw" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17 17 7M8 7h9v9"/></svg></a>` : '')
+    + (d.get ? `<a class="btn ghost" href="${esc(d.get)}">Download</a>` : '')
     + (!SHOW_REQUESTS ? '' : d.act === 'download' ? `<a class="btn ghost" href="request/?layer=${encodeURIComponent(d.id)}">Download</a>`
       : d.act === 'request' ? `<a class="btn ghost" href="request/?layer=${encodeURIComponent(d.id)}">Request</a>` : '');
   // the line inside a layer that says what its button means (the same words as the list at the top)
   const how = (d) => {
+    if (d.get) return '<p><b>Download:</b> community data has its own download page. Answer two short questions there and the links appear.</p>';
     if (!SHOW_REQUESTS) return '';
     const orig = d.source_url ? ' The original data is available from the publisher, under Source.' : '';
     if (d.act === 'download') return `<p><b>Download:</b> prepared by the Observatory or released under a licence that permits sharing. A link is sent by email.${orig}</p>`;

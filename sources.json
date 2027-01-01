@@ -151,11 +151,11 @@
   "x_res": "listed",
   "x_tank": "listed",
   "x_gw": "listed",
-  "c_flood": "download",
-  "c_streets": "download",
-  "c_bus-stops": "download",
-  "c_tankers": "download",
-  "c_water-supply": "download"
+  "c_flood": "listed",
+  "c_streets": "listed",
+  "c_bus-stops": "listed",
+  "c_tankers": "listed",
+  "c_water-supply": "listed"
  },
  "extra": [
   {
@@ -300,6 +300,7 @@
   },
   {
    "id": "c_flood",
+   "get": "https://hyderabad.urbanobservatory.in/contribute/flood/download/",
    "title": "Flooding reports",
    "group": "x_comm",
    "groupTitle": "Community reports",
@@ -313,6 +314,7 @@
   },
   {
    "id": "c_streets",
+   "get": "https://hyderabad.urbanobservatory.in/contribute/walking/download/",
    "title": "Streets and footpaths",
    "group": "x_comm",
    "groupTitle": "Community reports",
@@ -326,6 +328,7 @@
   },
   {
    "id": "c_bus-stops",
+   "get": "https://hyderabad.urbanobservatory.in/contribute/bus-stops/download/",
    "title": "Bus stop ratings",
    "group": "x_comm",
    "groupTitle": "Community reports",
@@ -339,6 +342,7 @@
   },
   {
    "id": "c_tankers",
+   "get": "https://hyderabad.urbanobservatory.in/contribute/tankers/download/",
    "title": "Water tanker orders",
    "group": "x_comm",
    "groupTitle": "Community reports",
@@ -352,6 +356,7 @@
   },
   {
    "id": "c_water-supply",
+   "get": "https://hyderabad.urbanobservatory.in/contribute/water-supply/download/",
    "title": "Water supply timings",
    "group": "x_comm",
    "groupTitle": "Community reports",
