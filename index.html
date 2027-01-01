@@ -31,7 +31,12 @@
   main { max-width: 1240px; margin: 0 auto; padding: 16px 24px 56px; }
   .intro h1 { font: 400 24px var(--font-brand); letter-spacing: .1em; text-transform: uppercase; margin: 8px 0 12px; }
   .intro p { margin: 0 0 20px; max-width: 760px; color: var(--text-2); }
-  .keys { list-style: none; margin: -8px 0 20px; padding: 0; max-width: 760px; color: var(--text-2); }
+  .keys { margin: -8px 0 20px; max-width: 760px; color: var(--text-2); }
+  .keys summary { cursor: pointer; list-style: none; color: var(--ink); font-weight: 700; }
+  .keys summary::-webkit-details-marker { display: none; }
+  .keys summary::before { content: '+'; display: inline-block; width: 16px; color: var(--muted); }
+  .keys[open] summary::before { content: '–'; }
+  .keys ul { list-style: none; margin: 8px 0 0; padding: 0 0 0 16px; }
   .keys li { margin: 0 0 6px; }
   .keys b { color: var(--ink); }
   @media (min-width: 768px) { .keys { font-size: 15px; } }
@@ -126,11 +131,14 @@
   <div class="intro">
     <h1>Data sources</h1>
     <p>Every map layer on the Observatory and where it comes from. Click a layer for its licence and credit.</p>
-    <ul class="keys">
-      <li><b>Source</b> links to the original publisher, where the original data is available.</li>
-      <li><b>Download</b> is for layers prepared by the Observatory or released under a licence that permits sharing. A link is sent by email.</li>
-      <li><b>Request</b> is for layers processed by the Observatory from another publisher's material. State who you are and how the data will be used; clear requests are answered faster.</li>
-    </ul>
+    <details class="keys">
+      <summary>What do Source, Download and Request mean?</summary>
+      <ul>
+        <li><b>Source</b> links to the original publisher, where the original data is available.</li>
+        <li><b>Download</b> is for layers prepared by the Observatory or released under a licence that permits sharing. A link is sent by email.</li>
+        <li><b>Request</b> is for layers processed by the Observatory from another publisher's material. State who you are and how the data will be used; clear requests are answered faster.</li>
+      </ul>
+    </details>
   </div>
   <div class="tools">
     <input class="search" id="q" type="search" placeholder="Search layers or sources" aria-label="Search layers or sources">
@@ -182,6 +190,14 @@ const SHOW_REQUESTS = true;
     + (d.source_url ? `<a class="btn ghost srcl" href="${esc(d.source_url)}" target="_blank" rel="noopener noreferrer">Source<svg class="arw" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17 17 7M8 7h9v9"/></svg></a>` : '')
     + (!SHOW_REQUESTS ? '' : d.act === 'download' ? `<a class="btn ghost" href="request/?layer=${encodeURIComponent(d.id)}">Download</a>`
       : d.act === 'request' ? `<a class="btn ghost" href="request/?layer=${encodeURIComponent(d.id)}">Request</a>` : '');
+  // the line inside a layer that says what its button means (the same words as the list at the top)
+  const how = (d) => {
+    if (!SHOW_REQUESTS) return '';
+    const orig = d.source_url ? ' The original data is available from the publisher, under Source.' : '';
+    if (d.act === 'download') return `<p><b>Download:</b> prepared by the Observatory or released under a licence that permits sharing. A link is sent by email.${orig}</p>`;
+    if (d.act === 'request') return `<p><b>Request:</b> processed by the Observatory from another publisher's material. State who you are and how the data will be used; clear requests are answered faster.${orig}</p>`;
+    return '';
+  };
   const render = () => {
     const inTheme = theme === '__all__' ? null : (THEMES.find(t => t[0] === theme) || [0, []])[1];
     const rows = data.filter(d => (!inTheme || inTheme.includes(d.group))
@@ -197,6 +213,7 @@ const SHOW_REQUESTS = true;
           ${d.licence === null ? '' : `<p><b>Licence:</b> ${d.licence ? esc(d.licence) : '<span class="lic-none">None stated by the source</span>'}</p>`}
           ${d.description ? `<p>${esc(d.description)}</p>` : ''}${d.attribution ? `<p><b>Credit:</b> ${esc(d.attribution)}</p>` : ''}
           ${d.page ? `<p>Shown on the <a href="${esc(d.page)}">${esc(d.pageName)}</a>.</p>` : ''}
+          ${how(d)}
         </div></details>`;
     }
     cards.innerHTML = html ? html + '</div>' : '<p class="empty">No layers match.</p>';
