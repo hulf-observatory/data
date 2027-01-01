@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Data sources · Hyderabad Urban Observatory</title>
-<meta name="description" content="The datasets behind the Hyderabad Urban Observatory, with their sources and notes.">
+<meta name="description" content="Every map layer and dataset on the Hyderabad Urban Observatory, with its source and licence.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="stylesheet" href="vendor/fonts/lato.css">
 <link rel="stylesheet" href="vendor/fonts/outfit.css">
@@ -64,6 +64,51 @@
 <link rel="stylesheet" href="vendor/obs/standard.css">
 <!-- visit counter: page, referring site, country; no cookies, no IP addresses (live-feed/visits.js) -->
 <script src="https://api.urbanobservatory.in/visits.js" defer></script>
+
+<style>
+  .tools { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 0 0 14px; }
+  .search { flex: 1 1 260px; max-width: 420px; padding: 10px 12px; border: 1px solid var(--border-2); border-radius: 4px; font: 400 16px var(--font-ui); background: #fff; color: var(--ink); }
+  .seg { display: inline-flex; border: 1px solid var(--border-2); border-radius: 4px; overflow: hidden; background: #fff; }
+  .seg button { border: 0; background: #fff; padding: 10px 14px; font: 700 14px var(--font-ui); color: var(--text-2); cursor: pointer; }
+  .seg button + button { border-left: 1px solid var(--border-2); }
+  .seg button.on { background: var(--ink); color: #fff; }
+  .exp-card { cursor: default; display: flex; flex-direction: column; }
+  .exp-card-title { padding-right: 0; }
+  .meta { margin: 10px 0 0; font-size: 13px; color: var(--text-2); }
+  .meta b { font-weight: 700; color: var(--ink); }
+  .lic-none { color: var(--muted); }
+  .more { margin: 10px 0 0; font-size: 13px; }
+  .more summary { cursor: pointer; color: var(--accent); }
+  .more p { margin: 8px 0 0; color: var(--text-2); font-size: 14px; line-height: 1.55; }
+  .act { margin-top: auto; padding-top: 16px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .btn { display: inline-block; padding: 9px 14px; border-radius: 4px; border: 1px solid var(--ink); background: var(--ink); color: #fff !important; font: 700 14px var(--font-ui); text-decoration: none !important; cursor: pointer; }
+  .btn.ghost { background: #fff; color: var(--ink) !important; border-color: var(--border-2); }
+  .btn[disabled] { opacity: .45; cursor: not-allowed; }
+  .viewonly { font-size: 13px; color: var(--text-2); }
+  .viewonly b { display: block; color: var(--ink); }
+  .filter-bubble.active, .filter-bubble.active:hover { background: var(--ink) !important; color: #fff !important; border-color: var(--ink) !important; }
+  .grp { font: 900 11px/1.3 var(--font-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 16px 0 6px; }
+  .rowlist { background: #fff; border: 1px solid var(--border); border-radius: 4px; }
+  .lrow + .lrow { border-top: 1px solid var(--border); }
+  .lrow summary { display: flex; align-items: center; gap: 10px; padding: 6px 12px; cursor: pointer; list-style: none; }
+  .lrow summary::-webkit-details-marker { display: none; }
+  .lrow summary::before { content: '+'; width: 14px; color: var(--muted); font-weight: 700; flex: none; }
+  .lrow[open] summary::before { content: '–'; }
+  .lrow .lt { flex: 1; font: 700 15px/1.35 var(--font-ui); }
+  .lrow .la { display: flex; align-items: center; gap: 8px; }
+  .srct { font-size: 13px; color: var(--muted); text-align: right; }
+  @media (max-width: 600px) { .srct { display: none; } }
+  .arw { width: 12px; height: 12px; margin-left: 5px; vertical-align: -1px; transition: transform .2s ease; }
+  .btn:hover .arw { transform: translate(2px, -2px); }
+  main.list { max-width: 900px; padding-top: 4px; }
+  .intro h1 { margin: 4px 0 6px; } .intro p { margin: 0 0 12px; }
+  .tools { margin: 0 0 10px; } .search { padding: 8px 12px; max-width: none; }
+  .filter-bar { gap: 6px; margin: 0 0 12px; }
+  .filter-bubble { padding: 6px 11px; font: 400 13px var(--font-ui) !important; letter-spacing: 0 !important; text-transform: none !important; border-color: var(--border-2); border-radius: 4px; }
+  .lrow .la .btn { min-width: 84px; text-align: center; box-sizing: border-box; padding: 4px 10px !important; padding: 6px 12px; font-size: 13px; white-space: nowrap; }
+  .lbody { padding: 0 14px 14px 40px; font-size: 14px; color: var(--text-2); }
+  .lbody p { margin: 6px 0 0; } .lbody b { color: var(--ink); }
+</style>
 </head>
 <body>
 <header class="obs-header">
@@ -76,14 +121,16 @@
 <main class="list">
   <div class="intro">
     <h1>Data sources</h1>
-    <p>The datasets behind the Observatory's maps and stories, with where each comes from. Source information is being
-       revised; missing references will be added. Suggestions for corrections and additional datasets are welcome at
-       <a href="mailto:hulf.observatory@gmail.com">hulf.observatory@gmail.com</a>.</p>
+    <p>Every map layer on the Observatory and where it comes from. Click a layer for its licence and credit.</p>
+  </div>
+  <div class="tools">
+    <input class="search" id="q" type="search" placeholder="Search layers or sources" aria-label="Search layers or sources">
   </div>
   <div class="filter-bar" id="filters" role="group" aria-label="Filter by theme"></div>
-  <div class="count" id="count"></div>
-  <div class="cards-grid" id="cards"></div>
+  <div class="count" id="count" style="margin:0"></div>
+  <div id="cards"></div>
 </main>
+
 <footer class="obs-footer">
   <div class="obs-footer-fine">
     <span>This website is under continuous development; you may find errors or incomplete content.
@@ -102,53 +149,103 @@
   })();
 </script>
 <script>
+// Download and Request buttons stay off until the request form is live.
+const SHOW_REQUESTS = false;
+
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const MAIL = 'hulf.observatory@gmail.com';
+// Maps that live on their own pages: listed and credited here, never on the request form.
+const SITE = 'https://hyderabad.urbanobservatory.in';
+const row = (id, title, g, source_name, page, pageName, source_url) => ({ id, title, group: g[0], groupTitle: g[1], groupOrder: g[2], source_name, source_url: source_url || '', page: SITE + page, pageName, licence: null, act: 'listed', open: false, kind: '' });
+const G_LIVE = ['x_live', 'Live data', 101], G_COMM = ['x_comm', 'Community reports', 102], G_ATLAS = ['x_atlas', 'Atlases', 100];
+// Shown on the site but not given out here: listed with the source line the page itself carries.
+const OTHER = [
+  row('x_lake', 'Lake outlines and FTL sheets', G_ATLAS, 'HMDA full tank level (FTL) sheets; OpenCity', '/lakes/', 'Lake Atlas', 'https://lakes.hmda.gov.in/'),
+  row('x_access', 'Walking time to everyday amenities', G_ATLAS, 'See the credits on the atlas', '/access/', 'Accessibility Atlas'),
+  row('x_rain', 'Rain', G_LIVE, 'TGDPS; IMD', '/live/weather/', 'Weather and air page'),
+  row('x_heat', 'Heat', G_LIVE, 'TGDPS', '/live/weather/', 'Weather and air page'),
+  row('x_air', 'Air quality', G_LIVE, 'CPCB / TSPCB via OAQ; Weather Union', '/live/weather/', 'Weather and air page'),
+  row('x_fc', 'Forecast', G_LIVE, 'IMD Mausamgram', '/live/', 'Live page'),
+  row('x_radar', 'Weather radar', G_LIVE, 'IMD Doppler weather radar, Hyderabad', '/live/', 'Live page'),
+  row('x_res', 'Reservoir levels', G_LIVE, 'HMWSSB', '/live/reservoirs/', 'Reservoirs page'),
+  row('x_tank', 'Water tankers', G_LIVE, 'HMWSSB via Open Data Telangana', '/live/tankers/', 'Tankers page'),
+  row('x_gw', 'Groundwater', G_LIVE, 'Telangana Ground Water Dept; CGWB (NWDP)', '/live/groundwater/', 'Groundwater page'),
+  ...[['flood', 'Flooding reports', '/contribute/flood/'], ['streets', 'Streets and footpaths', '/contribute/streets/'], ['bus-stops', 'Bus stop ratings', '/contribute/streets/'],
+      ['tankers', 'Water tanker orders', '/contribute/tankers/'], ['water-supply', 'Water supply timings', '/contribute/water-supply/']]
+    .map(([id, t, pg]) => ({ ...row('c_' + id, t, G_COMM, 'Contributors', pg, 'Contribute page'), act: 'download', open: true, licence: 'CC BY 4.0', fmt: 'CSV',
+      description: 'What people have told the Observatory through the Contribute forms. Names, contact details and photos are not in the file.' })),
+];
+// The filter buttons: a few broad themes. The list itself keeps the finer headings.
+const THEMES = [['Boundaries', ['boundaries', 'old_boundaries', 'constituency']], ['Transport', ['public_transport', 'road_rail']],
+  ['Amenities', ['amenities', 'open_spaces', 'waste', 'housing', 'risk_resilience', 'heritage']], ['Water and terrain', ['water', 'basins', 'drainage', 'elevation']],
+  ['Built-up', ['builtup']], ['Land use', ['landuse']], ['Old maps', ['archive_maps', 'archive_imagery', 'toposheets']],
+  ['Atlases', ['x_atlas']], ['Live data', ['x_live']], ['Community', ['x_comm']]];
+async function loadLayers() {
+  const d = await (await fetch('layers.json', { cache: 'no-cache' })).json();
+  const gt = Object.fromEntries(d.groups.map(g => [g.id, g]));
+  let layers = d.layers.filter(l => l.display !== false).map(l => ({
+    id: l.id, title: l.title, group: l.group, groupTitle: (gt[l.group] || {}).title || l.group, groupOrder: (gt[l.group] || {}).order || 99,
+    kind: l.kind === 'vector' ? 'vector' : 'raster', source_name: l.source_name, source_url: l.source_url,
+    licence: (l.licence || '').trim(), description: l.description, attribution: l.attribution,
+    // download: we hold it and can share it. request: we made it, or made it from someone else's data.
+    // source: published elsewhere, so only the link. The address of our file is never put on the page.
+    act: (/walkshed/.test(l.id) || l.id === 'aws_locations') ? 'listed'
+      : ['builtup', 'elevation', 'basins', 'drainage'].includes(l.group) ? 'request'
+      : l.download ? 'download'
+      : (l.group === 'archive_maps' && !l.source_url) ? 'download'
+      : l.source_url ? 'source' : 'request',
+    open: !!l.download,
+    atSource: !l.download && !!l.source_url && ['archive_maps','archive_imagery','toposheets','landuse'].includes(l.group),
+  }));
+  layers = layers.map(l => ({ ...l, open: l.act === 'download' }));
+  return { release: d.release, layers, groups: d.groups };
+}
+
 (async () => {
   const filters = document.getElementById('filters'), cards = document.getElementById('cards'), count = document.getElementById('count');
-  let data;
-  try { data = await (await fetch('datasets.json', { cache: 'no-cache' })).json(); }
-  catch { cards.innerHTML = '<p class="error">The dataset list did not load. Please try again.</p>'; return; }
-  const themes = [...new Set(data.map(d => d.theme))].sort();
-  const selected = new Set(['__all__']);
-  const esc = (s) => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-
+  let D; try { D = await loadLayers(); } catch { cards.innerHTML = '<p class="error">The layer list did not load. Please try again.</p>'; return; }
+  const data = [...D.layers, ...OTHER];
+  const themes = [...new Map(data.map(d => [d.group, d])).values()].sort((a, b) => a.groupOrder - b.groupOrder);
+  let theme = '__all__', show = 'all', q = '';
   const renderFilters = () => {
     filters.innerHTML = '';
-    for (const [key, label] of [['__all__', 'All'], ...themes.map(t => [t, t])]) {
+    for (const [key, label] of [['__all__', 'All'], ...THEMES.map(t => [t[0], t[0]])]) {
       const b = document.createElement('button');
-      b.type = 'button'; b.className = 'filter-bubble' + (selected.has(key) ? ' active' : ''); b.textContent = label;
-      b.setAttribute('aria-pressed', selected.has(key));
-      b.onclick = () => {
-        if (key === '__all__') { selected.clear(); selected.add('__all__'); }
-        else { selected.delete('__all__'); if (selected.has(key)) selected.delete(key); else selected.add(key); if (!selected.size) selected.add('__all__'); }
-        renderFilters(); renderCards();
-      };
+      b.type = 'button'; b.className = 'filter-bubble' + (theme === key ? ' active' : ''); b.textContent = label;
+      b.setAttribute('aria-pressed', theme === key);
+      b.onclick = () => { theme = key; renderFilters(); render(); };
       filters.appendChild(b);
     }
   };
-  const renderCards = () => {
-    const all = selected.has('__all__');
-    const rows = data.filter(d => all || selected.has(d.theme)).sort((a, b) => a.dataset.localeCompare(b.dataset));
-    count.textContent = rows.length + (rows.length === 1 ? ' dataset' : ' datasets');
-    cards.innerHTML = rows.map(d => `
-      <div class="exp-card" role="button" aria-expanded="false" tabindex="0">
-        <p class="exp-card-theme">${esc(d.theme)}</p>
-        <h3 class="exp-card-title">${esc(d.dataset)}</h3>
-        ${d.source ? `<p class="exp-card-source">Source: ${d.url ? `<a href="${esc(d.url)}" target="_blank" rel="noopener noreferrer">${esc(d.source)}</a>` : esc(d.source)}</p>` : ''}
-        <button class="exp-card-toggle" type="button" aria-label="Expand"><svg width="12" height="12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="square" stroke-width="2" d="M12 4v16M4 12h16"/></svg></button>
-        <div class="exp-card-body"><p>${esc(d.details)}</p></div>
-      </div>`).join('') || '<p class="empty">No datasets in this theme.</p>';
+  const mailto = (d) => `mailto:${MAIL}?subject=${encodeURIComponent('Data request: ' + d.title)}`;
+  const button = (d) => (d.page ? `<span class="srct">${esc(d.source_name)}</span>` : '')
+    + (d.source_url ? `<a class="btn ghost srcl" href="${esc(d.source_url)}" target="_blank" rel="noopener noreferrer">Source<svg class="arw" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17 17 7M8 7h9v9"/></svg></a>` : '')
+    + (!SHOW_REQUESTS ? '' : d.act === 'download' ? `<a class="btn ghost" href="request/?layer=${encodeURIComponent(d.id)}">Download</a>`
+      : d.act === 'request' ? `<a class="btn ghost" href="request/?layer=${encodeURIComponent(d.id)}">Request</a>` : '');
+  const render = () => {
+    const inTheme = theme === '__all__' ? null : (THEMES.find(t => t[0] === theme) || [0, []])[1];
+    const rows = data.filter(d => (!inTheme || inTheme.includes(d.group))
+      && (!q || (d.title + ' ' + d.source_name + ' ' + d.groupTitle).toLowerCase().includes(q)))
+      .sort((a, b) => a.groupOrder - b.groupOrder || a.title.localeCompare(b.title));
+    count.textContent = rows.length + (rows.length === 1 ? ' layer' : ' layers');
+    let cur = '', html = '';
+    for (const d of rows) {
+      if (d.groupTitle !== cur) { if (cur) html += '</div>'; cur = d.groupTitle; html += `<h2 class="grp">${esc(cur)}</h2><div class="rowlist">`; }
+      html += `<details class="lrow"><summary><span class="lt">${esc(d.title)}</span><span class="la">${button(d)}</span></summary>
+        <div class="lbody">
+          <p><b>Source:</b> ${d.source_url ? `<a href="${esc(d.source_url)}" target="_blank" rel="noopener noreferrer">${esc(d.source_name || d.source_url)}</a>` : esc(d.source_name || 'Not recorded')}</p>
+          ${d.licence === null ? '' : `<p><b>Licence:</b> ${d.licence ? esc(d.licence) : '<span class="lic-none">None stated by the source</span>'}</p>`}
+          ${d.description ? `<p>${esc(d.description)}</p>` : ''}${d.attribution ? `<p><b>Credit:</b> ${esc(d.attribution)}</p>` : ''}
+          ${d.page ? `<p>Shown on the <a href="${esc(d.page)}">${esc(d.pageName)}</a>.</p>` : ''}
+        </div></details>`;
+    }
+    cards.innerHTML = html ? html + '</div>' : '<p class="empty">No layers match.</p>';
   };
-  cards.addEventListener('click', (e) => {
-    if (e.target.closest('a')) return;
-    const card = e.target.closest('.exp-card'); if (!card) return;
-    const open = card.getAttribute('aria-expanded') !== 'true';
-    card.setAttribute('aria-expanded', open);
-    const t = card.querySelector('.exp-card-toggle'); t.setAttribute('aria-label', open ? 'Collapse' : 'Expand');
-    t.querySelector('path').setAttribute('d', open ? 'M4 12h16' : 'M12 4v16M4 12h16');
-  });
-  cards.addEventListener('keydown', (e) => { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('exp-card')) { e.preventDefault(); e.target.click(); } });
-  renderFilters(); renderCards();
+  cards.addEventListener('click', e => { if (e.target.closest('.btn, .srcl')) e.stopPropagation(); });
+  document.getElementById('q').addEventListener('input', e => { q = e.target.value.trim().toLowerCase(); render(); });
+  renderFilters(); render();
 })();
+
 </script>
 </body>
 </html>
