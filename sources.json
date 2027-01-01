@@ -137,7 +137,7 @@
   "plu_hmda": "request",
   "elevation_terrain": "request",
   "elevation_relief": "request",
-  "aws_locations": "request",
+  "aws_locations": "listed",
   "anganwadi_telangana": "download",
   "wsf_tracker_hmda": "download",
   "wsf_evolution_hmda": "download",
