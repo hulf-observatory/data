@@ -31,6 +31,10 @@
   main { max-width: 1240px; margin: 0 auto; padding: 16px 24px 56px; }
   .intro h1 { font: 400 24px var(--font-brand); letter-spacing: .1em; text-transform: uppercase; margin: 8px 0 12px; }
   .intro p { margin: 0 0 20px; max-width: 760px; color: var(--text-2); }
+  .keys { margin: -8px 0 20px; max-width: 760px; font-size: 13px; line-height: 1.5; color: var(--muted); }
+  .keys div { display: grid; grid-template-columns: 78px 1fr; gap: 0 10px; margin: 0 0 4px; }
+  .keys dt { font-weight: 700; color: var(--text-2); }
+  .keys dd { margin: 0; }
   @media (min-width: 768px) { .intro h1 { font-size: 30px; } .intro p { font-size: 15px; } }
 
   .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 24px; }
@@ -122,6 +126,11 @@
   <div class="intro">
     <h1>Data sources</h1>
     <p>Every map layer on the Observatory and where it comes from. Click a layer for its licence and credit.</p>
+    <dl class="keys">
+      <div><dt>Source</dt><dd>Links to the original publisher, where the original data is available.</dd></div>
+      <div><dt>Download</dt><dd>Layers prepared by the Observatory, or released under a licence that permits sharing. Complete a short form and a download link is sent to you by email.</dd></div>
+      <div><dt>Request</dt><dd>Layers processed by the Observatory from another publisher's material. Please state who you are and how the data will be used. The file is shared once the request has been reviewed; clearly stated requests receive a faster and fuller response.</dd></div>
+    </dl>
   </div>
   <div class="tools">
     <input class="search" id="q" type="search" placeholder="Search layers or sources" aria-label="Search layers or sources">
