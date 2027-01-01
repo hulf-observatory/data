@@ -148,63 +148,15 @@
     document.addEventListener('pointerdown', (e) => { if (!m.hidden && !m.contains(e.target) && !b.contains(e.target)) set(false); });
   })();
 </script>
+<script src="sources.js"></script>
 <script>
 // Download and Request buttons stay off until the request form is live.
 const SHOW_REQUESTS = false;
 
-const esc = (s) => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const MAIL = 'hulf.observatory@gmail.com';
-// Maps that live on their own pages: listed and credited here, never on the request form.
-const SITE = 'https://hyderabad.urbanobservatory.in';
-const row = (id, title, g, source_name, page, pageName, source_url) => ({ id, title, group: g[0], groupTitle: g[1], groupOrder: g[2], source_name, source_url: source_url || '', page: SITE + page, pageName, licence: null, act: 'listed', open: false, kind: '' });
-const G_LIVE = ['x_live', 'Live data', 101], G_COMM = ['x_comm', 'Community reports', 102], G_ATLAS = ['x_atlas', 'Atlases', 100];
-// Shown on the site but not given out here: listed with the source line the page itself carries.
-const OTHER = [
-  row('x_lake', 'Lake outlines and FTL sheets', G_ATLAS, 'HMDA full tank level (FTL) sheets; OpenCity', '/lakes/', 'Lake Atlas', 'https://lakes.hmda.gov.in/'),
-  row('x_access', 'Walking time to everyday amenities', G_ATLAS, 'See the credits on the atlas', '/access/', 'Accessibility Atlas'),
-  row('x_rain', 'Rain', G_LIVE, 'TGDPS; IMD', '/live/weather/', 'Weather and air page'),
-  row('x_heat', 'Heat', G_LIVE, 'TGDPS', '/live/weather/', 'Weather and air page'),
-  row('x_air', 'Air quality', G_LIVE, 'CPCB / TSPCB via OAQ; Weather Union', '/live/weather/', 'Weather and air page'),
-  row('x_fc', 'Forecast', G_LIVE, 'IMD Mausamgram', '/live/', 'Live page'),
-  row('x_radar', 'Weather radar', G_LIVE, 'IMD Doppler weather radar, Hyderabad', '/live/', 'Live page'),
-  row('x_res', 'Reservoir levels', G_LIVE, 'HMWSSB', '/live/reservoirs/', 'Reservoirs page'),
-  row('x_tank', 'Water tankers', G_LIVE, 'HMWSSB via Open Data Telangana', '/live/tankers/', 'Tankers page'),
-  row('x_gw', 'Groundwater', G_LIVE, 'Telangana Ground Water Dept; CGWB (NWDP)', '/live/groundwater/', 'Groundwater page'),
-  ...[['flood', 'Flooding reports', '/contribute/flood/'], ['streets', 'Streets and footpaths', '/contribute/streets/'], ['bus-stops', 'Bus stop ratings', '/contribute/streets/'],
-      ['tankers', 'Water tanker orders', '/contribute/tankers/'], ['water-supply', 'Water supply timings', '/contribute/water-supply/']]
-    .map(([id, t, pg]) => ({ ...row('c_' + id, t, G_COMM, 'Contributors', pg, 'Contribute page'), act: 'download', open: true, licence: 'CC BY 4.0', fmt: 'CSV',
-      description: 'What people have told the Observatory through the Contribute forms. Names, contact details and photos are not in the file.' })),
-];
-// The filter buttons: a few broad themes. The list itself keeps the finer headings.
-const THEMES = [['Boundaries', ['boundaries', 'old_boundaries', 'constituency']], ['Transport', ['public_transport', 'road_rail']],
-  ['Amenities', ['amenities', 'open_spaces', 'waste', 'housing', 'risk_resilience', 'heritage']], ['Water and terrain', ['water', 'basins', 'drainage', 'elevation']],
-  ['Built-up', ['builtup']], ['Land use', ['landuse']], ['Old maps', ['archive_maps', 'archive_imagery', 'toposheets']],
-  ['Atlases', ['x_atlas']], ['Live data', ['x_live']], ['Community', ['x_comm']]];
-async function loadLayers() {
-  const d = await (await fetch('layers.json', { cache: 'no-cache' })).json();
-  const gt = Object.fromEntries(d.groups.map(g => [g.id, g]));
-  let layers = d.layers.filter(l => l.display !== false).map(l => ({
-    id: l.id, title: l.title, group: l.group, groupTitle: (gt[l.group] || {}).title || l.group, groupOrder: (gt[l.group] || {}).order || 99,
-    kind: l.kind === 'vector' ? 'vector' : 'raster', source_name: l.source_name, source_url: l.source_url,
-    licence: (l.licence || '').trim(), description: l.description, attribution: l.attribution,
-    // download: we hold it and can share it. request: we made it, or made it from someone else's data.
-    // source: published elsewhere, so only the link. The address of our file is never put on the page.
-    act: (/walkshed/.test(l.id) || l.id === 'aws_locations') ? 'listed'
-      : ['builtup', 'elevation', 'basins', 'drainage'].includes(l.group) ? 'request'
-      : l.download ? 'download'
-      : (l.group === 'archive_maps' && !l.source_url) ? 'download'
-      : l.source_url ? 'source' : 'request',
-    open: !!l.download,
-    atSource: !l.download && !!l.source_url && ['archive_maps','archive_imagery','toposheets','landuse'].includes(l.group),
-  }));
-  layers = layers.map(l => ({ ...l, open: l.act === 'download' }));
-  return { release: d.release, layers, groups: d.groups };
-}
-
 (async () => {
   const filters = document.getElementById('filters'), cards = document.getElementById('cards'), count = document.getElementById('count');
   let D; try { D = await loadLayers(); } catch { cards.innerHTML = '<p class="error">The layer list did not load. Please try again.</p>'; return; }
-  const data = [...D.layers, ...OTHER];
+  const data = D.layers;
   const themes = [...new Map(data.map(d => [d.group, d])).values()].sort((a, b) => a.groupOrder - b.groupOrder);
   let theme = '__all__', show = 'all', q = '';
   const renderFilters = () => {
@@ -217,7 +169,6 @@ async function loadLayers() {
       filters.appendChild(b);
     }
   };
-  const mailto = (d) => `mailto:${MAIL}?subject=${encodeURIComponent('Data request: ' + d.title)}`;
   const button = (d) => (d.page ? `<span class="srct">${esc(d.source_name)}</span>` : '')
     + (d.source_url ? `<a class="btn ghost srcl" href="${esc(d.source_url)}" target="_blank" rel="noopener noreferrer">Source<svg class="arw" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17 17 7M8 7h9v9"/></svg></a>` : '')
     + (!SHOW_REQUESTS ? '' : d.act === 'download' ? `<a class="btn ghost" href="request/?layer=${encodeURIComponent(d.id)}">Download</a>`

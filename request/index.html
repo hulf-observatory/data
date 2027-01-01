@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<base href="../">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download data · Hyderabad Urban Observatory</title>
+<meta name="description" content="The datasets behind the Hyderabad Urban Observatory, with their sources and notes.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="vendor/fonts/lato.css">
+<link rel="stylesheet" href="vendor/fonts/outfit.css">
+<style>
+  :root {
+    --canvas: #EDEEF0; --surface: #FFFFFF; --surface-2: #F3F4F6; --border: #E5E7EB; --border-2: #D1D5DB;
+    --ink: #111827; --text-2: #374151; --muted: #6B7280; --accent: #185FA5; --accent-hover: #124A80;
+    --font-ui: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+    --font-narrow: 'Archivo Narrow', 'Arial Narrow', Arial, sans-serif;
+    --font-brand: 'Outfit', 'Helvetica Neue', Arial, sans-serif;
+    --r-card: 12px; --r-ctl: 8px;
+    --shadow-card: 0 1px 2px rgba(17,24,39,.06); --shadow-card-hover: 0 6px 20px rgba(17,24,39,.10);
+  }
+  html, body { margin: 0; background: var(--canvas); color: var(--ink); font: 14px/1.5 var(--font-ui); }
+  a { color: var(--accent); text-decoration: none; } a:hover { color: var(--accent-hover); text-decoration: underline; text-underline-offset: 3px; }
+
+  header { display: flex; align-items: center; gap: 12px; padding: 14px 24px; }
+  header svg { width: 36px; height: 36px; flex: none; }
+  .brand { display: flex; flex-direction: column; line-height: 1.1; color: var(--ink); text-decoration: none; }
+  .brand b { font: 400 15px var(--font-brand); letter-spacing: .14em; text-transform: uppercase; }
+  .brand span { font: 400 10px var(--font-narrow); letter-spacing: .18em; text-transform: uppercase; color: var(--muted); margin-top: 3px; }
+  .brand:hover { text-decoration: none; }
+
+  main { max-width: 1240px; margin: 0 auto; padding: 16px 24px 56px; }
+  .intro h1 { font: 400 24px var(--font-brand); letter-spacing: .1em; text-transform: uppercase; margin: 8px 0 12px; }
+  .intro p { margin: 0 0 20px; max-width: 760px; color: var(--text-2); }
+  @media (min-width: 768px) { .intro h1 { font-size: 30px; } .intro p { font-size: 15px; } }
+
+  .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 24px; }
+  .filter-bubble { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-ctl); padding: 8px 16px;
+    font: 400 10px var(--font-narrow); letter-spacing: .15em; text-transform: uppercase; color: var(--ink); cursor: pointer; transition: all .2s ease; }
+  @media (min-width: 768px) { .filter-bubble { font-size: 12px; } }
+  .filter-bubble:hover { background: var(--surface-2); }
+  .filter-bubble.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+  .cards-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+  @media (min-width: 768px) { .cards-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1280px) { .cards-grid { grid-template-columns: repeat(3, 1fr); } }
+  .exp-card { position: relative; background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-card);
+    box-shadow: var(--shadow-card); padding: 24px; cursor: pointer; transition: box-shadow .3s ease; }
+  @media (min-width: 768px) { .exp-card { padding: 32px; } }
+  .exp-card:hover { box-shadow: var(--shadow-card-hover); }
+  .exp-card-theme { margin: 0 0 16px; font: 400 10px var(--font-narrow); letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+  .exp-card-title { margin: 0; font: 400 20px/1.25 var(--font-brand); letter-spacing: .1em; text-transform: uppercase; padding-right: 32px; }
+  .exp-card-source { margin: 16px 0 0; padding-right: 32px; font-size: 12px; color: var(--text-2); }
+  .exp-card-toggle { position: absolute; top: 24px; right: 24px; width: 24px; height: 24px; display: flex; align-items: center; justify-content: center;
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-ctl); cursor: pointer; color: var(--ink); transition: background .2s, color .2s; }
+  .exp-card:hover .exp-card-toggle { background: var(--ink); color: #fff; }
+  .exp-card-body { max-height: 0; opacity: 0; overflow: hidden; transition: max-height .4s ease-in-out, opacity .3s ease-in-out; }
+  .exp-card[aria-expanded="true"] .exp-card-body { max-height: 600px; opacity: 1; }
+  .exp-card-body p { margin: 16px 0 0; font-size: 13px; line-height: 1.6; color: var(--text-2); }
+  .count { font: 400 11px var(--font-narrow); letter-spacing: .15em; text-transform: uppercase; color: var(--muted); margin: -12px 0 16px; }
+  .empty, .error { color: var(--muted); padding: 24px 0; }
+  footer { margin-top: 40px; font-size: 13px; color: var(--muted); }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+<link rel="stylesheet" href="vendor/obs/standard.css">
+<!-- visit counter: page, referring site, country; no cookies, no IP addresses (live-feed/visits.js) -->
+
+<style>
+  .tools { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 0 0 14px; }
+  .search { flex: 1 1 260px; max-width: 420px; padding: 10px 12px; border: 1px solid var(--border-2); border-radius: 4px; font: 400 16px var(--font-ui); background: #fff; color: var(--ink); }
+  .seg { display: inline-flex; border: 1px solid var(--border-2); border-radius: 4px; overflow: hidden; background: #fff; }
+  .seg button { border: 0; background: #fff; padding: 10px 14px; font: 700 14px var(--font-ui); color: var(--text-2); cursor: pointer; }
+  .seg button + button { border-left: 1px solid var(--border-2); }
+  .seg button.on { background: var(--ink); color: #fff; }
+  .exp-card { cursor: default; display: flex; flex-direction: column; }
+  .exp-card-title { padding-right: 0; }
+  .meta { margin: 10px 0 0; font-size: 13px; color: var(--text-2); }
+  .meta b { font-weight: 700; color: var(--ink); }
+  .lic-none { color: var(--muted); }
+  .more { margin: 10px 0 0; font-size: 13px; }
+  .more summary { cursor: pointer; color: var(--accent); }
+  .more p { margin: 8px 0 0; color: var(--text-2); font-size: 14px; line-height: 1.55; }
+  .act { margin-top: auto; padding-top: 16px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .btn { display: inline-block; padding: 9px 14px; border-radius: 4px; border: 1px solid var(--ink); background: var(--ink); color: #fff !important; font: 700 14px var(--font-ui); text-decoration: none !important; cursor: pointer; }
+  .btn.ghost { background: #fff; color: var(--ink) !important; border-color: var(--border-2); }
+  .btn[disabled] { opacity: .45; cursor: not-allowed; }
+  .viewonly { font-size: 13px; color: var(--text-2); }
+  .viewonly b { display: block; color: var(--ink); }
+  .filter-bubble.active, .filter-bubble.active:hover { background: var(--ink) !important; color: #fff !important; border-color: var(--ink) !important; }
+  .grp { font: 900 11px/1.3 var(--font-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 16px 0 6px; }
+  .rowlist { background: #fff; border: 1px solid var(--border); border-radius: 4px; }
+  .lrow + .lrow { border-top: 1px solid var(--border); }
+  .lrow summary { display: flex; align-items: center; gap: 10px; padding: 6px 12px; cursor: pointer; list-style: none; }
+  .lrow summary::-webkit-details-marker { display: none; }
+  .lrow summary::before { content: '+'; width: 14px; color: var(--muted); font-weight: 700; flex: none; }
+  .lrow[open] summary::before { content: '–'; }
+  .lrow .lt { flex: 1; font: 700 15px/1.35 var(--font-ui); }
+  .lrow .la { display: flex; align-items: center; gap: 8px; }
+  .srct { font-size: 13px; color: var(--muted); text-align: right; }
+  @media (max-width: 600px) { .srct { display: none; } }
+  .arw { width: 12px; height: 12px; margin-left: 5px; vertical-align: -1px; transition: transform .2s ease; }
+  .btn:hover .arw { transform: translate(2px, -2px); }
+  main.list { max-width: 900px; padding-top: 4px; }
+  .intro h1 { margin: 4px 0 6px; } .intro p { margin: 0 0 12px; }
+  .tools { margin: 0 0 10px; } .search { padding: 8px 12px; max-width: none; }
+  .filter-bar { gap: 6px; margin: 0 0 12px; }
+  .filter-bubble { padding: 6px 11px; font: 400 13px var(--font-ui) !important; letter-spacing: 0 !important; text-transform: none !important; border-color: var(--border-2); border-radius: 4px; }
+  .lrow .la .btn { min-width: 84px; text-align: center; box-sizing: border-box; padding: 4px 10px !important; padding: 6px 12px; font-size: 13px; white-space: nowrap; }
+  .lbody { padding: 0 14px 14px 40px; font-size: 14px; color: var(--text-2); }
+  .lbody p { margin: 6px 0 0; } .lbody b { color: var(--ink); }
+  /* request form */
+  .form { max-width: 640px; background: #fff; border: 1px solid var(--border); border-radius: 4px; padding: 22px 24px; }
+  .form h2 { font: 900 11px/1.3 var(--font-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+  .field { margin: 0 0 14px; }
+  .field label { display: block; font: 700 14px var(--font-ui); margin: 0 0 5px; }
+  .field input[type=text], .field input[type=email], .field textarea, .field select { width: 100%; box-sizing: border-box; padding: 10px 12px; border: 1px solid var(--border-2); border-radius: 4px; font: 400 16px var(--font-ui); color: var(--ink); background: #fff; }
+  .field textarea { min-height: 84px; resize: vertical; }
+  .hint { font-size: 13px; color: var(--muted); margin: 4px 0 0; }
+  .hint.bad { color: #B42318; }
+  .two { display: grid; grid-template-columns: 1fr; gap: 0 14px; }
+  @media (min-width: 600px) { .two { grid-template-columns: 1fr 1fr; } }
+  .chosen { list-style: none; margin: 0 0 8px; padding: 0; border: 1px solid var(--border); border-radius: 4px; }
+  .chosen li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; }
+  .chosen li + li { border-top: 1px solid var(--border); }
+  .chosen .t { flex: 1; } .chosen .t b { display: block; font-size: 15px; } .chosen .t span { font-size: 13px; color: var(--text-2); }
+  .chosen .rq { font: 700 11px var(--font-ui); font-style: normal; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--border-2); border-radius: 4px; padding: 1px 5px; margin-left: 6px; vertical-align: 2px; }
+  .chosen button { border: 0; background: none; color: var(--accent); cursor: pointer; font: 400 13px var(--font-ui); padding: 2px 0; }
+  .tick { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; }
+  .tick input { width: 18px; height: 18px; margin-top: 3px; flex: none; }
+  #human { margin: 0 0 14px; } #human:empty { margin: 0; }
+  .trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .mail { max-width: 640px; margin-top: 18px; background: #fff; border: 1px solid var(--border); border-radius: 4px; }
+  .mail .hd { padding: 12px 16px; border-bottom: 1px solid var(--border); font-size: 13px; color: var(--text-2); }
+  .mail .hd b { color: var(--ink); }
+  .mail .bd { padding: 16px; font-size: 15px; line-height: 1.6; }
+  .mail .bd ul { padding-left: 18px; margin: 8px 0; }
+</style>
+<script src="https://api.urbanobservatory.in/visits.js" defer></script>
+</head>
+<body>
+<header class="obs-header">
+  <a class="obs-brand" href="https://hyderabad.urbanobservatory.in/" aria-label="Hyderabad Urban Observatory, home"><span class="obs-logo"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><rect id="bH1" x="2" y="26" width="96" height="16" rx="6"/><rect id="bH2" x="2" y="58" width="96" height="16" rx="6"/><rect id="bV1" x="28" y="2" width="16" height="96" rx="6" transform="rotate(18 36 50)"/><rect id="bV2" x="56" y="2" width="16" height="96" rx="6" transform="rotate(18 64 50)"/><mask id="cH1"><rect width="100" height="100" fill="white"/><use href="#bV1" fill="black" stroke="black" stroke-width="4"/></mask><mask id="cV2"><rect width="100" height="100" fill="white"/><use href="#bH1" fill="black" stroke="black" stroke-width="4"/></mask><mask id="cH2"><rect width="100" height="100" fill="white"/><use href="#bV2" fill="black" stroke="black" stroke-width="4"/></mask><mask id="cV1"><rect width="100" height="100" fill="white"/><use href="#bH2" fill="black" stroke="black" stroke-width="4"/></mask></defs><g fill="#FFFFFF" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#bH1" mask="url(#cH1)"/><use href="#bV2" mask="url(#cV2)"/><use href="#bH2" mask="url(#cH2)"/><use href="#bV1" mask="url(#cV1)"/></g></svg></span><span class="obs-word">Hyderabad Urban Observatory</span></a>
+  <nav class="obs-nav" aria-label="Observatory"><a href="https://hyderabad.urbanobservatory.in/live/" class="obs-live"><i class="obs-live-dot" aria-hidden="true"></i>Live</a><a href="https://hyderabad.urbanobservatory.in/maps/">Layers</a><a href="https://hyderabad.urbanobservatory.in/tools/">Tools</a><a href="https://hyderabad.urbanobservatory.in/stories/">Stories</a><a href="https://hyderabad.urbanobservatory.in/contribute/">Contribute</a><a href="./" aria-current="page">Data sources</a><a href="https://hyderabad.urbanobservatory.in/about">About</a></nav>
+  <a href="https://hyderabad.urbanobservatory.in/live/" class="obs-live obs-live-bar"><i class="obs-live-dot" aria-hidden="true"></i>Live</a>
+  <button type="button" class="obs-burger" aria-label="Menu" aria-expanded="false" aria-controls="obs-menu"><span></span></button>
+  <nav class="obs-menu" id="obs-menu" aria-label="Observatory" hidden><a href="https://hyderabad.urbanobservatory.in/live/" class="obs-live"><i class="obs-live-dot" aria-hidden="true"></i>Live</a><a href="https://hyderabad.urbanobservatory.in/maps/">Layers</a><a href="https://hyderabad.urbanobservatory.in/tools/">Tools</a><a href="https://hyderabad.urbanobservatory.in/stories/">Stories</a><a href="https://hyderabad.urbanobservatory.in/contribute/">Contribute</a><a href="./" aria-current="page">Data sources</a><a href="https://hyderabad.urbanobservatory.in/about">About</a></nav>
+</header>
+<main class="list">
+  <div class="intro">
+    <h1>Download data</h1>
+    <p>Tell us who you are and what the data is for. We email you a link to download it. Layers marked Request are sent after we look at what you wrote. <a href="./">Back to Data sources</a></p>
+  </div>
+  <form class="form" id="form" novalidate>
+    <h2>Layers you are asking for</h2>
+    <ul class="chosen" id="chosen"></ul>
+    <div class="field"><select id="add" aria-label="Add another layer"><option value="">Add another layer…</option></select></div>
+
+    <div class="two">
+      <div class="field"><label for="name">Your name</label><input id="name" type="text" autocomplete="name"></div>
+      <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email"><p class="hint">We send the link here.</p></div>
+    </div>
+    <div class="field"><label for="org">Organisation</label><input id="org" type="text" autocomplete="organization"><p class="hint">Write "Independent" if none.</p></div>
+    <div class="field"><label for="use">What will you use it for?</label><textarea id="use"></textarea><p class="hint" id="useHint">A line or two. At least 30 letters.</p></div>
+    <div class="field"><label class="tick"><input id="agree" type="checkbox"><span>I will credit the source and follow the licence of each layer listed above.</span></label></div>
+    <div class="trap" aria-hidden="true"><label>Leave this empty <input id="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+    <div id="human"></div>
+    <div class="act" style="padding-top:0"><button class="btn" id="send" type="submit" disabled>Send</button><span class="hint" id="why"></span></div>
+    <p class="hint" style="margin-top:14px">We keep your name, email, organisation and what you wrote, to know who uses the data. We do not publish them or pass them on.</p>
+  </form>
+  <div id="done" hidden>
+    <div class="form"><h2>Sent</h2><p style="margin:0;font-size:17px"><b id="doneHead">Check your email.</b></p>
+      <p id="doneSent" style="margin:8px 0 0">We have sent a link to <b id="to"></b>. It works for 24 hours. If it does not arrive in a few minutes, look in your spam folder.</p>
+      <p id="doneHeld" style="margin:8px 0 0" hidden>We will look at your request for <b id="heldNames"></b> and email you about it.</p>
+      <p style="margin:14px 0 0"><a href="./">Back to Data sources</a></p></div>
+  </div>
+</main>
+
+<footer class="obs-footer">
+  <div class="obs-footer-fine">
+    <span>This website is under continuous development; you may find errors or incomplete content.
+      Feedback: <a href="mailto:hulf.observatory@gmail.com">hulf.observatory@gmail.com</a><span class="obs-footer-sep"> · </span>Processing and metadata CC BY 4.0; each layer keeps its source's licence.</span>
+    <a class="obs-footer-disclaimer" href="https://hyderabad.urbanobservatory.in/disclaimer">Disclaimer</a>
+  </div>
+</footer>
+<script>
+  // phone menu: the burger toggles the link card; Escape or a tap outside closes it
+  (() => {
+    const b = document.querySelector('.obs-burger'), m = document.getElementById('obs-menu');
+    const set = (open) => { m.hidden = !open; b.setAttribute('aria-expanded', open); };
+    b.addEventListener('click', () => set(m.hidden));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !m.hidden) { set(false); b.focus(); } });
+    document.addEventListener('pointerdown', (e) => { if (!m.hidden && !m.contains(e.target) && !b.contains(e.target)) set(false); });
+  })();
+</script>
+<script src="sources.js"></script>
+<script>
+
+(async () => {
+  const D = await loadLayers();
+  const open = D.layers.filter(l => l.act === 'download' || l.act === 'request').sort((a, b) => a.groupOrder - b.groupOrder || a.title.localeCompare(b.title));
+  const byId = Object.fromEntries(open.map(l => [l.id, l]));
+  const MAX = 5;
+  let picked = (new URLSearchParams(location.search).get('layer') || '').split(',').filter(id => byId[id]);
+  const $ = id => document.getElementById(id);
+  const drawPicked = () => {
+    $('chosen').innerHTML = picked.map(id => { const l = byId[id]; return `<li><div class="t"><b>${esc(l.title)}${l.act === 'request' ? ' <em class="rq">Request</em>' : ''}</b><span>${esc(l.source_name)}${l.licence === null ? '' : ' · ' + (l.licence ? esc(l.licence) : 'No licence stated by the source')}</span></div><button type="button" data-id="${id}">Remove</button></li>`; }).join('')
+      || '<li><div class="t"><span>No layer chosen yet. Add one below.</span></div></li>';
+    let cur = '', html = '<option value="">Add another layer…</option>';
+    for (const l of open) { if (picked.includes(l.id)) continue; if (l.groupTitle !== cur) { if (cur) html += '</optgroup>'; cur = l.groupTitle; html += `<optgroup label="${esc(cur)}">`; } html += `<option value="${l.id}">${esc(l.title)}</option>`; }
+    $('add').innerHTML = html + (cur ? '</optgroup>' : ''); $('add').disabled = picked.length >= MAX;
+    check();
+  };
+  const check = () => {
+    const n = $('use').value.replace(/[^A-Za-z\u0900-\u097F\u0C00-\u0C7F]/g, '').length;
+    $('useHint').textContent = n >= 30 ? 'Thank you.' : `A line or two. At least 30 letters (${n} so far).`;
+    const why = !picked.length ? 'Choose at least one layer.' : !$('name').value.trim() ? 'Add your name.'
+      : !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test($('email').value.trim()) ? 'Add your email.' : !$('org').value.trim() ? 'Add your organisation.'
+      : n < 30 ? 'Tell us a little more about the use.' : !$('agree').checked ? 'Tick the box to agree.' : '';
+    $('why').textContent = why; $('send').disabled = !!why;
+  };
+  $('chosen').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { picked = picked.filter(x => x !== b.dataset.id); drawPicked(); } });
+  $('add').addEventListener('change', e => { if (e.target.value && picked.length < MAX) { picked.push(e.target.value); drawPicked(); } });
+  ['name', 'email', 'org', 'use'].forEach(i => $(i).addEventListener('input', check)); $('agree').addEventListener('change', check);
+  // The storage service (repo contribute-api). Local preview: add ?api=local to talk to one running on this machine.
+  const LOCAL = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) && new URLSearchParams(location.search).get('api') === 'local';
+  const API = LOCAL ? 'http://127.0.0.1:8091/contribute' : 'https://api.urbanobservatory.in/contribute';
+  // Cloudflare Turnstile site key (public by design): the same widget as the Contribute forms.
+  const SITEKEY = LOCAL ? '' : '0x4AAAAAAGCDpOWPxc3IldJy';
+  let tsId = null, tok = null, waiters = [];
+  if (SITEKEY) {
+    window.__tsLoaded = () => { tsId = turnstile.render('#human', { sitekey: SITEKEY, appearance: 'interaction-only', size: 'flexible',
+      callback: t => { tok = t; waiters.forEach(w => w(t)); waiters = []; }, 'expired-callback': () => { tok = null; }, 'error-callback': () => { tok = null; } }); };
+    const sc = document.createElement('script'); sc.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=__tsLoaded'; sc.async = true; document.head.append(sc);
+  }
+  const pass = () => !SITEKEY ? Promise.resolve('') : tok ? Promise.resolve(tok) : new Promise(ok => { waiters.push(ok); setTimeout(() => ok(null), 20000); });
+  const names = ids => ids.map(id => byId[id].title).join(', ');
+  let sending = false;
+  $('form').addEventListener('submit', async e => { e.preventDefault(); if ($('send').disabled || sending) return;
+    sending = true; $('send').disabled = true; $('send').textContent = 'Sending…'; $('why').classList.remove('bad'); $('why').textContent = '';
+    const fail = msg => { sending = false; $('send').textContent = 'Send'; check(); $('why').classList.add('bad'); $('why').textContent = msg; };
+    try {
+      const token = await pass();
+      if (SITEKEY && !token) return fail('The human check did not finish. Please try again.');
+      const r = await fetch(API + '/data/request', { method: 'POST', headers: { 'Content-Type': 'application/json' }, credentials: 'omit', referrerPolicy: 'no-referrer',
+        body: JSON.stringify({ layers: picked, name: $('name').value.trim(), email: $('email').value.trim(), org: $('org').value.trim(), purpose: $('use').value.trim(), agree: $('agree').checked, website: $('website').value, token }) });
+      tok = null; if (tsId != null && window.turnstile) turnstile.reset(tsId);
+      const d = await r.json().catch(() => ({}));
+      if (!r.ok) return fail(r.status === 400 ? 'Please check the form: ' + (d.error || '') : (d.error || 'Something went wrong. Please try again in a few minutes.'));
+      $('form').hidden = true; $('done').hidden = false;
+      $('doneSent').hidden = !d.sent.length; $('to').textContent = $('email').value.trim();
+      $('doneHeld').hidden = !d.held.length; $('heldNames').textContent = names(d.held);
+      $('doneHead').textContent = d.sent.length ? 'Check your email.' : 'We have your request.';
+      scrollTo(0, 0);
+    } catch { fail('We could not reach the server. Please check your connection and try again.'); }
+  });
+  drawPicked();
+})();
+
+</script>
+</body>
+</html>
