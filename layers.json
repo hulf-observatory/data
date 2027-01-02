@@ -675,7 +675,7 @@
   },
   {
    "id": "mch",
-   "title": "MCH",
+   "title": "Municipal Corporation of Hyderabad (MCH)",
    "group": "old_boundaries",
    "order": 100,
    "kind": "vector",
@@ -733,7 +733,7 @@
   },
   {
    "id": "cda",
-   "title": "CDA",
+   "title": "Cyberabad Development Authority (CDA)",
    "group": "old_boundaries",
    "order": 110,
    "kind": "vector",
@@ -791,7 +791,7 @@
   },
   {
    "id": "hada",
-   "title": "HADA",
+   "title": "Hyderabad Airport Development Authority (HADA)",
    "group": "old_boundaries",
    "order": 120,
    "kind": "vector",
@@ -849,7 +849,7 @@
   },
   {
    "id": "huda",
-   "title": "HUDA",
+   "title": "Hyderabad Urban Development Authority (HUDA)",
    "group": "old_boundaries",
    "order": 130,
    "kind": "vector",
@@ -2181,7 +2181,7 @@
   },
   {
    "id": "ghmc_boundary",
-   "title": "GHMC",
+   "title": "Greater Hyderabad Municipal Corporation (GHMC)",
    "group": "old_boundaries",
    "order": 190,
    "kind": "vector",
@@ -2461,7 +2461,7 @@
   },
   {
    "id": "metro_walkshed_1km",
-   "title": "Metro 1 Km Walkshed",
+   "title": "Area within 1 km walk of Metro stations",
    "group": "public_transport",
    "order": 230,
    "kind": "vector",
@@ -2509,7 +2509,7 @@
   },
   {
    "id": "mmts_walkshed_1km",
-   "title": "MMTS 1 Km Walkshed",
+   "title": "Area within 1 km walk of MMTS stations",
    "group": "public_transport",
    "order": 240,
    "kind": "vector",
@@ -2557,7 +2557,7 @@
   },
   {
    "id": "bus_walkshed_500m",
-   "title": "Bus Stop 500m Walkshed",
+   "title": "Area within 500 m walk of bus stops",
    "group": "public_transport",
    "order": 250,
    "kind": "vector",
@@ -3402,7 +3402,7 @@
   },
   {
    "id": "playgrounds",
-   "title": "Play Grounds",
+   "title": "Playgrounds",
    "group": "open_spaces",
    "order": 370,
    "kind": "vector",
@@ -8053,7 +8053,7 @@
   },
   {
    "id": "aws_locations",
-   "title": "AWS Locations",
+   "title": "Automatic weather stations (TGDPS)",
    "group": "amenities",
    "order": 1490,
    "kind": "vector",

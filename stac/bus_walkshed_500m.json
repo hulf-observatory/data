@@ -36,7 +36,7 @@
   17.605757
  ],
  "properties": {
-  "title": "Bus Stop 500m Walkshed",
+  "title": "Area within 500 m walk of bus stops",
   "description": "The area within a 500 m walk of each TGSRTC bus stop within the Outer Ring Road, worked out along the OpenStreetMap road network by Hyderabad Urban Lab.",
   "datetime": "2026-12-31T00:00:00Z",
   "huo:date_known": false,

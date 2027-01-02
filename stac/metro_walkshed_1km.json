@@ -36,7 +36,7 @@
   17.506302
  ],
  "properties": {
-  "title": "Metro 1 Km Walkshed",
+  "title": "Area within 1 km walk of Metro stations",
   "description": "The area within a 1 km walk of each Hyderabad Metro station, worked out along the OpenStreetMap road network by Hyderabad Urban Lab.",
   "datetime": "2026-12-31T00:00:00Z",
   "huo:date_known": false,

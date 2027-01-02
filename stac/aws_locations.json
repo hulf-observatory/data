@@ -36,7 +36,7 @@
   19.832766
  ],
  "properties": {
-  "title": "AWS Locations",
+  "title": "Automatic weather stations (TGDPS)",
   "description": "Locations of the automatic weather stations run by the Telangana Development Planning Society, with each station's number, place and mandal.",
   "datetime": null,
   "start_datetime": "2025-01-01T00:00:00Z",

@@ -36,7 +36,7 @@
   17.543453
  ],
  "properties": {
-  "title": "Play Grounds",
+  "title": "Playgrounds",
   "description": "This dataset provides the geolocations of various civic amenities and infrastructure in Hyderabad city under the jurisdiction of the Greater Hyderabad Municipal Corporation (GHMC). Each feature is tagged with its respective ward and circle name where available. Some data points may lack full classification. The dataset reflects information as of September 2018. Dataset processed by Teja Malladi.",
   "datetime": null,
   "start_datetime": "2018-01-01T00:00:00Z",

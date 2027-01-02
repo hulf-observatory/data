@@ -183,7 +183,7 @@
  },
  {
   "theme": "Green & Public Spaces",
-  "dataset": "Play Grounds",
+  "dataset": "Playgrounds",
   "source": "Open Data Telangana",
   "url": "https://data.telangana.gov.in/dataset/geo-locations-amenities-present-ghmc-hyderabad",
   "details": "This dataset provides the geolocations of various civic amenities and infrastructure in Hyderabad city under the jurisdiction of the Greater Hyderabad Municipal Corporation (GHMC). Each feature is tagged with its respective ward and circle name where available. Some data points may lack full classification. The dataset reflects information as of September 2018. Dataset processed by Teja Malladi."

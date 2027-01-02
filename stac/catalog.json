@@ -73,25 +73,25 @@
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/mch.json",
    "type": "application/geo+json",
-   "title": "MCH"
+   "title": "Municipal Corporation of Hyderabad (MCH)"
   },
   {
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/cda.json",
    "type": "application/geo+json",
-   "title": "CDA"
+   "title": "Cyberabad Development Authority (CDA)"
   },
   {
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/hada.json",
    "type": "application/geo+json",
-   "title": "HADA"
+   "title": "Hyderabad Airport Development Authority (HADA)"
   },
   {
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/huda.json",
    "type": "application/geo+json",
-   "title": "HUDA"
+   "title": "Hyderabad Urban Development Authority (HUDA)"
   },
   {
    "rel": "item",
@@ -127,7 +127,7 @@
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/ghmc_boundary.json",
    "type": "application/geo+json",
-   "title": "GHMC"
+   "title": "Greater Hyderabad Municipal Corporation (GHMC)"
   },
   {
    "rel": "item",
@@ -151,19 +151,19 @@
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/metro_walkshed_1km.json",
    "type": "application/geo+json",
-   "title": "Metro 1 Km Walkshed"
+   "title": "Area within 1 km walk of Metro stations"
   },
   {
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/mmts_walkshed_1km.json",
    "type": "application/geo+json",
-   "title": "MMTS 1 Km Walkshed"
+   "title": "Area within 1 km walk of MMTS stations"
   },
   {
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/bus_walkshed_500m.json",
    "type": "application/geo+json",
-   "title": "Bus Stop 500m Walkshed"
+   "title": "Area within 500 m walk of bus stops"
   },
   {
    "rel": "item",
@@ -235,7 +235,7 @@
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/playgrounds.json",
    "type": "application/geo+json",
-   "title": "Play Grounds"
+   "title": "Playgrounds"
   },
   {
    "rel": "item",
@@ -847,7 +847,7 @@
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/aws_locations.json",
    "type": "application/geo+json",
-   "title": "AWS Locations"
+   "title": "Automatic weather stations (TGDPS)"
   },
   {
    "rel": "item",
