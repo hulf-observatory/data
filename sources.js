@@ -1,4 +1,4 @@
-// Shared by the Data sources page (index.html) and the download form (request/): the list of layers.
+// Shared by the Data access page (index.html) and the download form (request/): the list of layers.
 // layers.json is the map catalogue; sources.json (made by contribute-api/tools/make_data_catalogue.py) says for
 // each layer "download" (a link is emailed at once), "request" (sent after approval) or "listed" (source only,
 // no button), and adds the rows that are not map layers. No file address is in either: the links are made on the server.
