@@ -165,7 +165,7 @@
   </div>
   <form class="form" id="form" novalidate>
     <p class="hint" id="loadErr" hidden style="margin:0 0 14px;font-size:15px"></p>
-    <h2>Layers you are asking for</h2>
+    <h2 id="askHead">Layers you are asking for</h2>
     <ul class="chosen" id="chosen"></ul>
     <div class="field"><select id="add" aria-label="Add another layer"><option value="">Add another layer…</option></select></div>
 
@@ -221,6 +221,21 @@
   const byId = Object.fromEntries(open.map(l => [l.id, l]));
   const MAX = 5;
   let picked = (new URLSearchParams(location.search).get('layer') || '').split(',').filter(id => byId[id]);
+  // a lake's story from the Lake Atlas (?lake=<lake id>): one more line in the list, sent as the layer lake:<id>.
+  // Its name comes from the atlas's own file; a lake without a name shows its number, as in the atlas.
+  const lakeId = (new URLSearchParams(location.search).get('lake') || '').match(/^[A-Za-z0-9_]{1,40}$/)?.[0];
+  if (lakeId) {
+    const rec = await fetch('https://api.urbanobservatory.in/lakes/graph.json').then(r => r.json()).then(g => g.lakes[lakeId]).catch(() => null);
+    if (rec) {
+      const num = lakeId.match(/_(\d+)$/), name = rec.n || (num ? `Lake ${+num[1]}` : lakeId);
+      byId['lake:' + lakeId] = { id: 'lake:' + lakeId, title: `${name}: Lake Atlas story (PDF)`, act: 'download', source_name: 'Hyderabad Urban Observatory. Its sources are listed on the page', licence: null };
+      picked = ['lake:' + lakeId, ...picked].slice(0, MAX);
+      document.getElementById('askHead').textContent = 'What you are asking for';
+    } else {
+      const e = document.getElementById('loadErr'); e.hidden = false; e.classList.add('bad');
+      e.textContent = 'This lake could not be found just now. Please open the form again from the Lake Atlas.';
+    }
+  }
   const $ = id => document.getElementById(id);
   const drawPicked = () => {
     $('chosen').innerHTML = picked.map(id => { const l = byId[id]; return `<li><div class="t"><b>${esc(l.title)}${l.act === 'request' ? ' <em class="rq">Request</em>' : ''}</b><span>${esc(l.source_name)}${l.licence === null ? '' : ' · ' + (l.licence ? esc(l.licence) : 'No licence stated by the source')}</span></div><button type="button" data-id="${id}">Remove</button></li>`; }).join('')
