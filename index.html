@@ -140,6 +140,34 @@
   .lbody .do .btn { text-align: center; padding: 10px 14px; box-sizing: border-box; }
   .lbody .do small { font-size: 13px; color: var(--muted); line-height: 1.4; }
   @media (min-width: 640px) { .lbody { grid-template-columns: minmax(0, 1fr) 220px; gap: 24px; } .lbody .do { padding-top: 12px; } }
+
+  /* Tidier (Teja, 2 Jan 2027): fewer words and boxes. One list per group with thin lines between rows, a shaded band for
+     the group name, a small mark for how to get a layer, and a key that explains the marks. */
+  .intro h1 { margin-bottom: 10px; }
+  .filter-bar { flex-wrap: nowrap; overflow-x: auto; margin: 0 -24px 10px; padding: 0 24px 4px; scrollbar-width: none; }
+  .filter-bar::-webkit-scrollbar { display: none; }
+  .filter-bubble { flex: none; border-radius: 999px; }
+  @media (min-width: 820px) { .filter-bar { flex-wrap: wrap; margin: 0 0 10px; padding: 0; } }
+  .key { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; margin: 0 0 8px; font-size: 13px; color: var(--text-2); }
+  .key span { display: inline-flex; align-items: center; gap: 6px; }
+  .key #count { margin: 0 0 0 auto !important; }
+  .mk { flex: none; width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--ink); box-sizing: border-box; }
+  .mk.dl { background: var(--ink); } .mk.rq { background: linear-gradient(90deg, var(--ink) 50%, #fff 50%); } .mk.no { border-color: var(--border-2); }
+  .grp { margin: 14px 0 0; padding: 7px 12px; background: var(--surface-2); border: 1px solid var(--border-2); border-bottom: 0; border-radius: 4px 4px 0 0; color: var(--text-2); display: flex; justify-content: space-between; }
+  .grp i { font-style: normal; font-weight: 400; letter-spacing: 0; }
+  .rowlist { display: block; background: #fff; border: 1px solid var(--border-2); border-radius: 0 0 4px 4px; }
+  @media (min-width: 820px) { .rowlist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; } .lrow:nth-child(odd):not([open]) { border-right: 1px solid var(--border) !important; } }
+  .lrow, .lrow + .lrow { border: 0; border-radius: 0; border-bottom: 1px solid var(--border); background: none; }
+  .lrow:last-child { border-bottom: 0; }
+  .lrow[open] { background: var(--surface-2); }
+  .lrow summary { padding: 9px 12px; }
+  .lrow .lt { font-weight: 400; font-size: 15px; }
+  .lrow[open] .lt { font-weight: 700; }
+  .lbody { border-top: 0; }
+  .lbody .txt p:first-child { margin-top: 0; }
+  .chev { width: 7px; height: 7px; border-width: 1.5px; }
+  .lbody .txt { overflow-wrap: anywhere; }
+  .lrow[open] .chev { margin-bottom: -3px; }
 </style>
 </head>
 <body>
@@ -153,21 +181,12 @@
 <main class="list">
   <div class="intro">
     <h1>Data access</h1>
-    <p>Every map layer on the Observatory, where it comes from and how to get it. Open a layer for its licence, its source and its download or request button.</p>
-    <details class="keys">
-      <summary>What do Source, Download and Request mean?</summary>
-      <ul>
-        <li><b>Source</b> links to the original publisher, where the original data is available.</li>
-        <li><b>Download</b> is for layers prepared by the Observatory or released under a licence that permits sharing. A link is sent by email.</li>
-        <li><b>Request</b> is for layers processed by the Observatory from another publisher's material. State who you are and how the data will be used; clear requests are answered faster.</li>
-      </ul>
-    </details>
   </div>
   <div class="tools">
     <input class="search" id="q" type="search" placeholder="Search layers or sources" aria-label="Search layers or sources">
   </div>
   <div class="filter-bar" id="filters" role="group" aria-label="Filter by theme"></div>
-  <div class="count" id="count" style="margin:0"></div>
+  <p class="key"><span><i class="mk dl"></i>Download</span><span><i class="mk rq"></i>On request</span><span><i class="mk"></i>From the source</span><span class="count" id="count"></span></p>
   <div id="cards"></div>
 </main>
 
@@ -222,9 +241,9 @@ const SHOW_REQUESTS = true;
     count.textContent = rows.length + (rows.length === 1 ? ' layer' : ' layers');
     let cur = '', html = '';
     for (const d of rows) {
-      if (d.groupTitle !== cur) { if (cur) html += '</div>'; cur = d.groupTitle; html += `<h2 class="grp">${esc(cur)}</h2><div class="rowlist">`; }
-      const tag = d.get || d.act === 'download' ? '<span class="tag dl">Download</span>' : d.act === 'request' ? '<span class="tag rq">Request</span>' : d.source_url ? '<span class="tag">Source</span>' : '';
-      html += `<details class="lrow"><summary><span class="lt">${esc(d.title)}<small>${esc(d.source_name || '')}</small></span>${tag}<i class="chev" aria-hidden="true"></i></summary>
+      if (d.groupTitle !== cur) { if (cur) html += '</div>'; cur = d.groupTitle; html += `<h2 class="grp">${esc(cur)}<i>${rows.filter(r => r.groupTitle === cur).length}</i></h2><div class="rowlist">`; }
+      const tag = d.get || d.act === 'download' ? '<i class="mk dl" title="Download"></i>' : d.act === 'request' ? '<i class="mk rq" title="On request"></i>' : d.source_url ? '<i class="mk" title="From the source"></i>' : '<i class="mk no"></i>';
+      html += `<details class="lrow"><summary>${tag}<span class="lt">${esc(d.title)}</span><i class="chev" aria-hidden="true"></i></summary>
         <div class="lbody">
           <div class="txt">
             <p><b>Source:</b> ${esc(d.source_name || 'Not recorded')}</p>
