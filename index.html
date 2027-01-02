@@ -156,7 +156,9 @@
   .grp { margin: 14px 0 0; padding: 7px 12px; background: var(--surface-2); border: 1px solid var(--border-2); border-bottom: 0; border-radius: 4px 4px 0 0; color: var(--text-2); display: flex; justify-content: space-between; }
   .grp i { font-style: normal; font-weight: 400; letter-spacing: 0; }
   .rowlist { display: block; background: #fff; border: 1px solid var(--border-2); border-radius: 0 0 4px 4px; }
-  @media (min-width: 820px) { .rowlist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; } .lrow:nth-child(odd):not([open]) { border-right: 1px solid var(--border) !important; } }
+  @media (min-width: 820px) { .rowlist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; grid-auto-flow: dense; overflow: hidden; }
+    /* an opened row takes the full width and the next row fills the space it leaves; every row carries the line at its right and its foot, and the box hides those on its edges */
+    .lrow, .lrow + .lrow, .lrow:last-child { border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); margin: 0 -1px -1px 0; } }
   .lrow, .lrow + .lrow { border: 0; border-radius: 0; border-bottom: 1px solid var(--border); background: none; }
   .lrow:last-child { border-bottom: 0; }
   .lrow[open] { background: var(--surface-2); }
