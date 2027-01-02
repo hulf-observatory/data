@@ -117,6 +117,29 @@
   .lrow .la .btn { min-width: 84px; text-align: center; box-sizing: border-box; padding: 4px 10px !important; padding: 6px 12px; font-size: 13px; white-space: nowrap; }
   .lbody { padding: 0 14px 14px 40px; font-size: 14px; color: var(--text-2); }
   .lbody p { margin: 6px 0 0; } .lbody b { color: var(--ink); }
+
+  /* each layer a small card (Teja, 2 Jan 2027): tap to open; inside, the text with the buttons beside it */
+  main.list { max-width: 1100px; }
+  .rowlist { background: none; border: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; align-items: start; }
+  @media (min-width: 820px) { .rowlist { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .lrow { min-width: 0; } .lrow .lt { flex: 1 1 0; }
+  .lrow, .lrow + .lrow { background: #fff; border: 1px solid var(--border-2); border-radius: 4px; }
+  .lrow[open] { border-color: var(--ink); grid-column: 1 / -1; }
+  .lrow summary { align-items: center; padding: 10px 12px; gap: 10px; }
+  .lrow summary::before, .lrow[open] summary::before { content: none; }
+  .lrow .lt { display: flex; flex-direction: column; min-width: 0; }
+  .lrow .lt small { font: 400 13px/1.35 var(--font-ui); color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .tag { flex: none; padding: 3px 8px; border: 1px solid var(--border-2); border-radius: 4px; font: 700 12px/1.3 var(--font-ui); color: var(--text-2); white-space: nowrap; }
+  .tag.dl { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .tag.rq { border-color: var(--ink); color: var(--ink); }
+  .chev { flex: none; width: 10px; height: 10px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg); margin: 0 4px 4px 2px; transition: transform .2s; }
+  .lrow[open] .chev { transform: rotate(-135deg); margin-bottom: -4px; }
+  .lbody { padding: 0 12px 14px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; border-top: 1px solid var(--border); }
+  .lbody .txt p:first-child { margin-top: 10px; }
+  .lbody .do { display: flex; flex-direction: column; gap: 8px; }
+  .lbody .do .btn { text-align: center; padding: 10px 14px; box-sizing: border-box; }
+  .lbody .do small { font-size: 13px; color: var(--muted); line-height: 1.4; }
+  @media (min-width: 640px) { .lbody { grid-template-columns: minmax(0, 1fr) 220px; gap: 24px; } .lbody .do { padding-top: 12px; } }
 </style>
 </head>
 <body>
@@ -130,7 +153,7 @@
 <main class="list">
   <div class="intro">
     <h1>Data access</h1>
-    <p>Every map layer on the Observatory and where it comes from. Click a layer for its licence and credit.</p>
+    <p>Every map layer on the Observatory, where it comes from and how to get it. Open a layer for its licence, its source and its download or request button.</p>
     <details class="keys">
       <summary>What do Source, Download and Request mean?</summary>
       <ul>
@@ -186,20 +209,11 @@ const SHOW_REQUESTS = true;
       filters.appendChild(b);
     }
   };
-  const button = (d) => (d.page ? `<span class="srct">${esc(d.source_name)}</span>` : '')
-    + (d.source_url ? `<a class="btn ghost srcl" href="${esc(d.source_url)}" target="_blank" rel="noopener noreferrer">Source<svg class="arw" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17 17 7M8 7h9v9"/></svg></a>` : '')
-    + (d.get ? `<a class="btn ghost" href="${esc(d.get)}">Download</a>` : '')
-    + (!SHOW_REQUESTS ? '' : d.act === 'download' ? `<a class="btn ghost" href="request/?layer=${encodeURIComponent(d.id)}">Download</a>`
+  const hint = (d) => '<small>' + (d.get ? 'Two short questions, then the links appear.' : !SHOW_REQUESTS ? '' : d.act === 'download' ? 'A link is sent by email.' : d.act === 'request' ? 'Say who you are and what the data is for.' : d.source_url ? 'Get it from the publisher.' : '') + '</small>';
+  const button = (d) => (d.source_url ? `<a class="btn ghost srcl" href="${esc(d.source_url)}" target="_blank" rel="noopener noreferrer">Source<svg class="arw" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17 17 7M8 7h9v9"/></svg></a>` : '')
+    + (d.get ? `<a class="btn" href="${esc(d.get)}">Download</a>` : '')
+    + (!SHOW_REQUESTS ? '' : d.act === 'download' ? `<a class="btn" href="request/?layer=${encodeURIComponent(d.id)}">Download</a>`
       : d.act === 'request' ? `<a class="btn ghost" href="request/?layer=${encodeURIComponent(d.id)}">Request</a>` : '');
-  // the line inside a layer that says what its button means (the same words as the list at the top)
-  const how = (d) => {
-    if (d.get) return '<p><b>Download:</b> community data has its own download page. Answer two short questions there and the links appear.</p>';
-    if (!SHOW_REQUESTS) return '';
-    const orig = d.source_url ? ' The original data is available from the publisher, under Source.' : '';
-    if (d.act === 'download') return `<p><b>Download:</b> prepared by the Observatory or released under a licence that permits sharing. A link is sent by email.${orig}</p>`;
-    if (d.act === 'request') return `<p><b>Request:</b> processed by the Observatory from another publisher's material. State who you are and how the data will be used; clear requests are answered faster.${orig}</p>`;
-    return '';
-  };
   const render = () => {
     const inTheme = theme === '__all__' ? null : (THEMES.find(t => t[0] === theme) || [0, []])[1];
     const rows = data.filter(d => (!inTheme || inTheme.includes(d.group))
@@ -209,13 +223,16 @@ const SHOW_REQUESTS = true;
     let cur = '', html = '';
     for (const d of rows) {
       if (d.groupTitle !== cur) { if (cur) html += '</div>'; cur = d.groupTitle; html += `<h2 class="grp">${esc(cur)}</h2><div class="rowlist">`; }
-      html += `<details class="lrow"><summary><span class="lt">${esc(d.title)}</span><span class="la">${button(d)}</span></summary>
+      const tag = d.get || d.act === 'download' ? '<span class="tag dl">Download</span>' : d.act === 'request' ? '<span class="tag rq">Request</span>' : d.source_url ? '<span class="tag">Source</span>' : '';
+      html += `<details class="lrow"><summary><span class="lt">${esc(d.title)}<small>${esc(d.source_name || '')}</small></span>${tag}<i class="chev" aria-hidden="true"></i></summary>
         <div class="lbody">
-          <p><b>Source:</b> ${d.source_url ? `<a href="${esc(d.source_url)}" target="_blank" rel="noopener noreferrer">${esc(d.source_name || d.source_url)}</a>` : esc(d.source_name || 'Not recorded')}</p>
-          ${d.licence === null ? '' : `<p><b>Licence:</b> ${d.licence ? esc(d.licence) : '<span class="lic-none">None stated by the source</span>'}</p>`}
-          ${d.description ? `<p>${esc(d.description)}</p>` : ''}${d.attribution ? `<p><b>Credit:</b> ${esc(d.attribution)}</p>` : ''}
-          ${d.page ? `<p>Shown on the <a href="${esc(d.page)}">${esc(d.pageName)}</a>.</p>` : ''}
-          ${how(d)}
+          <div class="txt">
+            <p><b>Source:</b> ${esc(d.source_name || 'Not recorded')}</p>
+            ${d.licence === null ? '' : `<p><b>Licence:</b> ${d.licence ? esc(d.licence) : '<span class="lic-none">None stated by the source</span>'}</p>`}
+            ${d.description ? `<p>${esc(d.description)}</p>` : ''}${d.attribution ? `<p><b>Credit:</b> ${esc(d.attribution)}</p>` : ''}
+            ${d.page ? `<p>Shown on the <a href="${esc(d.page)}">${esc(d.pageName)}</a>.</p>` : ''}
+          </div>
+          <div class="do">${button(d)}${hint(d)}</div>
         </div></details>`;
     }
     cards.innerHTML = html ? html + '</div>' : '<p class="empty">No layers match.</p>';
