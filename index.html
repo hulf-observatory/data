@@ -148,6 +148,7 @@
   .filter-bar::-webkit-scrollbar { display: none; }
   .filter-bubble { flex: none; border-radius: 999px; }
   @media (min-width: 820px) { .filter-bar { flex-wrap: wrap; margin: 0 0 10px; padding: 0; } }
+  .intro .one { margin: 6px 0 0; max-width: 640px; font-size: 15px; line-height: 1.45; color: var(--text-2); }
   .key { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; margin: 0 0 8px; font-size: 13px; color: var(--text-2); }
   .key span { display: inline-flex; align-items: center; gap: 6px; }
   .key #count { margin: 0 0 0 auto !important; }
@@ -183,12 +184,13 @@
 <main class="list">
   <div class="intro">
     <h1>Data access</h1>
+    <p class="one">Map layers and data sets on Hyderabad. Tap a name to see where it comes from and how to get it.</p>
   </div>
   <div class="tools">
     <input class="search" id="q" type="search" placeholder="Search layers or sources" aria-label="Search layers or sources">
   </div>
   <div class="filter-bar" id="filters" role="group" aria-label="Filter by theme"></div>
-  <p class="key"><span><i class="mk dl"></i>Download</span><span><i class="mk rq"></i>On request</span><span><i class="mk"></i>From the source</span><span class="count" id="count"></span></p>
+  <p class="key"><span><i class="mk dl"></i>Download</span><span><i class="mk rq"></i>On request (link by email)</span><span><i class="mk"></i>From the source</span><span class="count" id="count"></span></p>
   <div id="cards"></div>
 </main>
 
