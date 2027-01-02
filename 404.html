@@ -39,6 +39,16 @@ p { margin:0 0 24px; color:var(--text-2); max-width:60ch; }
 @media (min-width:768px) { .obs-footer { padding:18px 48px 20px; } }
 .obs-footer a { color:var(--text-2); }
 .obs-footer a.disc { font:700 13.5px/1.2 var(--font-ui); color:var(--ink); text-decoration:none; }
+/* Tools opens a short list of the atlases and the timeline (2 Jan 2027): indented in the phone menu,
+   a small card under "Tools" on wide screens (hover or keyboard focus) */
+.obs-tools { display: contents; }
+.obs-menu .obs-sub { display: grid; }
+.obs-menu .obs-sub a { padding: 8px 12px 8px 26px; font-size: 14px; }
+.obs-nav .obs-tools { display: flex; position: relative; }
+.obs-nav .obs-sub { display: none; position: absolute; left: -12px; top: 100%; min-width: 200px; background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 6px; z-index: 50; }
+.obs-nav .obs-tools:hover .obs-sub, .obs-nav .obs-tools:focus-within .obs-sub { display: grid; }
+.obs-nav .obs-sub a { padding: 10px 12px; border-bottom: 0; border-radius: 8px; }
+.obs-nav .obs-sub a:hover { background: var(--band); }
 </style>
 <!-- visit counter: page, referring site, country; no cookies, no IP addresses (live-feed/visits.js) -->
 <script src="https://api.urbanobservatory.in/visits.js" defer></script>
@@ -46,7 +56,7 @@ p { margin:0 0 24px; color:var(--text-2); max-width:60ch; }
 <body>
 <header class="obs-header">
   <a class="obs-brand" href="https://hyderabad.urbanobservatory.in/" aria-label="Hyderabad Urban Observatory, home"><span class="obs-logo"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><rect id="bH1" x="2" y="26" width="96" height="16" rx="6"/><rect id="bH2" x="2" y="58" width="96" height="16" rx="6"/><rect id="bV1" x="28" y="2" width="16" height="96" rx="6" transform="rotate(18 36 50)"/><rect id="bV2" x="56" y="2" width="16" height="96" rx="6" transform="rotate(18 64 50)"/><mask id="cH1"><rect width="100" height="100" fill="white"/><use href="#bV1" fill="black" stroke="black" stroke-width="4"/></mask><mask id="cV2"><rect width="100" height="100" fill="white"/><use href="#bH1" fill="black" stroke="black" stroke-width="4"/></mask><mask id="cH2"><rect width="100" height="100" fill="white"/><use href="#bV2" fill="black" stroke="black" stroke-width="4"/></mask><mask id="cV1"><rect width="100" height="100" fill="white"/><use href="#bH2" fill="black" stroke="black" stroke-width="4"/></mask></defs><g fill="#FFFFFF" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#bH1" mask="url(#cH1)"/><use href="#bV2" mask="url(#cV2)"/><use href="#bH2" mask="url(#cH2)"/><use href="#bV1" mask="url(#cV1)"/></g></svg></span><span class="obs-word">Hyderabad Urban Observatory</span></a>
-  <nav class="obs-nav" aria-label="Observatory"><a href="https://hyderabad.urbanobservatory.in/live/" class="obs-live"><i class="obs-live-dot" aria-hidden="true"></i>Live</a><a href="https://hyderabad.urbanobservatory.in/maps/">Layers</a><a href="https://hyderabad.urbanobservatory.in/tools/">Tools</a><a href="https://hyderabad.urbanobservatory.in/stories/">Stories</a><a href="https://hyderabad.urbanobservatory.in/contribute/">Contribute</a><a href="https://hyderabad.urbanobservatory.in/data/">Data access</a><a href="https://hyderabad.urbanobservatory.in/about">About</a></nav>
+  <nav class="obs-nav" aria-label="Observatory"><a href="https://hyderabad.urbanobservatory.in/live/" class="obs-live"><i class="obs-live-dot" aria-hidden="true"></i>Live</a><a href="https://hyderabad.urbanobservatory.in/maps/">Layers</a><span class="obs-tools"><a href="https://hyderabad.urbanobservatory.in/tools/">Tools</a><span class="obs-sub"><a href="https://hyderabad.urbanobservatory.in/lakes/">Lake Atlas</a><a href="https://hyderabad.urbanobservatory.in/access/">Accessibility Atlas</a><a href="https://hyderabad.urbanobservatory.in/timeline/">City Timeline</a></span></span><a href="https://hyderabad.urbanobservatory.in/stories/">Stories</a><a href="https://hyderabad.urbanobservatory.in/contribute/">Contribute</a><a href="https://hyderabad.urbanobservatory.in/data/">Data access</a><a href="https://hyderabad.urbanobservatory.in/about">About</a></nav>
 </header>
 <main>
   <h1>Page not found</h1>
