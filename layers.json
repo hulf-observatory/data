@@ -113,6 +113,7 @@
  "data_base": "https://hyderabad.urbanobservatory.in/data/",
  "tiles_worker": "https://tiles.urbanobservatory.in",
  "coop_base": "https://data.source.coop/hyderabad-urban-observatory",
+ "view_base": "https://api.urbanobservatory.in/layers",
  "layers": [
   {
    "id": "ts_districts_33",
@@ -174,7 +175,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ts_districts_33.7a8413f8.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/boundaries/2026-12-31/vector/ts_districts_33.7a8413f8.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ts_districts_33.parquet"
    },
@@ -240,7 +241,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ts_mandals.ee1e9f3d.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/boundaries/2026-12-31/vector/ts_mandals.ee1e9f3d.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ts_mandals.parquet"
    },
@@ -298,7 +299,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/hmda.edcda126.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/boundaries/2026-12-31/vector/hmda.edcda126.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/hmda.parquet"
    },
@@ -356,7 +357,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/corporations_2026.ec9e770a.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/boundaries/2026-12-31/vector/corporations_2026.ec9e770a.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/corporations_2026.parquet"
    },
@@ -414,7 +415,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/scb.1ecb2a0e.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/boundaries/2026-12-31/vector/scb.1ecb2a0e.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/scb.parquet"
    },
@@ -468,7 +469,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/zones_2026.25ed475f.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/boundaries/2026-12-31/vector/zones_2026.25ed475f.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/zones_2026.parquet"
    },
@@ -530,7 +531,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/circles_2026.793fa5f7.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/boundaries/2026-12-31/vector/circles_2026.793fa5f7.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/circles_2026.parquet"
    },
@@ -600,7 +601,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ghmc_wards_2026.f33c4d43.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/boundaries/2026-12-31/vector/ghmc_wards_2026.f33c4d43.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ghmc_wards_2026.parquet"
    },
@@ -666,7 +667,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/pincodes.5ed71da1.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/boundaries/2026-12-31/vector/pincodes.5ed71da1.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/pincodes.parquet"
    },
@@ -724,7 +725,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/mch.c6a05093.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/boundaries/2026-12-31/vector/mch.c6a05093.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/mch.parquet"
    },
@@ -782,7 +783,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/cda.39a2d60e.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/boundaries/2026-12-31/vector/cda.39a2d60e.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/cda.parquet"
    },
@@ -840,7 +841,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/hada.32b044a5.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/boundaries/2026-12-31/vector/hada.32b044a5.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/hada.parquet"
    },
@@ -898,7 +899,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/huda.af384518.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/boundaries/2026-12-31/vector/huda.af384518.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/huda.parquet"
    },
@@ -988,7 +989,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/districts_10.add878c2.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/boundaries/2026-12-31/vector/districts_10.add878c2.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/districts_10.parquet"
    },
@@ -1058,7 +1059,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ghmc_wards_150.bf5859ea.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/boundaries/2026-12-31/vector/ghmc_wards_150.bf5859ea.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ghmc_wards_150.parquet"
    },
@@ -2012,7 +2013,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ghmc_census_wards_2011.908e7b7d.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/boundaries/2026-12-31/vector/ghmc_census_wards_2011.908e7b7d.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ghmc_census_wards_2011.parquet"
    },
@@ -2110,7 +2111,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ghmc_circles_2007.74501387.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/boundaries/2026-12-31/vector/ghmc_circles_2007.74501387.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ghmc_circles_2007.parquet"
    },
@@ -2172,7 +2173,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ghmc_zones_2007.b015f1fa.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/boundaries/2026-12-31/vector/ghmc_zones_2007.b015f1fa.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ghmc_zones_2007.parquet"
    },
@@ -2242,7 +2243,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ghmc_boundary.15f3d6aa.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/boundaries/2026-12-31/vector/ghmc_boundary.15f3d6aa.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/ghmc_boundary.parquet"
    },
@@ -2320,7 +2321,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/metro_stations.33aa6848.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/transport/2026-12-31/vector/metro_stations.33aa6848.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/metro_stations.parquet"
    },
@@ -2386,7 +2387,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/mmts_stations.9187af8d.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/transport/2026-12-31/vector/mmts_stations.9187af8d.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/mmts_stations.parquet"
    },
@@ -2452,7 +2453,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/tgsrtc_bus_stops.c84e560b.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/transport/2026-12-31/vector/tgsrtc_bus_stops.c84e560b.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/tgsrtc_bus_stops.parquet"
    },
@@ -2502,7 +2503,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/metro_walkshed_1km.4b67e0c1.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/transport/2026-12-31/vector/metro_walkshed_1km.4b67e0c1.pmtiles",
    "access": "view",
    "coop_product": "transport"
   },
@@ -2550,7 +2551,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/mmts_walkshed_1km.ea482423.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/transport/2026-12-31/vector/mmts_walkshed_1km.ea482423.pmtiles",
    "access": "view",
    "coop_product": "transport"
   },
@@ -2618,7 +2619,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/bus_walkshed_500m.43ac463a.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/transport/2026-12-31/vector/bus_walkshed_500m.43ac463a.pmtiles",
    "access": "view",
    "coop_product": "transport"
   },
@@ -2695,7 +2696,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/highway_national.4fb47d64.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/transport/2026-12-31/vector/highway_national.4fb47d64.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/highway_national.parquet"
    },
@@ -2774,7 +2775,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/highway_state.ec403521.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/transport/2026-12-31/vector/highway_state.ec403521.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/highway_state.parquet"
    },
@@ -2837,7 +2838,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/rail.f9ddfcb2.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/transport/2026-12-31/vector/rail.f9ddfcb2.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/rail.parquet"
    },
@@ -2907,7 +2908,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/orr.0d23dc6c.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/transport/2026-12-31/vector/orr.0d23dc6c.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/orr.parquet"
    },
@@ -2961,7 +2962,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/rrr_alignment.7a375acb.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/transport/2026-12-31/vector/rrr_alignment.7a375acb.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/rrr_alignment.parquet"
    },
@@ -3011,7 +3012,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/rrr_central_line.2e933c36.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/transport/2026-12-31/vector/rrr_central_line.2e933c36.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/transport/2026-12-31/vector/rrr_central_line.parquet"
    },
@@ -3133,7 +3134,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/assembly_constituencies.1516df26.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/boundaries/2026-12-31/vector/assembly_constituencies.1516df26.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/boundaries/2026-12-31/vector/assembly_constituencies.parquet"
    },
@@ -3211,7 +3212,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/risk/2026-12-31/vector/water_stagnation_points.101b140d.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/risk/2026-12-31/vector/water_stagnation_points.101b140d.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/risk/2026-12-31/vector/water_stagnation_points.parquet"
    },
@@ -3289,7 +3290,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/risk/2026-12-31/vector/fire_stations.7ef496b8.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/risk/2026-12-31/vector/fire_stations.7ef496b8.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/risk/2026-12-31/vector/fire_stations.parquet"
    },
@@ -3339,7 +3340,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/built-up/2026-12-31/vector/two_bhk.80d36e71.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/built-up/2026-12-31/vector/two_bhk.80d36e71.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/built-up/2026-12-31/vector/two_bhk.parquet"
    },
@@ -3393,7 +3394,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/built-up/2026-12-31/vector/slums.04b4b3ad.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/built-up/2026-12-31/vector/slums.04b4b3ad.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/built-up/2026-12-31/vector/slums.parquet"
    },
@@ -3471,7 +3472,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/playgrounds.3d90b2c7.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/amenities/2026-12-31/vector/playgrounds.3d90b2c7.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/playgrounds.parquet"
    },
@@ -3549,7 +3550,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/open_spaces.03f06cb8.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/amenities/2026-12-31/vector/open_spaces.03f06cb8.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/open_spaces.parquet"
    },
@@ -3627,7 +3628,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/parks.578baf3a.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/amenities/2026-12-31/vector/parks.578baf3a.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/parks.parquet"
    },
@@ -3705,7 +3706,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/solid_waste_transfer_stations.9c9c6328.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/amenities/2026-12-31/vector/solid_waste_transfer_stations.9c9c6328.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/solid_waste_transfer_stations.parquet"
    },
@@ -3783,7 +3784,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/dumper_bins.9e2646f1.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/amenities/2026-12-31/vector/dumper_bins.9e2646f1.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/dumper_bins.parquet"
    },
@@ -3861,7 +3862,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/annapurna_canteens.5120624a.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/amenities/2026-12-31/vector/annapurna_canteens.5120624a.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/annapurna_canteens.parquet"
    },
@@ -3939,7 +3940,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/community_halls.03ec5777.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/amenities/2026-12-31/vector/community_halls.03ec5777.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/community_halls.parquet"
    },
@@ -4017,7 +4018,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/hospitals.e0e471c7.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/amenities/2026-12-31/vector/hospitals.e0e471c7.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/hospitals.parquet"
    },
@@ -4095,7 +4096,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/market_complex.4d451376.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/amenities/2026-12-31/vector/market_complex.4d451376.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/market_complex.parquet"
    },
@@ -4173,7 +4174,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/night_shelters.e26da440.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/amenities/2026-12-31/vector/night_shelters.e26da440.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/night_shelters.parquet"
    },
@@ -4251,7 +4252,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/public_toilets.2fd20db4.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/amenities/2026-12-31/vector/public_toilets.2fd20db4.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/public_toilets.parquet"
    },
@@ -4329,7 +4330,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/heritage_buildings.e5d1a24b.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/amenities/2026-12-31/vector/heritage_buildings.e5d1a24b.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/heritage_buildings.parquet"
    },
@@ -4399,7 +4400,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/landmarks_1942.973d0e9f.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/amenities/2026-12-31/vector/landmarks_1942.973d0e9f.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/landmarks_1942.parquet"
    },
@@ -4449,7 +4450,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/musi_river.3a033dc9.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/water-terrain/2026-12-31/vector/musi_river.3a033dc9.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/musi_river.parquet"
    },
@@ -4527,7 +4528,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/lakes_tanks.66941f55.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/water-terrain/2026-12-31/vector/lakes_tanks.66941f55.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/lakes_tanks.parquet"
    },
@@ -4597,7 +4598,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/reservoirs.f90109d9.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/water-terrain/2026-12-31/vector/reservoirs.f90109d9.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/reservoirs.parquet"
    },
@@ -4823,7 +4824,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/catchments_large.fa64d209.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/water-terrain/2026-12-31/vector/catchments_large.fa64d209.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/catchments_large.parquet"
    },
@@ -4889,7 +4890,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/catchments_medium.23fd5568.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/water-terrain/2026-12-31/vector/catchments_medium.23fd5568.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/catchments_medium.parquet"
    },
@@ -4955,7 +4956,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/catchments_small.ef105cfb.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/water-terrain/2026-12-31/vector/catchments_small.ef105cfb.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/catchments_small.parquet"
    },
@@ -5021,7 +5022,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/catchments_fine.b1096c39.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/water-terrain/2026-12-31/vector/catchments_fine.b1096c39.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/catchments_fine.parquet"
    },
@@ -5116,7 +5117,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/natural_drainage.24d994e3.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/water-terrain/2026-12-31/vector/natural_drainage.24d994e3.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/water-terrain/2026-12-31/vector/natural_drainage.parquet"
    },
@@ -8102,7 +8103,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/aws_locations.f4f8e829.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/amenities/2026-12-31/vector/aws_locations.f4f8e829.pmtiles",
    "access": "view",
    "coop_product": "amenities"
   },
@@ -8178,7 +8179,7 @@
    },
    "encoding": null,
    "display": true,
-   "pmtiles_url": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/anganwadi_telangana.6742ecbf.pmtiles",
+   "pmtiles_url": "https://api.urbanobservatory.in/layers/amenities/2026-12-31/vector/anganwadi_telangana.6742ecbf.pmtiles",
    "download": {
     "parquet": "https://data.source.coop/hyderabad-urban-observatory/amenities/2026-12-31/vector/anganwadi_telangana.parquet"
    },
