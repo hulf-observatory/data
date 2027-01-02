@@ -161,19 +161,21 @@
   <div class="intro">
     <h1>Data access request</h1>
     <p>Tell us who you are and what the data is for. We email you a link to download it. Layers marked Request are sent after we look at what you wrote. <a href="./">Back to Data access</a></p>
+    <p class="hint">Every box below needs an answer.</p>
   </div>
   <form class="form" id="form" novalidate>
+    <p class="hint" id="loadErr" hidden style="margin:0 0 14px;font-size:15px"></p>
     <h2>Layers you are asking for</h2>
     <ul class="chosen" id="chosen"></ul>
     <div class="field"><select id="add" aria-label="Add another layer"><option value="">Add another layer…</option></select></div>
 
     <div class="two">
-      <div class="field"><label for="name">Your name</label><input id="name" type="text" autocomplete="name"></div>
-      <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email"><p class="hint">We send the link here.</p></div>
+      <div class="field"><label for="name">Your name</label><input id="name" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email" required><p class="hint">We send the link here.</p></div>
     </div>
-    <div class="field"><label for="org">Organisation</label><input id="org" type="text" autocomplete="organization"><p class="hint">Write "Independent" if none.</p></div>
-    <div class="field"><label for="use">What will you use it for?</label><textarea id="use"></textarea><p class="hint" id="useHint">A line or two. At least 30 letters.</p><p class="hint">Clearly stated requests receive a faster and fuller response.</p></div>
-    <div class="field"><label class="tick"><input id="agree" type="checkbox"><span>I will credit the source and follow the licence of each layer listed above.</span></label></div>
+    <div class="field"><label for="org">Organisation</label><input id="org" type="text" autocomplete="organization" required><p class="hint">Write "Independent" if none.</p></div>
+    <div class="field"><label for="use">What will you use it for?</label><textarea id="use" required></textarea><p class="hint" id="useHint">A line or two. At least 30 letters.</p><p class="hint">Clearly stated requests receive a faster and fuller response.</p></div>
+    <div class="field"><label class="tick"><input id="agree" type="checkbox" required><span>I will credit the source and follow the licence of each layer listed above.</span></label></div>
     <div class="trap" aria-hidden="true"><label>Leave this empty <input id="website" type="text" tabindex="-1" autocomplete="off"></label></div>
     <div id="human"></div>
     <div class="act" style="padding-top:0"><button class="btn" id="send" type="submit" disabled>Send</button><span class="hint" id="why"></span></div>
@@ -208,7 +210,13 @@
 <script>
 
 (async () => {
-  const D = await loadLayers();
+  // the list of layers did not load: say so, and leave nothing to fill in (review, 2 Jan 2027)
+  let D; try { D = await loadLayers(); } catch {
+    const e = document.getElementById('loadErr'); e.hidden = false; e.classList.add('bad');
+    e.textContent = 'The list of layers could not be loaded. Please try again in a few minutes.';
+    document.querySelectorAll('#form h2, #form .chosen, #form .field, #form .two, #form .act, #form > .hint:not(#loadErr)').forEach(x => { x.style.display = 'none'; });
+    return;
+  }
   const open = D.layers.filter(l => l.act === 'download' || l.act === 'request').sort((a, b) => a.groupOrder - b.groupOrder || a.title.localeCompare(b.title));
   const byId = Object.fromEntries(open.map(l => [l.id, l]));
   const MAX = 5;

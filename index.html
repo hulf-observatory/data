@@ -182,6 +182,9 @@
   @media (max-width: 767px) {
     .filter-bubble, .search, .lrow summary, .form input:not([type=checkbox]), .form select, .form button, .btn, .lrow .la .btn { min-height: 44px; }
   }
+  /* "Tap" on a touch screen, "Click" with a mouse (Teja, 2 Jan 2027) */
+  .on-touch { display: none; }
+  @media (hover: none) { .on-touch { display: inline; } .on-mouse { display: none; } }
 </style>
 </head>
 <body>
@@ -195,7 +198,7 @@
 <main class="list">
   <div class="intro">
     <h1>Data access</h1>
-    <p class="one">Map layers and data sets on Hyderabad. Tap a name to see where it comes from and how to get it.</p>
+    <p class="one">Map layers and data sets on Hyderabad. <span class="on-touch">Tap</span><span class="on-mouse">Click</span> a name to see where it comes from and how to get it.</p>
   </div>
   <div class="tools">
     <input class="search" id="q" type="search" placeholder="Search layers or sources" aria-label="Search layers or sources">
