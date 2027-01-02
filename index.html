@@ -247,7 +247,7 @@ const SHOW_REQUESTS = true;
     }
   };
   const hint = (d) => '<small>' + (d.get ? 'Two short questions, then the links appear.' : !SHOW_REQUESTS ? '' : d.act === 'download' ? 'A link is sent by email.' : d.act === 'request' ? 'Say who you are and what the data is for.' : d.source_url ? 'Get it from the publisher.' : '') + '</small>';
-  const button = (d) => (d.source_url ? `<a class="btn ghost srcl" href="${esc(d.source_url)}" target="_blank" rel="noopener noreferrer">Source<svg class="arw" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17 17 7M8 7h9v9"/></svg></a>` : '')
+  const button = (d) => (d.source_url ? `<a class="btn ghost srcl" href="${esc(d.source_url)}" target="_blank" rel="noopener noreferrer">Source<svg class="arw" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9 L9 3 M4.5 3 H9 V7.5"/></svg></a>` : '')
     + (d.get ? `<a class="btn" href="${esc(d.get)}">Download</a>` : '')
     + (!SHOW_REQUESTS ? '' : d.act === 'download' ? `<a class="btn" href="request/?layer=${encodeURIComponent(d.id)}">Download</a>`
       : d.act === 'request' ? `<a class="btn ghost" href="request/?layer=${encodeURIComponent(d.id)}">Request</a>` : '');
