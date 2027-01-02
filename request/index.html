@@ -32,7 +32,7 @@
   header svg { width: 36px; height: 36px; flex: none; }
   .brand { display: flex; flex-direction: column; line-height: 1.1; color: var(--ink); text-decoration: none; }
   .brand b { font: 400 15px var(--font-brand); letter-spacing: .14em; text-transform: uppercase; }
-  .brand span { font: 400 10px var(--font-narrow); letter-spacing: .18em; text-transform: uppercase; color: var(--muted); margin-top: 3px; }
+  .brand span { font: 400 12px var(--font-narrow); letter-spacing: .18em; text-transform: uppercase; color: var(--muted); margin-top: 3px; }
   .brand:hover { text-decoration: none; }
 
   main { max-width: 1240px; margin: 0 auto; padding: 16px 24px 56px; }
@@ -42,7 +42,7 @@
 
   .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 24px; }
   .filter-bubble { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-ctl); padding: 8px 16px;
-    font: 400 10px var(--font-narrow); letter-spacing: .15em; text-transform: uppercase; color: var(--ink); cursor: pointer; transition: all .2s ease; }
+    font: 400 12px var(--font-narrow); letter-spacing: .15em; text-transform: uppercase; color: var(--ink); cursor: pointer; transition: all .2s ease; }
   @media (min-width: 768px) { .filter-bubble { font-size: 12px; } }
   .filter-bubble:hover { background: var(--surface-2); }
   .filter-bubble.active { background: var(--ink); color: #fff; border-color: var(--ink); }
@@ -54,7 +54,7 @@
     box-shadow: var(--shadow-card); padding: 24px; cursor: pointer; transition: box-shadow .3s ease; }
   @media (min-width: 768px) { .exp-card { padding: 32px; } }
   .exp-card:hover { box-shadow: var(--shadow-card-hover); }
-  .exp-card-theme { margin: 0 0 16px; font: 400 10px var(--font-narrow); letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+  .exp-card-theme { margin: 0 0 16px; font: 400 12px var(--font-narrow); letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
   .exp-card-title { margin: 0; font: 400 20px/1.25 var(--font-brand); letter-spacing: .1em; text-transform: uppercase; padding-right: 32px; }
   .exp-card-source { margin: 16px 0 0; padding-right: 32px; font-size: 12px; color: var(--text-2); }
   .exp-card-toggle { position: absolute; top: 24px; right: 24px; width: 24px; height: 24px; display: flex; align-items: center; justify-content: center;
@@ -63,7 +63,7 @@
   .exp-card-body { max-height: 0; opacity: 0; overflow: hidden; transition: max-height .4s ease-in-out, opacity .3s ease-in-out; }
   .exp-card[aria-expanded="true"] .exp-card-body { max-height: 600px; opacity: 1; }
   .exp-card-body p { margin: 16px 0 0; font-size: 13px; line-height: 1.6; color: var(--text-2); }
-  .count { font: 400 11px var(--font-narrow); letter-spacing: .15em; text-transform: uppercase; color: var(--muted); margin: -12px 0 16px; }
+  .count { font: 400 12px var(--font-narrow); letter-spacing: .15em; text-transform: uppercase; color: var(--muted); margin: -12px 0 16px; }
   .empty, .error { color: var(--muted); padding: 24px 0; }
   footer { margin-top: 40px; font-size: 13px; color: var(--muted); }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
@@ -93,7 +93,7 @@
   .viewonly { font-size: 13px; color: var(--text-2); }
   .viewonly b { display: block; color: var(--ink); }
   .filter-bubble.active, .filter-bubble.active:hover { background: var(--ink) !important; color: #fff !important; border-color: var(--ink) !important; }
-  .grp { font: 900 11px/1.3 var(--font-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 16px 0 6px; }
+  .grp { font: 900 12px/1.3 var(--font-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 16px 0 6px; }
   .rowlist { background: #fff; border: 1px solid var(--border); border-radius: 4px; }
   .lrow + .lrow { border-top: 1px solid var(--border); }
   .lrow summary { display: flex; align-items: center; gap: 10px; padding: 6px 12px; cursor: pointer; list-style: none; }
@@ -116,7 +116,7 @@
   .lbody p { margin: 6px 0 0; } .lbody b { color: var(--ink); }
   /* request form */
   .form { max-width: 640px; background: #fff; border: 1px solid var(--border); border-radius: 4px; padding: 22px 24px; }
-  .form h2 { font: 900 11px/1.3 var(--font-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+  .form h2 { font: 900 12px/1.3 var(--font-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
   .field { margin: 0 0 14px; }
   .field label { display: block; font: 700 14px var(--font-ui); margin: 0 0 5px; }
   .field input[type=text], .field input[type=email], .field textarea, .field select { width: 100%; box-sizing: border-box; padding: 10px 12px; border: 1px solid var(--border-2); border-radius: 4px; font: 400 16px var(--font-ui); color: var(--ink); background: #fff; }
@@ -129,7 +129,7 @@
   .chosen li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; }
   .chosen li + li { border-top: 1px solid var(--border); }
   .chosen .t { flex: 1; } .chosen .t b { display: block; font-size: 15px; } .chosen .t span { font-size: 13px; color: var(--text-2); }
-  .chosen .rq { font: 700 11px var(--font-ui); font-style: normal; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--border-2); border-radius: 4px; padding: 1px 5px; margin-left: 6px; vertical-align: 2px; }
+  .chosen .rq { font: 700 12px var(--font-ui); font-style: normal; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--border-2); border-radius: 4px; padding: 1px 5px; margin-left: 6px; vertical-align: 2px; }
   .chosen button { border: 0; background: none; color: var(--accent); cursor: pointer; font: 400 13px var(--font-ui); padding: 2px 0; }
   .tick { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; }
   .tick input { width: 18px; height: 18px; margin-top: 3px; flex: none; }
@@ -140,6 +140,12 @@
   .mail .hd b { color: var(--ink); }
   .mail .bd { padding: 16px; font-size: 15px; line-height: 1.6; }
   .mail .bd ul { padding-left: 18px; margin: 8px 0; }
+  /* sizes (Teja, 2 Jan 2027): buttons and fields 40 px high, 44 px on phones */
+  .filter-bubble, .search, .lrow summary, .form input:not([type=checkbox]), .form select, .form button { min-height: 40px; box-sizing: border-box; }
+  .btn, .lrow .la .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; box-sizing: border-box; }
+  @media (max-width: 767px) {
+    .filter-bubble, .search, .lrow summary, .form input:not([type=checkbox]), .form select, .form button, .btn, .lrow .la .btn { min-height: 44px; }
+  }
 </style>
 <script src="https://api.urbanobservatory.in/visits.js" defer></script>
 </head>
