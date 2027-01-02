@@ -221,14 +221,14 @@
   const byId = Object.fromEntries(open.map(l => [l.id, l]));
   const MAX = 5;
   let picked = (new URLSearchParams(location.search).get('layer') || '').split(',').filter(id => byId[id]);
-  // a lake's story from the Lake Atlas (?lake=<lake id>): one more line in the list, sent as the layer lake:<id>.
+  // a lake's factsheet from the Lake Atlas (?lake=<lake id>): one more line in the list, sent as the layer lake:<id>.
   // Its name comes from the atlas's own file; a lake without a name shows its number, as in the atlas.
   const lakeId = (new URLSearchParams(location.search).get('lake') || '').match(/^[A-Za-z0-9_]{1,40}$/)?.[0];
   if (lakeId) {
-    const rec = await fetch('https://api.urbanobservatory.in/lakes/graph.json').then(r => r.json()).then(g => g.lakes[lakeId]).catch(() => null);
+    const rec = await fetch('https://api.urbanobservatory.in/lakes/graph.json', { cache: 'no-cache' }).then(r => r.json()).then(g => g.lakes[lakeId]).catch(() => null);
     if (rec) {
       const num = lakeId.match(/_(\d+)$/), name = rec.n || (num ? `Lake ${+num[1]}` : lakeId);
-      byId['lake:' + lakeId] = { id: 'lake:' + lakeId, title: `${name}: Lake Atlas story (PDF)`, act: 'download', source_name: 'Hyderabad Urban Observatory. Its sources are listed on the page', licence: null };
+      byId['lake:' + lakeId] = { id: 'lake:' + lakeId, title: `${name}: lake factsheet (PDF)`, act: 'download', source_name: 'Hyderabad Urban Observatory. Its sources are listed on the page', licence: null };
       picked = ['lake:' + lakeId, ...picked].slice(0, MAX);
       document.getElementById('askHead').textContent = 'What you are asking for';
     } else {
