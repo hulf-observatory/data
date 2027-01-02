@@ -306,7 +306,7 @@
   },
   {
    "id": "corporations_2026",
-   "title": "Corporations | CURE Region | 2026",
+   "title": "Corporations (2026)",
    "group": "boundaries",
    "order": 4,
    "kind": "vector",
@@ -422,7 +422,7 @@
   },
   {
    "id": "zones_2026",
-   "title": "Zonal Boundary | CURE Region | 2026",
+   "title": "Zonal boundary (2026)",
    "group": "boundaries",
    "order": 3,
    "kind": "vector",
@@ -476,7 +476,7 @@
   },
   {
    "id": "circles_2026",
-   "title": "Circle Boundary | CURE Region | 2026",
+   "title": "Circle boundary (2026)",
    "group": "boundaries",
    "order": 2,
    "kind": "vector",
@@ -538,7 +538,7 @@
   },
   {
    "id": "ghmc_wards_2026",
-   "title": "Ward Boundary | CURE Region | 2026",
+   "title": "Ward boundary (2026)",
    "group": "boundaries",
    "order": 1,
    "kind": "vector",
@@ -996,7 +996,7 @@
   },
   {
    "id": "ghmc_wards_150",
-   "title": "GHMC Election Wards | 150 Wards | 2015",
+   "title": "GHMC Election Wards, 150 Wards (2015)",
    "group": "old_boundaries",
    "order": 150,
    "kind": "vector",
@@ -1066,7 +1066,7 @@
   },
   {
    "id": "ghmc_census_wards_2011",
-   "title": "GHMC Census Wards | 2011",
+   "title": "GHMC Census Wards (2011)",
    "group": "old_boundaries",
    "order": 160,
    "kind": "vector",
@@ -2020,7 +2020,7 @@
   },
   {
    "id": "ghmc_circles_2007",
-   "title": "GHMC Circle Boundary | 2007-2025",
+   "title": "GHMC Circle boundary (2007-2025)",
    "group": "old_boundaries",
    "order": 170,
    "kind": "vector",
@@ -2118,7 +2118,7 @@
   },
   {
    "id": "ghmc_zones_2007",
-   "title": "GHMC Zone Boundary | 2007-2025",
+   "title": "GHMC Zone boundary (2007-2025)",
    "group": "old_boundaries",
    "order": 180,
    "kind": "vector",
@@ -2915,7 +2915,7 @@
   },
   {
    "id": "rrr_alignment",
-   "title": "Proposed Regional Ring Road (RRR) | Alignment",
+   "title": "Proposed Regional Ring Road (RRR), Alignment",
    "group": "road_rail",
    "order": 300,
    "kind": "vector",
@@ -2969,7 +2969,7 @@
   },
   {
    "id": "rrr_central_line",
-   "title": "Proposed Regional Ring Road (RRR) | Central Line",
+   "title": "Proposed Regional Ring Road (RRR), Central Line",
    "group": "road_rail",
    "order": 310,
    "kind": "vector",

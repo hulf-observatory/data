@@ -37,7 +37,7 @@
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/corporations_2026.json",
    "type": "application/geo+json",
-   "title": "Corporations | CURE Region | 2026"
+   "title": "Corporations (2026)"
   },
   {
    "rel": "item",
@@ -49,19 +49,19 @@
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/zones_2026.json",
    "type": "application/geo+json",
-   "title": "Zonal Boundary | CURE Region | 2026"
+   "title": "Zonal boundary (2026)"
   },
   {
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/circles_2026.json",
    "type": "application/geo+json",
-   "title": "Circle Boundary | CURE Region | 2026"
+   "title": "Circle boundary (2026)"
   },
   {
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/ghmc_wards_2026.json",
    "type": "application/geo+json",
-   "title": "Ward Boundary | CURE Region | 2026"
+   "title": "Ward boundary (2026)"
   },
   {
    "rel": "item",
@@ -103,25 +103,25 @@
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/ghmc_wards_150.json",
    "type": "application/geo+json",
-   "title": "GHMC Election Wards | 150 Wards | 2015"
+   "title": "GHMC Election Wards, 150 Wards (2015)"
   },
   {
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/ghmc_census_wards_2011.json",
    "type": "application/geo+json",
-   "title": "GHMC Census Wards | 2011"
+   "title": "GHMC Census Wards (2011)"
   },
   {
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/ghmc_circles_2007.json",
    "type": "application/geo+json",
-   "title": "GHMC Circle Boundary | 2007-2025"
+   "title": "GHMC Circle boundary (2007-2025)"
   },
   {
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/ghmc_zones_2007.json",
    "type": "application/geo+json",
-   "title": "GHMC Zone Boundary | 2007-2025"
+   "title": "GHMC Zone boundary (2007-2025)"
   },
   {
    "rel": "item",
@@ -193,13 +193,13 @@
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/rrr_alignment.json",
    "type": "application/geo+json",
-   "title": "Proposed Regional Ring Road (RRR) | Alignment"
+   "title": "Proposed Regional Ring Road (RRR), Alignment"
   },
   {
    "rel": "item",
    "href": "https://hyderabad.urbanobservatory.in/data/stac/rrr_central_line.json",
    "type": "application/geo+json",
-   "title": "Proposed Regional Ring Road (RRR) | Central Line"
+   "title": "Proposed Regional Ring Road (RRR), Central Line"
   },
   {
    "rel": "item",

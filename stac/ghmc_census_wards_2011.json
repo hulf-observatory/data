@@ -36,7 +36,7 @@
   17.56169
  ],
  "properties": {
-  "title": "GHMC Census Wards | 2011",
+  "title": "GHMC Census Wards (2011)",
   "description": "The 150 wards of the Greater Hyderabad Municipal Corporation used in the Census of India, 2011, with the Census figures for each ward: the Primary Census Abstract (households, population, Scheduled Castes and Tribes, literacy, workers) and the Houselisting and Housing tables (condition and materials of the house, rooms, ownership, drinking water, latrine, bathing and kitchen facilities), as numbers of households. These are not the same as GHMC's later election wards. Two areas the Census counts as separate towns are included as one shape each, with their own Primary Census Abstract figures but no housing tables: Osmania University and Secunderabad Cantonment (its outline fitted to the ward edges). Ward boundaries drawn by Hyderabad Urban Lab from Census of India, 2011.",
   "datetime": null,
   "start_datetime": "2011-01-01T00:00:00Z",
